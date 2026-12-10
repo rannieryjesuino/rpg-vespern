@@ -1,8 +1,8 @@
 # Identidade visual dos reinos
 
-A descrição canônica está em `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`. Aqui ficam os blocos para o prompt, as paletas e os recortes para anexar.
+A descrição canônica está em `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`. Os blocos para o prompt estão em `SKILL.md`. Aqui ficam a ideia visual, as paletas e os recortes para anexar.
 
-As influências reais definem arquitetura e roupa, não os personagens. Evite caricatura, e dê a cada reino gente de idades, corpos e ofícios variados.
+As influências reais definem arquitetura e roupa, não os personagens. Evite caricatura, e dê a cada reino gente de idades, corpos e ofícios variados. Os povos do cenário ainda não foram definidos: descreva os traços da pessoa pedida, sem atribuir uma etnia ao reino como cânone.
 
 As cores foram medidas nas referências aprovadas. Use os códigos para conferir o resultado; no prompt, os nomes de cor funcionam melhor.
 
@@ -13,10 +13,6 @@ As cores foram medidas nas referências aprovadas. Use os códigos para conferir
 - **Neutros:** `#232628` `#434C4F` `#5B666B` `#7D878A` `#9AA3A4`
 - **Destaque:** azul-ardósia `#2B333B` a `#404958`, com filete de ouro velho
 - **Clima:** chuva fina, névoa baixa, costa rochosa
-
-```text
-Northern gothic kingdom: grey weathered stone, pointed arches, flying buttresses, tall narrow windows, square crenellated towers. Clothing is layered wool and worn plate armor in slate blue and iron grey, with thin tarnished-gold trim, leather straps and heavy cloaks. Cold rain, low mist, overcast sky.
-```
 
 | Recorte | Serve para |
 | :--- | :--- |
@@ -32,10 +28,6 @@ Northern gothic kingdom: grey weathered stone, pointed arches, flying buttresses
 - **Neutros:** `#262524` `#474E4E` `#606869` `#818989`; interiores em `#382F29` `#52453A` `#645849`
 - **Destaque:** vinho escuro `#4D2527` a `#733F41`. Nunca vermelho vivo
 - **Clima:** chuva nas cidades, neve nas fortalezas de montanha
-
-```text
-Mountain empire inspired by imperial Chinese architecture: multi-tiered towers with dark upturned tile roofs, wooden columns in faded oxblood, bracketed eaves, massive grey stone walls, carved stone bridges. Clothing is layered cross-collared robes in charcoal and dark wine red with wide sleeves; soldiers wear dark lamellar armor. Brass instruments, scrolls and glassware mark it as a place of study.
-```
 
 | Recorte | Serve para |
 | :--- | :--- |
@@ -53,10 +45,6 @@ Mountain empire inspired by imperial Chinese architecture: multi-tiered towers w
 - **Clima:** poeira, céu encoberto cor de areia, seco
 
 É o único reino de paleta quente. Para continuar no cenário, ela precisa ser opaca e empoeirada, com sombras tão pesadas quanto as dos outros.
-
-```text
-Desert trading confederation inspired by medieval Middle Eastern port cities: sun-worn sandstone walls, horseshoe and pointed arches, domes, slender towers, flat roofs, patched canvas awnings, lateen-sailed ships, pack camels. Clothing is loose layered linen and wool in sand, brown and dull ochre, with headwraps, satchels and tool belts; mercenaries wear scuffed lamellar over cloth. Dry dusty haze under a flat, sand-colored overcast sky.
-```
 
 | Recorte | Serve para |
 | :--- | :--- |

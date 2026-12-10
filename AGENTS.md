@@ -14,7 +14,7 @@ Escreva em português do Brasil, com acentuação correta.
 | `docs/03-deuses-e-cosmologia/` | Panteão e a relação dos deuses com a Quiesis |
 | `docs/04-mundo-geografia-povos/` | Reservado: geografia, história, povos |
 | `assets/images/` | Referências visuais e artes aprovadas |
-| `.claude/skills/` | Fluxos de trabalho prontos |
+| `.claude/skills/` | Fluxos de trabalho prontos. `.agents/skills/` só aponta para cá, para o Codex |
 
 ## Cânone
 

@@ -8,9 +8,10 @@ Abra a imagem e compare com `assets/images/estilo-artistico-padrao.jpg` antes de
 2. **Traço:** contorno fino e uniforme, sombra em degradê, aparência de 3D, foto ou anime.
 3. **Cor:** saturação alta, roxo neon, vermelho vivo, pôr do sol dourado.
 4. **Geada:** coral, gavinha enrolada, raiz, pétalas caindo, brilho elétrico, ou forma que não bate com o estágio.
-5. **Cânone:** elemento de outro reino, símbolo religioso real, criatura com garras ou em ataque.
-6. **Composição:** sem foco, gente demais, nenhum espaço vazio.
-7. **Defeitos:** mãos, armas fundidas, texto falso, moldura copiada da referência.
+5. **Reino irreconhecível:** cubra mentalmente as cores. Se a arquitetura e a roupa servirem para qualquer fantasia europeia e o reino não for o Azul, reprova.
+6. **Cânone:** elemento de outro reino, símbolo religioso real, criatura com garras ou em ataque.
+7. **Composição:** sem foco, gente demais, nenhum espaço vazio.
+8. **Defeitos:** mãos, armas fundidas, texto falso, moldura copiada da referência.
 
 Um erro pequeno num detalhe de fundo não reprova. Mencione e deixe a pessoa decidir.
 
@@ -37,9 +38,23 @@ Redraw the eyes so they are clearly visible, with defined irises and whites. Kee
 Make the ink work rougher: thicker, uneven black contours, solid black shadow shapes with crisp edges, and visible cross-hatching instead of smooth gradients.
 ```
 
+**Cara de ilustração digital, pouco contraste ou filtro de cor** (comum no GPT)
+
+Use o "Passe de tinta" de `SKILL.md`, com a referência de estilo anexada.
+
+**Reino irreconhecível**
+```text
+Keep the characters, poses and light, but replace the architecture, furniture and clothing cut with these: [blocos de lugar e roupa do reino]. Remove banners, heraldry and any European medieval detail that does not belong.
+```
+
 **Cor viva demais**
 ```text
 Lower the saturation across the whole image to muted, greyed watercolor washes. Keep only one small accent of warm light.
+```
+
+**Geada em floco de neve ou brilhando** (estágio 2)
+```text
+Replace the snowflake shapes with a thin glassy film that spreads in short, fine, angular branches lying flat on the surface, in pale greyish lilac. The frost gives off no light.
 ```
 
 **Geada com cara de galho ou coral** (estágio 3 em diante)
