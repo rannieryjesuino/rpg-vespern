@@ -13,7 +13,7 @@ O horror é a calma. Um lugar tomado pela Quiesis é limpo, inteiro e pacífico:
 
 ## Estágios
 
-Escolha **um** estágio por área e use o bloco dele, que está em `SKILL.md`. Se o pedido não disser, use o 2 para lugar habitado e o 3 para lugar abandonado, e informe a escolha.
+Escolha **um** estágio por área e use o bloco dele, logo abaixo. Se o pedido não disser, use o 2 para lugar habitado e o 3 para lugar abandonado, e informe a escolha.
 
 A forma muda com o avanço: linhas com raros ramos, depois ramos curtos, depois malha fechada. As pranchas oficiais mostram gavinhas enroladas e coral. Essa forma não é mais a referência; delas vale só o traço.
 
@@ -24,6 +24,35 @@ A forma muda com o avanço: linhas com raros ramos, depois ramos curtos, depois 
 | 3. Renda | Ramos fechados em malha de renda simétrica | Sem chuva, neve ou vento. Chama pequena e fraca |
 | 4. Vitrificação | Renda mais matéria virando porcelana e vidro fosco | Sem luz quente nascendo ali |
 | 5. Quietude | Tudo é porcelana, vidro e renda, sem tempo | Sem fogo. Luz difusa, sem origem clara |
+
+### Blocos para o prompt
+
+A Geada não é floco de neve, raiz, coral nem raio, e não emite luz.
+
+**Estágio 1: Frio Estranho**
+```text
+The first trace of a supernatural frost: a few hair-thin pale lilac lines along the corners and joints of the stonework, here and there splitting into a tiny straight branch, easy to miss. Colors near them look slightly faded.
+```
+
+**Estágio 2: Geada**
+```text
+A thin glassy film of supernatural frost lies flat on the nearest surfaces, spreading in short, fine, angular branches of pale greyish lilac that hug the surface. Breath hangs in the air as still vapor. Water is flat as glass. A few tiny round lilac specks hang motionless in the air.
+```
+
+**Estágio 3: Renda**
+```text
+Supernatural frost covers the surfaces as funerary lace: a flat, closed, symmetrical mesh of fine pale lilac filigree, like mourning embroidery laid over stone, wood and cloth. Dust, ash and tiny round silver-lilac specks hang perfectly motionless and evenly spaced in the air. The air is clear and windless. The place is clean, intact and eerily peaceful.
+```
+
+**Estágio 4: Vitrificação**
+```text
+The place is vitrifying: stone has turned to frosted cut glass, wood to cold white porcelain, all overlaid with a flat, symmetrical lace of pale lilac frost. Water is a solid, perfectly smooth pane. Round silver-lilac specks hang motionless. Cold diffuse light, no warmth anywhere near. Everything is intact, clean and silent.
+```
+
+**Estágio 5: Quietude**
+```text
+Absolute stillness: the whole place is a timeless tableau of milky porcelain, frosted glass and unbroken pale lilac funerary lace. Nothing moves and nothing is damaged. Even, shadow-soft light with no visible source. Motionless silver-lilac specks fill the air at regular intervals. Vast empty space, serene and deeply wrong.
+```
 
 ## Pessoas afetadas
 

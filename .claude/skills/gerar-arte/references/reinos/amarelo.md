@@ -1,0 +1,62 @@
+# Reino Amarelo: Comércio, Logística e Sobrevivência
+
+**Ideia visual:** calor que está acabando. Riqueza gasta pelo uso, tudo embalado para viagem.
+
+Cânone: `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`.
+
+## Lugar
+
+Use um dos dois, cortado para o que aparece no quadro.
+
+**Exterior**
+```text
+Exterior: desert trading confederation inspired by medieval Middle Eastern port cities: sun-worn sandstone walls, horseshoe and pointed arches, domes, slender towers, flat roofs, patched canvas awnings, lateen-sailed ships, pack camels. Dry dusty haze under a flat, sand-colored overcast sky.
+```
+
+**Interior**
+```text
+Interior inspired by medieval Middle Eastern houses: thick sandstone walls with arched niches, hanging patched canvas, woven rugs, stacked crates and sacks, dusty light through a pointed arch.
+```
+
+## Pessoas
+
+**Roupa em geral**
+```text
+Clothing is loose layered linen and wool in sand, brown and dull ochre, with headwraps, satchels and tool belts.
+```
+
+**Por ofício** (troque ou some ao texto geral)
+
+- **Mercador:** `a layered linen robe in sand and brown, a wrapped headcloth, a worn leather satchel full of papers`
+- **Mercenário:** `scuffed lamellar over brown cloth, a dented shoulder plate, a scarf against the dust`
+- **Trabalhador ou fornalheiro:** `a short tunic and leather apron, wrapped forearms, a soot-stained headcloth, long iron tongs`
+- **Viajante:** `a dust-grey cloak and face scarf, a bedroll, a tired pack camel`
+
+## Objetos, clima e luz
+
+- **Objetos:** Baú, balança, contrato lacrado, saco de carga, braseiro, vela latina.
+- **Clima e luz:** Seco, com poeira e céu encoberto cor de areia. Luz opaca, nunca dourada de pôr do sol.
+
+## Paleta
+
+- **Neutros:** `#413428` `#675746` `#967A5D` `#C6B190` `#D5C4A5`
+- **Destaque:** ocre queimado `#A7855F` a `#BB956F`, brasa `#DFB155` só em pontos pequenos
+
+É o único reino de paleta quente. Para continuar no cenário, ela precisa ser opaca e empoeirada, com sombras tão pesadas quanto as dos outros.
+
+O produto que contém a Geada ainda não tem forma definida. Mostre recipiente fechado, fumaça ou brasa, e avise que não é cânone.
+
+## Recortes para anexar
+
+Em `assets/images/referencias/`.
+
+| Recorte | Serve para |
+| :--- | :--- |
+| `amarelo-porto.jpg` | Cidade, porto, navios |
+| `amarelo-mercado-interior.jpg` | Comércio, mercenários, interior |
+| `amarelo-cidade-canion.jpg` | Deserto, muralha, viagem |
+| `amarelo-contencao-geada.jpg` | Trabalhadores, fogo contra a Geada |
+
+## Evitar
+
+Pôr do sol dourado, palácio luxuoso, joias em excesso, dança ou harém, lâmpada mágica.

@@ -38,13 +38,19 @@ Redraw the eyes so they are clearly visible, with defined irises and whites. Kee
 Make the ink work rougher: thicker, uneven black contours, solid black shadow shapes with crisp edges, and visible cross-hatching instead of smooth gradients.
 ```
 
-**Cara de ilustração digital, pouco contraste ou filtro de cor** (comum no GPT)
+**Passe de tinta:** a cena está boa, mas parece pintura digital, tem pouco contraste ou filtro de cor
 
-Use o "Passe de tinta" de `SKILL.md`, com a referência de estilo anexada.
+Vale para qualquer gerador. Envie a imagem gerada primeiro e `estilo-artistico-padrao.jpg` depois.
+
+```text
+Image 1 is the picture to redraw. Image 2 is the style reference. Redraw image 1 as if the artist of image 2 had inked it. Keep the composition, characters, poses, expressions, objects and eyes of image 1. Change only the rendering: thicken and roughen the outer contours, turn soft shadows into flat shapes of pure black with crisp edges, replace smooth skin shading with coarse hatching, raise the contrast, and remove any overall color tint and grain.
+```
+
+Se ainda falhar, refaça em uma conversa nova com o "Bloco de estilo para GPT" de `SKILL.md`, antes da cena, seja qual for o gerador.
 
 **Reino irreconhecível**
 ```text
-Keep the characters, poses and light, but replace the architecture, furniture and clothing cut with these: [blocos de lugar e roupa do reino]. Remove banners, heraldry and any European medieval detail that does not belong.
+Keep the characters, poses and light, but replace the architecture, furniture and clothing cut with these: [blocos de lugar e roupa do arquivo do reino]. Remove banners, heraldry and any European medieval detail that does not belong.
 ```
 
 **Cor viva demais**
