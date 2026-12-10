@@ -10,7 +10,7 @@ Para criar arte nova, use a skill [`gerar-arte`](../../.claude/skills/gerar-arte
 | `reino-azul-referencia.jpg` | Prancha do Reino Azul |
 | `reino-vermelho-referencia.jpg` | Prancha do Reino Vermelho |
 | `reino-amarelo-referencia.jpg` | Prancha do Reino Amarelo |
-| `referencias/` | Os 12 quadros das pranchas, recortados sem moldura nem título, para anexar no gerador |
+| `referencias/` | Os 12 quadros das pranchas, recortados sem moldura nem título, para usar como entrada no gerador |
 
 As pranchas valem para traço, arquitetura, roupa e paleta. A forma da Geada segue [o documento da Quiesis](../../docs/01-quiesis/conceito-estetica-ameacas.md), e os símbolos religiosos que aparecem nelas não são cânone.
 

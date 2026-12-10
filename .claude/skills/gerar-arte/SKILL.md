@@ -1,11 +1,16 @@
 ---
 name: gerar-arte
-description: Monta prompts prontos para colar em geradores de imagem no estilo oficial de Vespern (nanquim, hachura, dark fantasy dessaturado), com as referências certas para anexar, e revisa as imagens que voltam. Use sempre que alguém pedir arte, ilustração, retrato, NPC, cena, local, criatura, capa, prancha ou prompt de imagem para o cenário, pedir para corrigir ou avaliar uma imagem gerada, ou quiser manter um personagem igual entre imagens, mesmo sem citar "estilo" ou "skill".
+description: Gera imagens no estilo oficial de Vespern (nanquim, hachura, dark fantasy dessaturado), com o prompt usado, e revisa o resultado. Onde não houver gerador de imagem, entrega o prompt pronto para colar e as referências para anexar. Use sempre que alguém pedir arte, ilustração, retrato, NPC, cena, local, criatura, capa, prancha ou prompt de imagem para o cenário, pedir para corrigir ou avaliar uma imagem gerada, ou quiser manter um personagem igual entre imagens, mesmo sem citar "estilo" ou "skill".
 ---
 
 # Gerar arte de Vespern
 
-Esta skill entrega **prompts para colar**. A pessoa gera a imagem na ferramenta dela e traz o resultado para revisão. Não chame API de imagem.
+O resultado desta skill é a **imagem gerada**, acompanhada do prompt que a criou.
+
+- **Se você consegue gerar imagens** (ferramenta nativa, como no ChatGPT e no Gemini), gere. Não pare no prompt nem peça confirmação.
+- **Se não consegue** (caso do Claude sem gerador conectado), entregue o prompt pronto para colar e diga isso em uma linha.
+- **Se o único caminho cobra à parte** (API com chave, créditos), entregue o prompt e pergunte antes de gastar.
+- **Se a pessoa pediu só o prompt,** não gere.
 
 Converse em português. Escreva o prompt em inglês, que os geradores seguem com mais precisão; só textos que aparecem na imagem ficam em português.
 
@@ -18,9 +23,19 @@ Converse em português. Escreva o prompt em inglês, que os geradores seguem com
    - [`references/reinos.md`](references/reinos.md): quando houver lugar, pessoa ou objeto de um reino.
    - [`references/quiesis.md`](references/quiesis.md): quando houver Geada, pessoa afetada ou criatura.
 4. **Procure um personagem existente** em `assets/images/personagens/`. Se houver, use a identidade salva sem reescrevê-la.
-5. **Monte o prompt** na ordem abaixo e confira a lista "Antes de entregar".
-6. **Entregue** no formato abaixo.
-7. **Quando a imagem voltar,** siga [`references/revisao.md`](references/revisao.md).
+5. **Monte o prompt** na ordem abaixo e confira a lista "Antes de gerar".
+6. **Gere a imagem,** se puder. Veja "Gerar".
+7. **Revise** com [`references/revisao.md`](references/revisao.md), seja a imagem sua ou trazida pela pessoa.
+8. **Entregue** no formato abaixo.
+
+### Lendo pela web
+
+Os links desta página são relativos. Se você abriu a skill por URL, use estas bases:
+
+- Referências da skill: `https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/`
+- `docs/` e `assets/`: `https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/`
+
+Se um arquivo necessário não abrir, diga qual e peça o conteúdo. Não adivinhe.
 
 ## Ordem do prompt
 
@@ -83,7 +98,14 @@ De 1 a 3 imagens de `assets/images/`. Mais que isso dilui o estilo.
 
 Evite anexar as pranchas `reino-*-referencia.jpg`: o gerador tende a copiar os quatro quadros e a faixa de título. Evite também artes de *Darkest Dungeon* e o nome do jogo no prompt, porque os dois puxam os olhos cobertos de preto que este cenário não usa.
 
-## Antes de entregar
+## Gerar
+
+1. Carregue as referências escolhidas como imagem de entrada. Se só tiver o caminho e não conseguir ver a imagem, peça o anexo uma vez; sem ele, gere sem referência, retire o bloco fixo de referências e avise.
+2. Envie ao gerador o prompt **inteiro e sem alterações**. Resumir ou reescrever os blocos fixos é a maior causa de estilo inconsistente.
+3. Gere uma imagem por pedido, na proporção do modelo.
+4. Revise. Se algo reprovar, corrija **uma** vez com a correção pronta de `revisao.md`. Se ainda falhar, mostre a melhor versão e diga o que ficou errado.
+
+## Antes de gerar
 
 - [ ] Existe um foco só, e dá para dizer qual é em cinco palavras.
 - [ ] A ação é específica e a emoção é concreta.
@@ -95,13 +117,15 @@ Evite anexar as pranchas `reino-*-referencia.jpg`: o gerador tende a copiar os q
 
 ## Formato da entrega
 
-**Anexar:** os caminhos dos arquivos, na ordem.
+**Imagem:** primeiro, quando você pôde gerar.
 
-**Prompt:** um único bloco de código, completo. Ele precisa funcionar em uma conversa nova.
+**Prompt:** sempre, em um único bloco de código, exatamente como foi enviado. Ele precisa funcionar em uma conversa nova.
+
+**Referências:** os caminhos dos arquivos, na ordem. Se a pessoa for gerar por conta própria, são os que ela deve anexar.
 
 **Escolhas:** de uma a três linhas com o que você decidiu pela pessoa e o que ainda não é cânone.
 
-Entregue um prompt. Ofereça variações só se pedirem, e nesse caso mude composição ou momento, nunca o estilo.
+Entregue uma imagem e um prompt. Faça variações só se pedirem, e nesse caso mude composição ou momento, nunca o estilo.
 
 ## Salvar uma arte aprovada
 

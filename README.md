@@ -15,7 +15,7 @@ Repositório oficial de documentação, *worldbuilding* e referências visuais d
 - [`docs/04-mundo-geografia-povos/README.md`](docs/04-mundo-geografia-povos/README.md) — Espaço reservado para geografia, Zona Neutra, história das eras e povos/ancestralidades.
 - [`assets/images/`](assets/images/README.md) — Referências visuais oficiais no estilo padrão do cenário.
 - [`AGENTS.md`](AGENTS.md) — Regras de trabalho para agentes de IA neste repositório (o `CLAUDE.md` aponta para ele).
-- [`.claude/skills/gerar-arte/`](.claude/skills/gerar-arte/SKILL.md) — Skill que monta prompts de arte no estilo oficial e revisa as imagens geradas.
+- [`.claude/skills/gerar-arte/`](.claude/skills/gerar-arte/SKILL.md) — Skill que gera arte no estilo oficial (ou entrega o prompt, onde não houver gerador) e revisa o resultado.
 
 ---
 

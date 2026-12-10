@@ -38,7 +38,7 @@ Cada tema tem um grau de maturação: **Consolidado**, **Direção Definida**, *
 
 Para qualquer pedido de imagem, prompt ou avaliação de arte, siga `.claude/skills/gerar-arte/SKILL.md`. Se a sua ferramenta não carrega skills sozinha, abra o arquivo e siga o passo a passo.
 
-A skill entrega prompts para colar. Não chame API de geração de imagem, a menos que o autor peça.
+Se você consegue gerar imagens, gere e mostre também o prompt. Se não consegue, entregue o prompt pronto para colar. Pergunte antes de usar API ou crédito pago.
 
 ## Arquivos e commits
 
