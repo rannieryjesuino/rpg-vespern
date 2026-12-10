@@ -44,12 +44,14 @@ A Geada Violeta propaga-se de maneira completamente silenciosa pelas superfície
 - **Renda de Gelo:** Filigranas translúcidas depositam-se sobre paredes, monumentos, armaduras, vidraças, madeiramento de sustentação e corpos, compondo padrões refinados reminiscentes de bordados funerários.
 - **Vitrificação:** A pele dos seres vivos torna-se leitosa e translúcida; pedras estruturais assumem o aspecto de vidro fosco lapidado; a madeira endurece com o toque de porcelana fria; as massas de água permanecem perfeitamente inertes e os cadáveres não entram em processo de decomposição.
 - **Partículas Imóveis:** Pontos minúsculos de tonalidade lilás e prateada flutuam em suspensão no ar, desprovidos de peso, rotação ou precipitação. Toda reverberação sonora dissipa-se rapidamente.
-- **Paleta de Referência:** Cores de saturação extremamente atenuada e atmosfera fúnebre (`#9B8FA8`, `#6F5D7A`, `#C7C0CC`, `#E8E5EA`, `#2D3446`, `#B8B3BA`, `#241B2E`). São estritamente vedados motivos de flora exuberante, ramificações vivas, chamas abertas, eletricidade, tons de vermelho vivo, verde tóxico ou mutações de carne hipertrófica.
+- **Paleta de Referência:** Cores de saturação extremamente atenuada e atmosfera fúnebre (`#9B8FA8`, `#6F5D7A`, `#C7C0CC`, `#E8E5EA`, `#2D3446`, `#B8B3BA`, `#241B2E`). São estritamente vedados, como forma da Geada, motivos de flora exuberante, ramificações de aspecto orgânico (gavinhas enroladas, raízes, coral), chamas abertas, eletricidade, tons de vermelho vivo, verde tóxico ou mutações de carne hipertrófica.
 
 ### Progressão Ambiental (5 Estágios)
 
+A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificações discretas no Estágio 1, ramificações curtas e angulares no Estágio 2 e, do Estágio 3 em diante, malha de renda fechada e geométrica.
+
 1. **Estágio 1 — Frio Estranho:** Ocorre um declínio gradual da temperatura ambiente; ruídos perdem o eco natural; as cores periféricas tornam-se desbotadas e finíssimas linhas lilás tornam-se visíveis nos cantos das estruturas.
-2. **Estágio 2 — Geada:** Consolidação de uma camada vítrea delgada; a respiração dos presentes condensa-se no ar de maneira persistente; a água líquida cessa sua agitação e chamas queimam sem qualquer crepitação.
+2. **Estágio 2 — Geada:** Consolidação de uma camada vítrea delgada, que avança em ramificações curtas e rentes à superfície; a respiração dos presentes condensa-se no ar de maneira persistente; a água líquida cessa sua agitação e chamas queimam sem qualquer crepitação.
 3. **Estágio 3 — Renda:** Manifestação de filigranas complexas de gelo que mimetizam rendas funerárias; paralisação do apodrecimento orgânico; poeira e cinzas ficam inertes e imóveis no meio do espaço físico.
 4. **Estágio 4 — Vitrificação:** A matéria inorgânica e orgânica adquire propriedades de porcelana ou vidro lapidado; perda total da irradiação de calor local; tecidos biológicos mortos permanecem íntegros sem decomposição.
 5. **Estágio 5 — Quietude:** A totalidade da área consolida-se como uma tela sem tempo nem vento. Ausência completa de ruído perceptível, inércia absoluta e paralisação termodinâmica.

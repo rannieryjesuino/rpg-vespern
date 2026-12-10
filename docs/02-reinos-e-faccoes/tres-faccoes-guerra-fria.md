@@ -27,6 +27,7 @@ O cenário opera sob uma tensão constante sustentada por um equilíbrio frágil
 
 ![Reino Azul — Referência Visual](../../assets/images/reino-azul-referencia.jpg)
 
+- **Identidade Visual:** Gótico do norte europeu. Catedrais, arcos ogivais e muralhas de pedra cinzenta sob chuva e névoa; lã em camadas e armaduras de placas gastas, em azul-ardósia e cinza-ferro com filetes de ouro velho.
 - **Perfil Governamental e Social:** Estruturado em torno de linhagens de sangue antigas, ordens de cavalaria juramentadas e ordens eclesiásticas leais aos Deuses criadores. A sociedade venera a disciplina, a santidade do esforço físico e o valor inegociável da vida em seu estado natural.
 - **Postura Perante a Quiesis:** Erradicação intransigente. O frio anestésico da Quiesis é encarado como corrupção ontológica da carne e do espírito; todo sofrimento terreno é sagrado diante da apatia glacial.
 - **Discurso Público:** *"Somos o escudo inquebrantável da criação. Apenas sob a glória dos Deuses, a pureza das espadas juramentadas e a purificação de todo foco da Geada a humanidade continuará a existir."*
@@ -40,6 +41,7 @@ O cenário opera sob uma tensão constante sustentada por um equilíbrio frágil
 
 ![Reino Vermelho — Referência Visual](../../assets/images/reino-vermelho-referencia.jpg)
 
+- **Identidade Visual:** Inspiração na China imperial. Torres de telhados curvos, colunas em vinho escuro e grandes muralhas em montanhas de chuva e neve; mantos cruzados em carvão e vinho, armaduras lamelares, latão, pergaminhos e vidraria.
 - **Perfil Governamental e Social:** Império meritocrático e pragmático, dominado por arcanistas, engenheiros e pensadores dissidentes. A veneração divina existe em círculos restritos, mas é oficialmente tratada como fraqueza de caráter e submissão irracional a entidades distantes.
 - **Postura Perante a Quiesis:** Domínio metódico. Compreendem a Geada como fenômeno termodinâmico-arcano que deve ser dissecado, isolado, replicado e adaptado para fins industriais e de defesa.
 - **Discurso Público:** *"Os altares oraram durante séculos e o mundo continuou a esfriar. A humanidade só terá soberania quando dominar as leis do cosmos pela ciência, magia e determinação mortal."*
@@ -53,6 +55,7 @@ O cenário opera sob uma tensão constante sustentada por um equilíbrio frágil
 
 ![Reino Amarelo — Referência Visual](../../assets/images/reino-amarelo-referencia.jpg)
 
+- **Identidade Visual:** Inspiração no Oriente Médio medieval. Portos e cidades de arenito com arcos, cúpulas e toldos remendados, entre cânions e deserto; linho e lã em areia, marrom e ocre queimado, sob céu encoberto e poeira.
 - **Perfil Governamental e Social:** Confederação de portos livres, monarquias mercantis e sindicatos corporativos. Regidos por contratos vinculantes, concessões de crédito e diplomacia monetária.
 - **Postura Perante a Quiesis:** Monetização e contenção pragmática. Entendem a Geada como um vetor de risco a ser gerido através de contratos de monopólio e zonas de amortecimento.
 - **Poder de Barganha e Manutenção do Impasse:**
@@ -84,5 +87,5 @@ A subsistência das populações do continente e a estabilidade das ordens polí
 ## 4. Próximos Passos e Definições Abertas
 
 - **Propriedades do Recurso Amarelo:** Especificar a natureza física (mineral, fluido refinado ou artefato), o processo de extração, sua curva de escassez e o preço oculto exigido para desacelerar a Quiesis.
-- **Identidade Cultural e Nomenclatura:** Formular a designação canônica, heráldica, vestimentas e princípios de arquitetura de cada corte, diretoria e império.
+- **Identidade Cultural e Nomenclatura:** Formular a designação canônica, a heráldica e os costumes de cada corte, diretoria e império. A base de arquitetura e vestimenta já está definida em "Identidade Visual", na seção de cada reino.
 - **A Zona Cinzenta:** Mapear a região fronteiriça desmilitarizada onde caravanas de exploração contratam operadores autônomos, servindo de ponto de encontro para aventureiros de origens díspares.
