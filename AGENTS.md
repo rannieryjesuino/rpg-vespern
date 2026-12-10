@@ -1,0 +1,47 @@
+# Vespern: guia para agentes
+
+Repositório de documentação e arte de um cenário de RPG de mesa: dark fantasy medieval com horror cósmico e psicológico. Não há código. O trabalho aqui é escrever worldbuilding, manter o cânone coerente e produzir arte no estilo oficial.
+
+Escreva em português do Brasil, com acentuação correta.
+
+## Onde está cada coisa
+
+| Caminho | Conteúdo |
+| :--- | :--- |
+| `docs/00-visao-geral.md` | Pilares, referências criativas e **tabela de maturação**. Comece por aqui |
+| `docs/01-quiesis/` | A Quiesis: conceito, visual, estágios, efeitos, ameaças |
+| `docs/02-reinos-e-faccoes/` | Os três reinos, a Guerra Fria, magia e cura |
+| `docs/03-deuses-e-cosmologia/` | Panteão e a relação dos deuses com a Quiesis |
+| `docs/04-mundo-geografia-povos/` | Reservado: geografia, história, povos |
+| `assets/images/` | Referências visuais e artes aprovadas |
+| `.claude/skills/` | Fluxos de trabalho prontos |
+
+## Cânone
+
+Cada tema tem um grau de maturação: **Consolidado**, **Direção Definida**, **Em Discussão** ou **Pendente**. Ele aparece na tabela de `docs/00-visao-geral.md` e em alguns títulos de seção.
+
+- Consolidado não muda sem o autor pedir. Se um pedido contradiz o cânone, aponte a contradição e pergunte qual lado vale.
+- Não promova uma ideia a Consolidado por conta própria. Conteúdo novo entra como proposta, marcado assim.
+- Não preencha uma lacuna em silêncio. Se precisar inventar um nome, deus, lugar ou regra para concluir a tarefa, diga o que inventou.
+- Ao mudar o estado de um tema, atualize a tabela de maturação na mesma alteração.
+- Cada fato mora em um doc só. Nos outros, coloque um link.
+
+## Regras do cenário que mais se perdem
+
+- **A Quiesis é calma, não destruição.** Lugar tomado por ela é limpo e intacto, e o horror é a falta de vontade de continuar. Não a trate como praga de zumbis, demônio ou nevasca.
+- **Nenhum reino é o vilão.** Cada um tem um discurso público defensável e uma verdade escondida. Ao escrever pelo ponto de vista de um personagem, respeite o que ele teria como saber.
+- **Cura mágica é divina, e nem todo deus cura.** A exceção é a cura quiescente do Reino Vermelho, que cobra um preço.
+- **O sistema de regras não foi escolhido.** Escreva sem depender de mecânica específica.
+- **Nomes provisórios:** o mundo (Vespern) e os reinos (Azul, Vermelho, Amarelo). Os docs também usam "Time Azul" para o mesmo bloco; em texto novo, prefira "Reino".
+
+## Arte
+
+Para qualquer pedido de imagem, prompt ou avaliação de arte, siga `.claude/skills/gerar-arte/SKILL.md`. Se a sua ferramenta não carrega skills sozinha, abra o arquivo e siga o passo a passo.
+
+A skill entrega prompts para colar. Não chame API de geração de imagem, a menos que o autor peça.
+
+## Arquivos e commits
+
+- Pastas e arquivos em minúsculas, com hífen e sem acento.
+- Commits em português, no padrão `docs: adicionar ...`, `art: ...` ou `chore: ...`, um assunto por commit.
+- Não faça commit nem push sem o autor pedir. O repositório é público.
