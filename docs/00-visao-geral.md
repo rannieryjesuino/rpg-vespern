@@ -1,0 +1,53 @@
+# Visão Geral e Estado do Projeto — Cenário de RPG
+
+**Status do nome do mundo:** Em definição (*Vespern* no repositório)  
+**Última atualização:** Dezembro de 2026
+
+---
+
+## 1. Pilares do Cenário
+
+- **Gênero:** Dark fantasy medieval, entrelaçado com horror cósmico e psicológico. Aborda temas contemporâneos de sofrimento, dilemas morais e peso da existência sem recorrer a elementos estilísticos de cyberpunk.
+- **Uso e Sistema:** Concebido primariamente para RPG de mesa e potenciais adaptações digitais, priorizando combate tático, exploração de ambientes hostis e intriga política. O desenvolvimento é intencionalmente agnóstico de sistema, avaliando o *Daggerheart* como uma das vias viáveis para regras.
+- **Política:** Conflito tripartite em regime de Guerra Fria inspirado em dinâmicas de três pontas (como em *Fire Emblem: Three Houses*). As fronteiras tensas e a espionagem permitem composições orgânicas de grupos contendo personagens de potências rivais.
+- **Divindades:** Panteão composto por entidades ativas, tangíveis e intervenientes na realidade mortal (estilo *Tormenta 20*). As divindades cobrem arquétipos benévolos, neutros, tirânicos, caóticos e naturais, provendo dogmas rigorosos e contrapartidas mecânicas a seus devotos.
+- **Escopo:** Abordagem centrada de expansão concêntrica: priorização de um núcleo regional densamente detalhado e jogável, expandindo as bordas do mundo conforme a necessidade narrativa e de design.
+- **Direção de Arte Padrão:** Ilustração 2D estilizada em nanquim e hachura (inspirada em *Darkest Dungeon* e quadrinhos góticos sombrios), com contornos pretos expressivos, sombras pesadas em bloco, hachuras marcadas (*cross-hatching*) e colorização texturizada dessaturada em tom *dark fantasy*. Diferencial importante: **rostos e olhos dos personagens devem ser visíveis e expressivos** (sem o efeito de olhos cobertos por sombra preta). Composições limpas, com espaço negativo e foco claro, evitando poluição visual.
+
+---
+
+## 2. Referências Criativas
+
+Lista consolidada de cenários e obras de inspiração para consultar sempre que precisarmos de ideias criativas para enriquecer o mundo, a política, o tom e as mecânicas do cenário.
+
+| Referência | Papel e Influência no Projeto | Natureza do Uso |
+| :--- | :--- | :--- |
+| **Arton (Tormenta / Tormenta 20)** | Modelo de construção de mundo, presença de uma força corrosiva cósmica e ecossistema de deuses ativos com dogmas e bênçãos mecânicas. | Referência Criativa |
+| **Dungeons of Drakkenheim** | Atmosfera de contaminação degenerativa, horror sobrenatural urbano, tentação pelo poder corruptor e facções com agendas antagônicas. | Referência Criativa |
+| **Fire Emblem: Three Houses** | Dinâmica geopolítica de três grandes blocos de poder em paz armada, camadas públicas de diplomacia e segredos velados. | Referência Criativa |
+| **Divinity: Original Sin 2** | Filosofia e ambição de contestação ou absorção da autoridade divina, fundamentando a agenda secreta do Time Vermelho. | Referência Criativa |
+| **Daggerheart** | Estrutura de mecânicas de narrativa compartilhada e fluidez de combate sendo considerada para testes e adaptação posterior de regras. | Possibilidade de Sistema |
+| **Dragon Age** | Referência para a regulação/vigilância da magia arcana (sem escravização no Reino Azul) e para a liberdade arcana com experimentos antiéticos (vibe Império Tevinter no Reino Vermelho). | Referência Criativa |
+| **Grim Hollow** | Referência de tom e pilares de dark fantasy medieval (custo do poder, instituições falhas e esperança como "vela na escuridão"). | Referência Criativa |
+| **Triangle Strategy** | Equilíbrio geopolítico de três nações em paz armada sustentado por recursos vitais, filosofias contrastantes e segredos sombrios por trás da fachada de cada reino. | Referência Criativa |
+| **Darkest Dungeon** | Atmosfera opressiva de horror cósmico e psicológico, estética sombria, desgaste mental/emocional e o peso da sobrevivência em expedições hostis. | Referência Criativa |
+
+---
+
+## 3. Estado Atual de Desenvolvimento
+
+| Nível de Maturação | Elementos Compreendidos | Próximos Passos e Atenções |
+| :--- | :--- | :--- |
+| **Consolidado** | • Definição de gênero e tom narrativo<br>• Conceito central, manifestação visual e nomenclaturas da Quiesis (Geada Violeta / Quietude)<br>• Diretriz de desenvolvimento agnóstico de sistema<br>• Filosofia de escopo geográfico gradual<br>• Direção de arte padrão para ilustrações do cenário (nanquim e hachura sombria estilo *Darkest Dungeon*, com olhos visíveis) | Manter a coerência temática desses pilares ao desenhar regras ou detalhes adicionais. |
+| **Direção Definida** *(em refinamento)* | • Conflito em Guerra Fria entre os três blocos (Azul, Vermelho, Amarelo)<br>• Fachadas institucionais versus objetivos ocultos de cada facção<br>• Recurso logístico do Time Amarelo contra os efeitos da Quiesis<br>• Dependência divina do culto mortal e temor compartilhado à Quietude<br>• Regulação da magia arcana e sistema de saúde/cura (medicina medieval, cura divina restrita a certos deuses e cura quiescente acessível no Reino Vermelho) | Alinhar as motivações ideológicas de cada bloco para evitar antagonismos puramente maniqueístas. |
+| **Em Discussão** | • Bestiário e ameaças diretas da Quiesis<br>• Interação da anomalia com o tecido mágico e propriedades de equipamentos<br>• Funcionamento e custos do recurso especial do Time Amarelo<br>• Origem histórica do atrito Deuses–Quiesis<br>• Escala quantitativa e composição do panteão | Conduzir sessões de brainstorming específicas para consolidar a taxonomia de monstros e a cosmologia preliminar. |
+| **Pendente** | • Nome oficial do cenário/mundo<br>• Identidades culturais, toponímia e estética dos três reinos<br>• Estrutura da Zona Neutra inicial de jogo<br>• Cosmologia detalhada e linhagem temporal de eras<br>• Cartografia regional e continental<br>• Povos, culturas e ancestralidades jogáveis<br>• Batimento de martelo quanto ao sistema principal | Definir primeiro a Zona Neutra e as nomenclaturas dos reinos para destravar a elaboração da cartografia e dos ganchos locais. |
+
+---
+
+## 4. Mapa de Pastas do Projeto
+
+- **`docs/01-quiesis/`:** Repositório dedicado ao fenômeno central, documentando sua estética gélida/violeta, vetores de contaminação, mutações, tabela de criaturas corrompidas e regras preliminares para equipamentos e magias expostas à Quietude.
+- **`docs/02-reinos-e-faccoes/`:** Central de registros das três potências da Guerra Fria (Blocos Azul, Vermelho e Amarelo). Armazena seus governos oficiais, agendas secretas, doutrinas internas, infraestrutura militar e redes de influência.
+- **`docs/03-deuses-e-cosmologia/`:** Documentação referente ao panteão de entidades, seus preceitos éticos, recompensas de devoção, interações diretas com os mortais e sua vulnerabilidade ontológica perante a Quiesis.
+- **`docs/04-mundo-geografia-povos/`:** Espaço voltado ao desenvolvimento da geografia física e política, histórico de eras, descrição detalhada da Zona Neutra de partida, ancestralidades do cenário e diretrizes para o sistema de jogo.

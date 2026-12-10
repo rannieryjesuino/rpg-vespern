@@ -1,0 +1,92 @@
+# A Quiesis — Conceito, Estética e Ameaças
+
+Compêndio de material consolidado e tópicos em discussão teórica.
+
+---
+
+## 1. Nomenclatura (Consolidado)
+
+| Classificação | Termo | Uso e Aplicação |
+| :--- | :--- | :--- |
+| **Canônico Provisório** | Quiesis | Designação formal e ontológica da força primordial. |
+| **Popular Oficial** | A Geada / Geada Violeta | Linguagem comum, descrições mundanas e registros históricos locais. |
+| **Religioso ou Alternativo** | A Quietude | Cânone eclesiástico, liturgias, cultos e seitas heréticas. |
+
+---
+
+## 2. Núcleo Conceitual e Horror Psicológico (Consolidado)
+
+A Quiesis é uma força cósmica fria, melancólica e terminantemente contrária à continuidade da vida. Ao contrário de entidades abissais ou destrutivas convencionais, sua manifestação primordial não reside no caos, na violência brutal ou na ruína imediata: sua finalidade máxima é a extinção definitiva do movimento, da mutabilidade, do desejo individual e do sofrimento intrínseco à existência.
+
+- **Lógica Interna:** O movimento fundamental da Quiesis baseia-se em um encadeamento existencial irrefutável: Mudança gera sofrimento; desejo gera dor; amor gera perda; memória gera luto; vida gera conflito; tempo gera decadência; morte gera medo. Diante deste ciclo, a única resolução coerente é a suspensão absoluta de todas as coisas em um estado de repouso eterno.
+- **Frase-síntese:** *"O mundo não acaba porque é destruído. O mundo acaba porque deixa de desejar continuar."*
+- **Horror Psicológico:** Fundamentado na exaustão existencial coletiva, na gradativa perda de impulso e na anestesia emocional completa. O terror não provém da dor, mas do desaparecimento do desejo, da luta, do luto, do afeto e da própria noção de futuro. Uma localidade tocada pela Quiesis revela-se limpa, pacífica e intocada: não há ruína visível nem perigo evidente, mas seus habitantes recusam-se a partir, sonhar ou alterar sua condição.
+
+---
+
+## 3. Tentação e Preço (Conceitual)
+
+A penetração da Geada é primordialmente sedutora. O repouso antecipa-se ao horror, concedendo alívio a espíritos exaustos antes de extrair sua humanidade.
+
+| O que pode oferecer (Alívio / Poder) | O que pode cobrar (Preço Vital) |
+| :--- | :--- |
+| Curas impossíveis, alívio irrestrito da dor crônica, sono profundo sem pesadelos | Memórias fundamentais e a capacidade biológica de sentir com intensidade |
+| Esquecimento voluntário de traumas, paz emocional imediata, fim absoluto do medo | Rompimento dos vínculos afetivos, paixão, fúria e o amor apaixonado |
+| Suspensão da degeneração orgânica e do envelhecimento, ausência da fome | Ambição, traços de individualidade, criatividade e vontade própria |
+| Comunhão com mortos conservados, acesso a magia mais densa e milagres silenciosos | A faculdade de planejar, esperar ou desejar qualquer forma de futuro |
+
+---
+
+## 4. Identidade Visual e Progressão Ambiental (Consolidado)
+
+A Geada Violeta propaga-se de maneira completamente silenciosa pelas superfícies, resfriando e solidificando a realidade de dentro para fora, sem o recurso a ventanias, nevascas atmosféricas ou brumas agitadas.
+
+- **Renda de Gelo:** Filigranas translúcidas depositam-se sobre paredes, monumentos, armaduras, vidraças, madeiramento de sustentação e corpos, compondo padrões refinados reminiscentes de bordados funerários.
+- **Vitrificação:** A pele dos seres vivos torna-se leitosa e translúcida; pedras estruturais assumem o aspecto de vidro fosco lapidado; a madeira endurece com o toque de porcelana fria; as massas de água permanecem perfeitamente inertes e os cadáveres não entram em processo de decomposição.
+- **Partículas Imóveis:** Pontos minúsculos de tonalidade lilás e prateada flutuam em suspensão no ar, desprovidos de peso, rotação ou precipitação. Toda reverberação sonora dissipa-se rapidamente.
+- **Paleta de Referência:** Cores de saturação extremamente atenuada e atmosfera fúnebre (`#9B8FA8`, `#6F5D7A`, `#C7C0CC`, `#E8E5EA`, `#2D3446`, `#B8B3BA`, `#241B2E`). São estritamente vedados motivos de flora exuberante, ramificações vivas, chamas abertas, eletricidade, tons de vermelho vivo, verde tóxico ou mutações de carne hipertrófica.
+
+### Progressão Ambiental (5 Estágios)
+
+1. **Estágio 1 — Frio Estranho:** Ocorre um declínio gradual da temperatura ambiente; ruídos perdem o eco natural; as cores periféricas tornam-se desbotadas e finíssimas linhas lilás tornam-se visíveis nos cantos das estruturas.
+2. **Estágio 2 — Geada:** Consolidação de uma camada vítrea delgada; a respiração dos presentes condensa-se no ar de maneira persistente; a água líquida cessa sua agitação e chamas queimam sem qualquer crepitação.
+3. **Estágio 3 — Renda:** Manifestação de filigranas complexas de gelo que mimetizam rendas funerárias; paralisação do apodrecimento orgânico; poeira e cinzas ficam inertes e imóveis no meio do espaço físico.
+4. **Estágio 4 — Vitrificação:** A matéria inorgânica e orgânica adquire propriedades de porcelana ou vidro lapidado; perda total da irradiação de calor local; tecidos biológicos mortos permanecem íntegros sem decomposição.
+5. **Estágio 5 — Quietude:** A totalidade da área consolida-se como uma tela sem tempo nem vento. Ausência completa de ruído perceptível, inércia absoluta e paralisação termodinâmica.
+
+---
+
+## 5. Efeitos sobre Pessoas (Consolidado)
+
+- **Sintomas Iniciais:** Serenidade extrema e atípica; erradicação de estados de alarme, pânico ou fúria; dificuldade progressiva de reter a memória de dores passadas; períodos de sono anormalmente pesados; tom de voz abafado; resfriamento periférico e surgimento de finas linhas arroxeadas na derme.
+- **Sintomas Avançados:** Perda substancial de propósitos e ambições terrenas; indiferença a juramentos e laços de sangue; conformismo perante o fim de todas as coisas; áreas corporais em vitrificação visível; olhos com brilho ceroso e perda de íris definida; crostas de filigrana fixadas aos cabelos e vestes.
+- **Estado Final:** O indivíduo permanece biologicamente conservado, mas esvaziado de volição. Não há transformação automática em abominação violenta: trata-se de um monumento imóvel de carne e cristal que não manifesta intenção de agir.
+
+---
+
+## 6. Ameaças Ativas em Discussão *(Propostas — Não Canônico ainda)*
+
+A Quiesis manifesta-se pragmaticamente como um sistema imunológico cósmico. Qualquer ocorrência de atrito térmico, ruído excessivo, agitação emocional súbita ou canalização mística é interpretada como um processo febril perturbador que o ambiente busca neutralizar e silenciar.
+
+### Arquétipos de Criaturas e Entidades
+
+- **Zeladores de Porcelana (Refinamento dos Silenciadores):** Formas humanoides longilíneas, desprovidas de traços faciais, esculpidas em substância análoga a vidro fosco com junções articuladas em filigrana de gelo. Deslocam-se sem emitir ruído com a intenção primária de conter fontes de perturbação: envolvem alvos, drenam fôlego respiratório, abafam luminosidade e transmutam escorrimentos de sangue aquecido em crostas de quartzo violeta.
+- **Ecos Imóveis:** Cristalizações espectrais de habitantes outrora vitrificados, mantidos exatamente na postura em que cessaram sua agitação. Permanecem imóveis até que uma oscilação sonora intensa, foco de calor repentino ou choque emotivo quebre a harmonia da área; quando despertos, replicam de maneira cíclica seu último movimento humano com a força de choque do vidro espesso.
+- **Sabujos de Cinza e Renda:** Entidades quadrúpedes esguias formadas por rocha basáltica gélida entrelaçada por filamentos lilás que ressoam como cristal trincado. São atraídos primariamente por elevações de adrenalina e dor física ativa. O ar estagnado exalado por seus corpos congela suor e sangue quase instantaneamente, travando articulações e atrofiando o tempo de resposta muscular de invasores.
+- **Relicários Mudos (Âncoras de Quietude):** Cadáveres perfeitamente preservados de indivíduos altamente suscetíveis ou antigos altares sustentados por redes de gelo filamentar. Operam como ancoradouros geográficos da Quiesis: anulam a propagação normal do som em dezenas de metros, impedem a ignição de materiais inflamáveis comuns e precipitam a progressão do ambiente circundante para os estágios mais avançados de vitrificação.
+
+### Interação com Magias
+
+- **Fogo na Neve:** O ato de conjurar chamas em setores dominados pela Geada Violeta precipita a atração direta das partículas suspensas. Entidades dormentes convergem imediatamente para o foco de ignição no intuito de isolar o manipulador e extinguir a fonte de calor.
+- **Barreira contra Voz e Gesto:** A espessura do ar imóvel amortece a projeção acústica dos cânticos de conjuração, ao passo que a rigidez imposta às extremidades dos magos exige um esforço muscular e neural superior para a articulação de componentes gestuais elementares.
+- **Tentação do Silêncio Amplificador:** É possível a um conjurador abrir seus canais vitais para a influência da Geada, obtendo acesso a uma reserva quase ilimitada de poder passivo que dispensa o gasto usual de estamina mágica. A compensação opera a curto prazo: o operador cede irrevogavelmente memórias cruciais, calor de seu núcleo corporal e o espectro de sensibilidade emocional.
+- **Fogo, Luz e Cura:** Magias com propriedades térmicas ou fotônicas sofrem severa dissipação de área e intensidade. Feitiços curativos aplicados em indivíduos sob vitrificação avançada fecham as feridas através da substituição do tecido muscular lesionado por matéria translúcida dormente e estéril.
+
+### Itens, Equipamentos e Contramedidas
+
+- **Vitrificação de Equipamentos Comuns:** Armamentos forjados em ferro, armaduras de couro curtido e cabos de freixo têm sua flexibilidade degradada com a exposição prolongada, assumindo fragilidade idêntica à de cristal temperado. Lâminas ganham um corte agudo e implacável, mas podem partir-se em estilhaços em impactos diretos; cordas de arco rompem-se pela rigidez e poções líquidas congelam como ametista sólida.
+- **Equipamentos Quiescentes:**
+  - *Lâminas da Quietude:* Peças afiadas de porcelana fosca que retalham carne sem provocar ruído ou liberação hemorrágica abundante, impondo torpor e insensibilidade instantânea ao membro ferido.
+  - *Armaduras de Porcelana:* Conjuntos de placas leves e de acústica nula; reduzem consideravelmente o cansaço do utilizador em troca da drenagem contínua de sua temperatura interna e de sua resposta empática.
+  - *Pó de Vitrificação / Fragmentos Lilás:* Cristais moídos que, ao serem espalhados, geram zonas transitórias de vácuo acústico e desaceleração do movimento circundante.
+- **Contramedidas:** Manutenção de óleos de combustão pesada e queima prolongada; uso de lanternas estanques munidas de brasas duráveis protegidas por latão denso; porte de amuletos de memória intensa, consistindo em objetos imbuídos de carga emocional insubstituível aos quais o utilizador recorre mentalmente para não ceder à dormência psíquica.

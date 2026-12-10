@@ -1,0 +1,88 @@
+# As Três Facções e a Guerra Fria
+
+Geopolítica, Equilíbrio de Poder e Segredos Centrais do Cenário.
+
+---
+
+## 1. Dinâmica Política Geral
+
+O cenário opera sob uma tensão constante sustentada por um equilíbrio frágil entre três blocos de poder. As potências evitam a conflagração direta, recorrendo a guerras por procuração, espionagem sistemática e disputas silenciosas nas zonas de borda.
+
+- **Estrutura de Três Pontas:** Confronto ideológico e territorial direto entre o Time Azul e o Time Vermelho. O Time Amarelo atua como contraponto pragmático, detentor dos fluxos de suprimento e fiel absoluto da balança geopolítica.
+- **Estado de Guerra Fria:** As nações mantêm um impasse estratégico permanente. O confronto aberto entre o Time Azul e o Time Vermelho resultaria em destruição mútua; a certeza de que a aliança do Time Amarelo com qualquer um dos lados ditaria a aniquilação do agressor impede ofensivas de grande escala.
+- **Interação de Protagonistas:** A ausência de guerra formal viabiliza a livre circulação de grupos mistos entre fronteiras, zonas francas e postos comerciais, impulsionados pela contenção de ameaças globais como os surtos da Quiesis.
+- **Dualidade Estrutural:** Cada facção sustenta uma narrativa pública legítima, capaz de arregimentar heróis e súditos dedicados, enquanto sua cúpula oculta verdades comprometedoras que ameaçam o próprio tecido social da civilização.
+
+| Facção | Arquétipo Político | Visão da Quiesis | Função no Equilíbrio |
+| :--- | :--- | :--- | :--- |
+| **Time Azul** | Nobreza feudal, teocracia marcial e clero | Erradicação absoluta; flagelo herético | Força militar tradicional e blindagem moral |
+| **Time Vermelho** | Império centralizado, academias e arcanismo | Instrumentalização, controle e catalisador | Vanguarda tecnológica e autonomia mortal |
+| **Time Amarelo** | Liga mercantil, bancos e cartéis de navegação | Recurso estratégico e oportunidade comercial | Detentor logístico e contenção do avanço da Geada |
+
+---
+
+## 2. As Três Potências
+
+### Time Azul — Tradição, Fé e Erradicação
+
+![Reino Azul — Referência Visual](../../assets/images/reino-azul-referencia.jpg)
+
+- **Perfil Governamental e Social:** Estruturado em torno de linhagens de sangue antigas, ordens de cavalaria juramentadas e ordens eclesiásticas leais aos Deuses criadores. A sociedade venera a disciplina, a santidade do esforço físico e o valor inegociável da vida em seu estado natural.
+- **Postura Perante a Quiesis:** Erradicação intransigente. O frio anestésico da Quiesis é encarado como corrupção ontológica da carne e do espírito; todo sofrimento terreno é sagrado diante da apatia glacial.
+- **Discurso Público:** *"Somos o escudo inquebrantável da criação. Apenas sob a glória dos Deuses, a pureza das espadas juramentadas e a purificação de todo foco da Geada a humanidade continuará a existir."*
+- **Falha Estrutural e Lado Sombrio:** Rigidez dogmática e perseguições implacáveis. Populações desoladas, refugiados do frio ou doentes crônicos que buscam mitigar o sofrimento através do contato com a Geada são categorizados como hereges e sumariamente expurgados.
+- **A Verdade Oculta:** O colégio cardeal e a mais alta nobreza guardam relíquias e registros comprovando que a Quiesis teve origem em um erro cataclísmico cometido pelos próprios Deuses tutelares. A erradicação obsessiva da Geada visa, primariamente, aniquilar qualquer evidência física de que as divindades são falíveis.
+- **Religião Predominante:** Como nem todo Deus concede poderes de cura, a religião dominante no Reino Azul concentra-se fortemente nos Deuses ligados à cura e à preservação da vida, sustentando grande parte do prestígio político e do monopólio da Igreja.
+- **Controle da Magia Arcana:** A magia arcana é permitida, porém estritamente regulamentada e vigiada sob supervisão institucional constante (sem chegar ao extremo da escravização). Diversos magos, inclusive de outras regiões, concordam e apoiam essa tutela em prol da segurança coletiva.
+- **Postura sobre a Cura:** Detém o principal acesso à cura mágica divina (altamente eficaz, porém onerosa). Qualquer método de cura arcana baseado no uso da Quiesis é terminantemente abominado e considerado crime hediondo no reino.
+
+### Time Vermelho — Reforma, Ciência e Emancipação Mortal
+
+![Reino Vermelho — Referência Visual](../../assets/images/reino-vermelho-referencia.jpg)
+
+- **Perfil Governamental e Social:** Império meritocrático e pragmático, dominado por arcanistas, engenheiros e pensadores dissidentes. A veneração divina existe em círculos restritos, mas é oficialmente tratada como fraqueza de caráter e submissão irracional a entidades distantes.
+- **Postura Perante a Quiesis:** Domínio metódico. Compreendem a Geada como fenômeno termodinâmico-arcano que deve ser dissecado, isolado, replicado e adaptado para fins industriais e de defesa.
+- **Discurso Público:** *"Os altares oraram durante séculos e o mundo continuou a esfriar. A humanidade só terá soberania quando dominar as leis do cosmos pela ciência, magia e determinação mortal."*
+- **Divergência com o Azul:** Acusam os reinos azuis de escravidão voluntária, apontando que manter a humanidade de joelhos diante de dogmas arcaicos causará a extinção térmica do continente.
+- **Falha Estrutural e Lado Sombrio:** Utilitarismo desmedido e desumanização progressiva de cobaias em laboratórios arcanos. Operam sob a arrogância crônica de que podem canalizar uma entropia cósmica sem serem consumidos por ela.
+- **A Verdade Oculta:** O conselho magisterial oculto planeja usar as propriedades anômalas da Quiesis como condutor para sequestrar o nexo divino. A meta final da liderança imperial não é coexistir com a Geada, mas utilizar sua ressonância mágica para desbancar os Deuses e erguer arcanistas como guardiões definitivos da realidade.
+- **Liberdade Arcana:** Os magos desfrutam de ampla autonomia de pesquisa e prática institucional, impulsionando inovações velozes, mas também normalizando experimentos desumanos ou transgressões éticas em nome do progresso.
+- **Cura Quiescente (Ponto de Virada):** Aproveitando o alívio analgésico e as propriedades restauradoras anômalas da Quiesis, arcanistas oferecem tratamentos médicos populares muito mais acessíveis, quebrando o monopólio da cura clerical à custa do avanço silencioso dos efeitos da Geada.
+
+### Time Amarelo — Logística, Comércio e o Fiel da Balança
+
+![Reino Amarelo — Referência Visual](../../assets/images/reino-amarelo-referencia.jpg)
+
+- **Perfil Governamental e Social:** Confederação de portos livres, monarquias mercantis e sindicatos corporativos. Regidos por contratos vinculantes, concessões de crédito e diplomacia monetária.
+- **Postura Perante a Quiesis:** Monetização e contenção pragmática. Entendem a Geada como um vetor de risco a ser gerido através de contratos de monopólio e zonas de amortecimento.
+- **Poder de Barganha e Manutenção do Impasse:**
+  - **Alavanca com o Azul:** Fornece o produto estabilizador anti-Quiesis, matérias-primas e o financiamento que viabilizam as campanhas militares das cruzadas do Azul.
+  - **Alavanca com o Vermelho:** Supre os laboratórios imperiais com amostras protegidas de Quiesis, catalisadores químicos e escoamento comercial de suas invenções científicas.
+  - **Deterrente Bélico:** O acúmulo financeiro e a frota de mercenários garantem capacidade defensiva proporcional; qualquer tentativa de invasão acionaria imediatamente seu alinhamento com a facção concorrente.
+- **Discurso Público:** *"A fé não enche celeiros e a teoria não protege rotas comerciais. Mantemos as vias transitáveis, sustentamos o recurso que trava o gelo e evitamos o colapso dos povos através do equilíbrio neutro."*
+- **A Verdade Oculta:** As reservas do recurso estabilizador que refreia o congelamento estão em exaustão crítica ou exigem métodos ilegítimos de produção. O Time Amarelo financia escaramuças e espionagem para perpetuar a Guerra Fria, garantindo que nem o Azul consolide um monopólio teocrático nem o Vermelho alcance a supremacia tecnológica, o que arruinaria seus lucros e exporia a escassez iminente.
+- **Magia e Cura (Meio-Termo):** Adota abordagem pragmática e descentralizada, com regras ditadas por cada cidade-estado ou guilda mercantil. A respeito da cura quiescente, vigora uma cisão pública e comercial: enquanto facções e clínicas a comercializam como alívio de baixo custo, setores conservadores a evitam e rejeitam seus riscos.
+
+---
+
+## 3. Sistema de Saúde, Cura e Magia no Cenário
+
+A subsistência das populações do continente e a estabilidade das ordens políticas dependem diretamente do acesso aos cuidados de saúde, divididos entre a medicina mundana tradicional, os caros milagres clericais e a recente ruptura da medicina arcana.
+
+- **Medicina Não Mágica (Medieval):** Representa o método básico e mais difundido entre plebeus e trabalhadores. Limitada por técnicas arcaicas, não possui resposta para enfermidades graves, infecções profundas ou epidemias, recorrendo frequentemente a sangrias, cauterizações e amputações radicais.
+- **Cura Mágica Divina:** Restrita a sacerdotes juramentados às divindades tutelares associadas à preservação da vida. Apresenta eficácia absoluta — erradica moléstias, quebra maldições de forma instantânea e regenera membros perdidos —, porém seu alto custo e exigências devocionais a tornam restrita a nobres, altos clérigos ou abastados.
+- **Cura Arcana com Quiesis (Ruptura):** Desenvolvida pelo Time Vermelho e exportada clandestinamente, canaliza a anestesia da Geada Violeta para cauterizar feridas, aliviar dores atrozes e restaurar tecidos a uma fração do preço divino, embora condene os tratados ao pagamento paulatino do tributo térmico e espiritual da Quiesis.
+
+| Facção | Estatuto da Magia Arcana | Cura Comum (Não Mágica) | Cura Mágica e Quiescente |
+| :--- | :--- | :--- | :--- |
+| **Time Azul** | Permitida sob estrita regulação, vigilância e alvarás eclesiásticos | Praticada por boticas da Igreja e curandeiros autorizados | Monopólio da cura divina pura e cara; abominação e banimento da cura quiescente |
+| **Time Vermelho** | Livre pesquisa, autogoverno acadêmico e incentivo estatal | Suplantada progressivamente pela farmacologia arcana e clínica | Difusão da cura com Quiesis como serviço público acessível; rejeição ao clero |
+| **Time Amarelo** | Regulada por taxas de guildas e licenças comerciais municipais | Ampla oferta por corporações de ofício e hospitais de bordo | Mercado híbrido: venda de milagres azuis ou infusões quiescentes conforme o bolso |
+
+---
+
+## 4. Próximos Passos e Definições Abertas
+
+- **Propriedades do Recurso Amarelo:** Especificar a natureza física (mineral, fluido refinado ou artefato), o processo de extração, sua curva de escassez e o preço oculto exigido para desacelerar a Quiesis.
+- **Identidade Cultural e Nomenclatura:** Formular a designação canônica, heráldica, vestimentas e princípios de arquitetura de cada corte, diretoria e império.
+- **A Zona Cinzenta:** Mapear a região fronteiriça desmilitarizada onde caravanas de exploração contratam operadores autônomos, servindo de ponto de encontro para aventureiros de origens díspares.
