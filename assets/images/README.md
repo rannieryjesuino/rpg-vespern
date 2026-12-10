@@ -1,10 +1,19 @@
-# Imagens de Referência Visual
+# Imagens de Vespern
 
-Baixe os 4 arquivos `.jpg` do Google Drive (`Cenário do RPG`) e salve-os nesta pasta com os nomes abaixo para que todos os links do `README.md` e da documentação renderizem automaticamente no GitHub:
+Para criar arte nova, use a skill [`gerar-arte`](../../.claude/skills/gerar-arte/SKILL.md).
 
-| Arquivo no Google Drive | Nome esperado nesta pasta |
+## Referências oficiais
+
+| Arquivo | Uso |
 | :--- | :--- |
-| `Cenário do RPG/Estilo Artístico Padrão — Referência.jpg` | `estilo-artistico-padrao.jpg` |
-| `Cenário do RPG/02 - Reinos e Facções/Reino Azul — Referência Visual.jpg` | `reino-azul-referencia.jpg` |
-| `Cenário do RPG/02 - Reinos e Facções/Reino Vermelho — Referência Visual.jpg` | `reino-vermelho-referencia.jpg` |
-| `Cenário do RPG/02 - Reinos e Facções/Reino Amarelo — Referência Visual.jpg` | `reino-amarelo-referencia.jpg` |
+| `estilo-artistico-padrao.jpg` | Referência principal de traço, cor e tratamento de rosto |
+| `reino-azul-referencia.jpg` | Prancha do Reino Azul |
+| `reino-vermelho-referencia.jpg` | Prancha do Reino Vermelho |
+| `reino-amarelo-referencia.jpg` | Prancha do Reino Amarelo |
+| `referencias/` | Os 12 quadros das pranchas, recortados sem moldura nem título, para anexar no gerador |
+
+As pranchas valem para traço, arquitetura, roupa e paleta. A forma da Geada segue [o documento da Quiesis](../../docs/01-quiesis/conceito-estetica-ameacas.md), e os símbolos religiosos que aparecem nelas não são cânone.
+
+## Artes aprovadas
+
+Ficam em `personagens/`, `cenas/` e `criaturas/`. Cada imagem tem ao lado um `.md` de mesmo nome com o prompt usado.
