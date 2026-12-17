@@ -23,11 +23,29 @@ Em suma: um cosmos imóvel e silenciado extingue o sustento da divindade. Por es
 
 ---
 
-## 3. Pontos em Aberto (Para Desenvolvimento Posterior)
+## 3. Cosmologia Primordial e Origem da Quiesis *(Direção Definida)*
+
+> **Nota de cânone:** Esta seção estabelece a verdade interna do cenário e **não representa conhecimento público** entre os mortais de Vespern.
+
+### O Tudo e A Nada
+Em um passado extremamente remoto — anterior a deuses, planetas ou realidades — existiam apenas duas entidades primordiais muito acima dos deuses: **O Tudo** e **A Nada**. O universo simplesmente existe como manifestação direta de ambos. Embora possuam consciências separadas, são profundamente interligados — praticamente a mesma entidade dividida — sob uma lei paradoxal fundamental: **tudo é nada, e nada é tudo**.
+
+Nos primórdios desse universo, havia muita existência e pouco vazio. Com o passar de bilhões de anos, o vazio passou a superar absurdamente a existência, e o cosmos caminha inevitavelmente para se dissipar e desfazer, restando apenas frio e escuridão.
+
+### Os Deuses e o Erro Original
+A origem exata dos deuses ainda é indefinida (e pode permanecer como incógnita para sempre no cenário), mas eles tiveram papel fundamental na criação do sub-universo ou região cósmica em que Vespern se passa.
+
+Ao perceberem que o universo inevitavelmente teria um fim, os deuses tentaram preencher essa realidade com uma criação própria, eterna e livre de imperfeições — concebendo a ideia de criar a vida e seres vivos perfeitos. Contudo, os deuses ainda não haviam compreendido que *tudo é nada, e nada é tudo*: ao tentarem criar o "Tudo", acabaram criando algo que espalha ainda mais o "Nada" — a [Quiesis](../01-quiesis/conceito-estetica-ameacas.md).
+
+Por esse motivo, a Quiesis é extremamente antiga, anterior às próprias primeiras raças sencientes do cenário.
+
+---
+
+## 4. Pontos em Aberto (Para Desenvolvimento Posterior)
 
 | Eixo Temático | Opções e Variantes sob Análise | Implicações de Cenário |
 | :--- | :--- | :--- |
-| **Gênese da Quiesis vs. Deuses** | **Criadores da Chama:** Quiesis como frio invasor externo.<br>**Culpados (Segredo Oculto):** Quiesis nascida de luto/falha divina.<br>**Primeiras Vítimas:** Planos divinos já sofrem vitrificação. | Define o grau de confiabilidade dos deuses e se a salvação exige expiação ou defesa contra uma força forasteira. |
+| **Detalhamento do Erro Original e dos Deuses Envolvidos** | Definir em paralelo com o panteão quais deuses participaram diretamente da tentativa de criar a perfeição, bem como a relação exata entre esse experimento, a raça nativa da Quiesis e o surgimento posterior dos povos mortais. | Conecta a mitologia de criação diretamente às culpas divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
 | **Escala e Escopo do Panteão** | **Panteão Médio:** 6 a 10 deuses com papéis bem segmentados.<br>**Panteão Conciso:** 3 a 4 megadivindades arquetípicas.<br>**Natureza dos Deuses:** Falíveis e humanizados vs. forças cósmicas inescrutáveis. | Determina a granularidade das escolhas de classes divinas e o grau de aproximação emocional dos fiéis com suas crenças. |
 | **Canais de Manifestação** | **Sutil:** Presságios, sonhos, intuições e poder clerical tradicional.<br>**Físico/Ostensivo:** Avatares encarnados e relíquias que atuam como faróis térmicos contra a Geada. | Regula o tom narrativo entre um horror de sobrevivência silencioso ou uma fantasia épica de resistência ativa. |
 | **Fichário das Divindades** | Nomes litúrgicos, esferas de domínio, heráldica, tabus invioláveis, compatibilidade com as três facções e virtudes/penalidades mecânicas. | Fornece a fundação imediata para fichas de personagem e disputas políticas entre ordens templárias. |

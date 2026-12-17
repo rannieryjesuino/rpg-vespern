@@ -66,7 +66,30 @@ A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificaçõ
 
 ---
 
-## 6. Ameaças Ativas em Discussão *(Propostas — Não Canônico ainda)*
+## 6. Comportamento Territorial, Irreversibilidade e Núcleos *(Direção Definida)*
+
+A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#3-cosmologia-primordial-e-origem-da-quiesis-direção-definida).
+
+- **Autonomia frente às criaturas:** A Quiesis e sua raça nativa são muito próximas, mas não são a mesma coisa. A corrupção espalha-se pela realidade de forma autônoma, independentemente de existirem criaturas vivas na região — as criaturas atuam acelerando o avanço.
+- **Inabitabilidade absoluta:** Áreas dominadas pela Quiesis são completamente impossíveis de sobreviver ou existir para qualquer ser vivo conhecido, com exceção da raça nativa da corrupção.
+- **Irreversibilidade conhecida:** É conhecimento estabelecido no cenário que áreas já corrompidas permanecem tomadas mesmo após a eliminação das criaturas locais. No estado atual do mundo, não se conhece nenhum método capaz de purificar uma área já corrompida.
+- **Núcleos de corrupção:** Os núcleos das áreas de Quiesis existem de fato, mas no mundo do cenário são ainda mais teorizados por alguns estudiosos do que confirmados ou difundidos como certeza. Ninguém na história atual do cenário jamais conseguiu alcançar o núcleo de uma área de corrupção.
+
+---
+
+## 7. Raça Nativa da Quiesis *(Em Discussão — Nome Pendente)*
+
+> **Status:** Direção conceitual definida; nome oficial, estética detalhada, relação exata com o erro divino original e taxonomia de castas ainda em desenvolvimento.
+
+Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
+
+- **Habitat exclusivo e expansão:** Conseguem prosperar nas áreas dominadas pela Quiesis — onde nenhum outro ser vivo conhecido consegue existir — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
+- **Senciência e comunicação sobrenatural:** Trata-se de uma raça senciente que se comunica exclusivamente por meio de uma conexão sobrenatural.
+- **Mente de Colmeia (*Hive Mind*) e hierarquia:** Operam em uma estrutura coletiva hierárquica, abrangendo desde uma entidade principal no topo (arquétipo de "Rainha") até unidades de elite/comandantes e unidades menores ("bucha de canhão").
+
+---
+
+## 8. Ameaças Ativas em Discussão *(Propostas — Não Canônico ainda)*
 
 A Quiesis manifesta-se pragmaticamente como um sistema imunológico cósmico. Qualquer ocorrência de atrito térmico, ruído excessivo, agitação emocional súbita ou canalização mística é interpretada como um processo febril perturbador que o ambiente busca neutralizar e silenciar.
 
