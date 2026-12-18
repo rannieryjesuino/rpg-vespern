@@ -82,9 +82,11 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 ## 7. Raça Nativa da Quiesis *(Em Discussão — Nome Provisório)*
 
-> **Status:** Direção conceitual definida. **Khasma** (plural **Khasmas**) é o nome provisório. Nome definitivo, anatomia, origem da conexão coletiva e detalhes das castas continuam em aberto. Para a origem divina, ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#os-deuses-e-o-erro-original).
+> **Status:** Direção conceitual definida. **Khasma** (plural **Khasmas**) é o nome provisório. Nome definitivo, limites da variação anatômica, origem da conexão coletiva e detalhes das castas continuam em aberto. Para a origem divina, ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#os-deuses-e-o-erro-original).
 
-[Referências visuais dos Khasmas](../../assets/images/referencias/khasmas/README.md): estudos de conceito, sem fixar a anatomia.
+**Identidade visual (canônica):** As três [variantes da galeria dos Khasmas](../../assets/images/referencias/khasmas/README.md) coexistem no cenário. A anatomia pode variar, mas cada indivíduo deve ser reconhecível à primeira vista como um Khasma. As referências compartilham uma silhueta não humanoide, uma cabeça reconhecível e fissuras lilases luminosas como *kintsugi*, sem sugerir um corpo de porcelana.
+
+**Compartilhamento por proximidade:** Khasmas podem ter características diferentes e compartilhá-las quando estão próximos. Ainda não foi definido quais características podem ser compartilhadas, a que distância nem por quanto tempo.
 
 Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
 

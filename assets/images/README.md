@@ -18,6 +18,6 @@ As pranchas valem para traço, arquitetura, roupa e paleta. A forma da Geada seg
 
 Ficam em `personagens/`, `cenas/` e `criaturas/`. Cada imagem tem ao lado um `.md` de mesmo nome com o prompt usado.
 
-## Estudos de conceito
+## Referências por criatura
 
-- [Khasmas](referencias/khasmas/README.md): três referências visuais provisórias para as criaturas nativas da Quiesis.
+- [Khasmas](referencias/khasmas/README.md): três variantes visuais canônicas das criaturas nativas da Quiesis.
