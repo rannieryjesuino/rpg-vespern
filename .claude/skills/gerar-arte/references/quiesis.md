@@ -56,7 +56,7 @@ Absolute stillness: the whole place is a timeless tableau of milky porcelain, fr
 
 ## Pessoas afetadas
 
-A expressão é serena, nunca de dor ou fúria. Ninguém vira monstro.
+Nos exemplos humanos abaixo, a expressão é serena, nunca de dor ou fúria. Estes exemplos não definem estágios clínicos.
 
 **Início**
 ```text
@@ -68,10 +68,7 @@ Their face is strangely calm and unguarded, eyes clear but distant. Very thin vi
 Their expression is empty and peaceful. Patches of skin are milky, translucent and glass-smooth. The eyes are open and visible but waxy, the irises almost dissolved into the whites. A crust of fine lilac filigree clings to hair and clothing.
 ```
 
-**Final**
-```text
-A person preserved as a motionless monument of milky skin and crystal, upright and intact in an everyday pose, covered in fine lilac lace, with a peaceful face and waxy, iris-less eyes.
-```
+**Transformação final:** Consulte [Efeitos sobre Pessoas](../../../../docs/01-quiesis/conceito-estetica-ameacas.md#5-efeitos-sobre-pessoas-direção-definida). A anatomia final ainda está em discussão; não use uma estátua imóvel como desfecho nem apresente um estudo visual como referência oficial.
 
 ## Quiesis refinada (Reino Vermelho)
 

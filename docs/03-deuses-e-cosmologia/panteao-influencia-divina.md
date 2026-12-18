@@ -37,7 +37,7 @@ A origem exata dos deuses ainda é indefinida (e pode permanecer como incógnita
 
 Ao perceberem que o universo inevitavelmente teria um fim, os deuses tentaram preencher essa realidade com uma criação própria, eterna e livre de imperfeições — concebendo a ideia de criar a vida e seres vivos perfeitos. Contudo, os deuses ainda não haviam compreendido que *tudo é nada, e nada é tudo*: ao tentarem criar o "Tudo", acabaram criando algo que espalha ainda mais o "Nada" — a [Quiesis](../01-quiesis/conceito-estetica-ameacas.md).
 
-Por esse motivo, a Quiesis é extremamente antiga, anterior às próprias primeiras raças sencientes do cenário.
+Por esse motivo, a Quiesis é extremamente antiga, anterior aos povos mortais atuais. As criaturas nativas da Quiesis foram as primeiras formas de vida criadas pelos deuses na tentativa de produzir vida perfeita. Mais tarde, os deuses criaram os seres vivos atuais deliberadamente distintos dessas primeiras criações em sua forma física.
 
 ---
 
@@ -45,7 +45,7 @@ Por esse motivo, a Quiesis é extremamente antiga, anterior às próprias primei
 
 | Eixo Temático | Opções e Variantes sob Análise | Implicações de Cenário |
 | :--- | :--- | :--- |
-| **Detalhamento do Erro Original e dos Deuses Envolvidos** | Definir em paralelo com o panteão quais deuses participaram diretamente da tentativa de criar a perfeição, bem como a relação exata entre esse experimento, a raça nativa da Quiesis e o surgimento posterior dos povos mortais. | Conecta a mitologia de criação diretamente às culpas divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
+| **Detalhamento do Erro Original e dos Deuses Envolvidos** | Definir em paralelo com o panteão quais deuses participaram diretamente da tentativa de criar a perfeição, bem como os detalhes da tentativa original e da criação posterior dos povos mortais. | Conecta a mitologia de criação diretamente às culpas divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
 | **Escala e Escopo do Panteão** | **Panteão Médio:** 6 a 10 deuses com papéis bem segmentados.<br>**Panteão Conciso:** 3 a 4 megadivindades arquetípicas.<br>**Natureza dos Deuses:** Falíveis e humanizados vs. forças cósmicas inescrutáveis. | Determina a granularidade das escolhas de classes divinas e o grau de aproximação emocional dos fiéis com suas crenças. |
 | **Canais de Manifestação** | **Sutil:** Presságios, sonhos, intuições e poder clerical tradicional.<br>**Físico/Ostensivo:** Avatares encarnados e relíquias que atuam como faróis térmicos contra a Geada. | Regula o tom narrativo entre um horror de sobrevivência silencioso ou uma fantasia épica de resistência ativa. |
 | **Fichário das Divindades** | Nomes litúrgicos, esferas de domínio, heráldica, tabus invioláveis, compatibilidade com as três facções e virtudes/penalidades mecânicas. | Fornece a fundação imediata para fichas de personagem e disputas políticas entre ordens templárias. |

@@ -58,11 +58,14 @@ A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificaçõ
 
 ---
 
-## 5. Efeitos sobre Pessoas (Consolidado)
+## 5. Efeitos sobre Pessoas *(Direção Definida)*
 
 - **Sintomas Iniciais:** Serenidade extrema e atípica; erradicação de estados de alarme, pânico ou fúria; dificuldade progressiva de reter a memória de dores passadas; períodos de sono anormalmente pesados; tom de voz abafado; resfriamento periférico e surgimento de finas linhas arroxeadas na derme.
 - **Sintomas Avançados:** Perda substancial de propósitos e ambições terrenas; indiferença a juramentos e laços de sangue; conformismo perante o fim de todas as coisas; áreas corporais em vitrificação visível; olhos com brilho ceroso e perda de íris definida; crostas de filigrana fixadas aos cabelos e vestes.
-- **Estado Final:** O indivíduo permanece biologicamente conservado, mas esvaziado de volição. Não há transformação automática em abominação violenta: trata-se de um monumento imóvel de carne e cristal que não manifesta intenção de agir.
+- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. O tratamento de pessoas não implica que seja possível purificar uma área tomada pela Quiesis.
+- **Estado Final:** Se a corrupção chega ao fim, a pessoa se transforma em uma criatura da Quiesis. A vitrificação não é o desfecho definitivo.
+
+Os estágios individuais, a aparência de cada um, o limite exato para tratamento e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
 
 ---
 
@@ -77,9 +80,9 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 ---
 
-## 7. Raça Nativa da Quiesis *(Em Discussão — Nome Pendente)*
+## 7. Raça Nativa da Quiesis *(Em Discussão — Nome Provisório)*
 
-> **Status:** Direção conceitual definida; nome oficial, estética detalhada, relação exata com o erro divino original e taxonomia de castas ainda em desenvolvimento.
+> **Status:** Direção conceitual definida. **Khasma** (plural **Khasmas**) é o nome provisório. Nome definitivo, anatomia, origem da conexão coletiva e detalhes das castas continuam em aberto. Para a origem divina, ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#os-deuses-e-o-erro-original).
 
 Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
 
