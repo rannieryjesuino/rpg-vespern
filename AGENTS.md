@@ -14,7 +14,7 @@ Escreva em português do Brasil, com acentuação correta.
 | `docs/03-deuses-e-cosmologia/` | Panteão e a relação dos deuses com a Quiesis |
 | `docs/04-mundo-geografia-povos/` | Reservado: geografia, história, povos |
 | `assets/images/` | Referências visuais e artes aprovadas |
-| `.claude/skills/` | Fluxos de trabalho prontos. `.agents/skills/` só aponta para cá, para o Codex |
+| `.agents/skills/` e `.claude/skills/` | Skills e pontos de entrada. A skill de Khasmas tem fonte única em `.agents/skills/`. |
 
 ## Cânone
 
@@ -35,6 +35,8 @@ Cada tema tem um grau de maturação: **Consolidado**, **Direção Definida**, *
 - **Nomes provisórios:** o mundo (Vespern) e os reinos (Azul, Vermelho, Amarelo). Os docs também usam "Time Azul" para o mesmo bloco; em texto novo, prefira "Reino".
 
 ## Arte
+
+Para design, arte ou prompt de **Khasma nativo**, siga [Gerar Khasma](.agents/skills/gerar-khasma/SKILL.md). As instruções específicas de anatomia, olhos, textura e enquadramento prevalecem sobre o padrão geral. Para pessoa corrompida pela Quiesis, use o fluxo geral.
 
 Para qualquer pedido de imagem, prompt ou avaliação de arte, siga `.claude/skills/gerar-arte/SKILL.md`. Se a sua ferramenta não carrega skills sozinha, abra o arquivo e siga o passo a passo.
 

@@ -5,6 +5,8 @@ description: Gera imagens no estilo oficial de Vespern (nanquim, hachura, dark f
 
 # Gerar arte de Vespern
 
+Para Khasmas nativos, use [Gerar Khasma](../../../.agents/skills/gerar-khasma/SKILL.md). Não aplique as regras gerais de olhos visíveis ou granulação a eles.
+
 O resultado desta skill é a **imagem gerada**, acompanhada do prompt que a criou.
 
 - **Se você consegue gerar imagens** (ferramenta nativa, como no ChatGPT e no Gemini), gere. Não pare no prompt nem peça confirmação.

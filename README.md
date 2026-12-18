@@ -17,6 +17,8 @@ Repositório oficial de documentação, *worldbuilding* e referências visuais d
 - [`AGENTS.md`](AGENTS.md) — Regras de trabalho para agentes de IA neste repositório (o `CLAUDE.md` aponta para ele).
 - [`.claude/skills/gerar-arte/`](.claude/skills/gerar-arte/SKILL.md) — Skill que gera arte no estilo oficial (ou entrega o prompt, onde não houver gerador) e revisa o resultado.
 
+- [Gerar Khasma](.agents/skills/gerar-khasma/SKILL.md) — Skill compartilhada para variantes canônicas dos Khasmas e novos estudos de bestiário. No chat sem acesso ao repo, envie a skill, o [guia do prompt](.agents/skills/gerar-khasma/references/prompt.md) e as imagens relevantes da [galeria](assets/images/referencias/khasmas/README.md).
+
 ---
 
 ## Estilo Artístico Padrão
