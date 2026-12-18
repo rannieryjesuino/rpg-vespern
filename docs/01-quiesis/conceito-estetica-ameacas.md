@@ -84,6 +84,8 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 > **Status:** Direção conceitual definida. **Khasma** (plural **Khasmas**) é o nome provisório. Nome definitivo, anatomia, origem da conexão coletiva e detalhes das castas continuam em aberto. Para a origem divina, ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#os-deuses-e-o-erro-original).
 
+[Referências visuais dos Khasmas](../../assets/images/referencias/khasmas/README.md): estudos de conceito, sem fixar a anatomia.
+
 Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
 
 - **Habitat exclusivo e expansão:** Conseguem prosperar nas áreas dominadas pela Quiesis — onde nenhum outro ser vivo conhecido consegue existir — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
