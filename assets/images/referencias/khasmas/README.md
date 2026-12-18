@@ -15,3 +15,23 @@ Em comum: silhueta não humanoide, cabeça reconhecível e fissuras lilases lumi
 ## Silhueta compacta
 
 ![Khasma de silhueta compacta, com um grande vão central e cabeça inclinada](silhueta-compacta.jpg)
+
+## Referências adicionais para a skill
+
+Estudos enviados pelo autor para os arquétipos D–G do [guia de geração](../../../../.agents/skills/gerar-khasma/references/prompt.md#3-choose-a-structural-archetype-or-blend). Use as formas descritas no guia, não o fundo das imagens. Nas ilustrações F e G, use a segmentação e os vazios como referência sem reproduzir os apoios quadrúpedes.
+
+### D. Radial & Concentric
+
+![D. Radial & Concentric](radial-concentrico.jpg)
+
+### E. Lamellar & Layered
+
+![E. Lamellar & Layered](lamelar-em-camadas.jpg)
+
+### F. Segmented & Suspended
+
+![F. Segmented & Suspended](segmentado-suspenso.jpg)
+
+### G. Monolithic & Erosive
+
+![G. Monolithic & Erosive](monolitico-erosivo.jpg)

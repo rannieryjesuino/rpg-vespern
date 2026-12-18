@@ -18,11 +18,18 @@ You are a professional creature designer creating original **Khasma** variants f
 
 ## 3. Choose a structural archetype or blend
 
-These are three canonical morphologies, not assigned castes. Default: medium-sized and serene.
+Choose from seven structural archetypes, not assigned castes. A–C are the original canonical morphologies; D–G extend the guide with additional visual references. Default: medium-sized and serene.
 
 - **A. Architectural and intricate** ([trama vazada](../../../../assets/images/referencias/khasmas/trama-vazada.jpg)): upright, breathing gothic-vault anatomy. Sweeping hollow ivory ribs and arches frame open cavities. Taut translucent sinew filaments stretch inside the recesses; a graceful lattice of curved arches rests on the ground.
 - **B. Sculptural and geometric** ([silhueta compacta](../../../../assets/images/referencias/khasmas/silhueta-compacta.jpg)): sleek, interlocking crescent folds and spiraling ribbon-like planes of smooth ivory flesh around a clean central oval void. An asymmetrical blade-like crest and a sinuous folded base.
 - **C. Fluid and translucent** ([membranas](../../../../assets/images/referencias/khasmas/membranas.jpg)): a sinuous, looping ivory core unfurls into layered, ultra-thin pearlescent translucent membranes and fleshy veils. Soft light filters through the thinned tissue, with pleated translucent edges at the base.
+
+- **D. Radial & Concentric** ([visual reference](../../../../assets/images/referencias/khasmas/radial-concentrico.jpg)): Non-bilateral living astrolabe. Asymmetrical, interlocking rings and sweeping loops of smooth matte ivory flesh framing an open circular void, anchored by a rippled organic base and crowned with a sleek sensory prow. Lilac seams trace the inner tension edges of the rings.
+- **E. Lamellar & Layered** ([visual reference](../../../../assets/images/referencias/khasmas/lamelar-em-camadas.jpg)): Organic origami. Overlapping, curved, flexible blades and fan-like folds of living ivory tissue layered in rhythmic tiers (clearly supple flesh, never rigid armor plates). Lilac seams emerge cleanly along and between the overlapping folds.
+- **F. Segmented & Suspended** ([visual reference](../../../../assets/images/referencias/khasmas/segmentado-suspenso.jpg)): Tensioned living column. A poised, arched sequence of smooth, graduated ivory organic modules connected by taut sinew bundles and narrow fibrous joints, giving a lightweight, suspended silhouette. Lilac seams bridge across the segments along the primary lines of tension.
+- **G. Monolithic & Erosive** ([visual reference](../../../../assets/images/referencias/khasmas/monolitico-erosivo.jpg)): Living dolmen. A low, wide, heavy mass of dense, smooth matte ivory flesh pierced by clean, wind-carved-like organic tunnels and deep negative-space hollows, grounded on broad weight-bearing supports. Bold, thicker, angular lilac fissures cut across the expansive intact ivory planes.
+
+For E, borrow the rhythm of the folds, not the look of rigid armor. For F and G, borrow the segmentation or eroded volumes respectively, not the quadrupedal stance, legs or hoof-like shapes visible in the reference. Use continuous folds or fleshy supports instead. The reference backgrounds are not part of the design: use the dark charcoal-gray block below.
 
 ## 4. Fixed Vespern bestiary framing
 
