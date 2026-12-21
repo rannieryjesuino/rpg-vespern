@@ -1,6 +1,12 @@
 # Mundo, Geografia e Povos
 
-Espaço reservado para os próximos desenvolvimentos do cenário:
+## Elfos
+
+### Descanso élfico *(Direção Definida)*
+
+Nenhum elfo precisa dormir para se recuperar. Todos os elfos descansam em meditação durante quatro horas por dia.
+
+## Temas em desenvolvimento
 
 - Zona Neutra inicial de campanha
 - Mapas regionais e continentais

@@ -67,6 +67,12 @@ A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificaçõ
 
 Os estágios individuais, a aparência de cada um, o limite exato para tratamento e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
 
+### Íris lilases *(Direção Definida)*
+
+Depois dos primeiros sintomas e antes que a íris perca o contorno, algumas pessoas desenvolvem íris de um lilás acinzentado. De perto, na penumbra, percebe-se uma luminosidade muito tênue dentro da íris. A pupila ainda é visível. A luz não alcança as pálpebras nem ilumina o que está ao redor.
+
+Fica em aberto se esse sinal é comum, quanto tempo dura e se regride com o tratamento. Sua presença isolada não indica se a pessoa ainda pode recuperar o que perdeu.
+
 ---
 
 ## 6. Comportamento Territorial, Irreversibilidade e Núcleos *(Direção Definida)*

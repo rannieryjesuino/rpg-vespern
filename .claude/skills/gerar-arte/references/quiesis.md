@@ -63,6 +63,12 @@ Nos exemplos humanos abaixo, a expressão é serena, nunca de dor ou fúria. Est
 Their face is strangely calm and unguarded, eyes clear but distant. Very thin violet lines run under the skin of the fingers, neck and temples.
 ```
 
+**[Íris lilases](../../../../docs/01-quiesis/conceito-estetica-ameacas.md#íris-lilases-direção-definida)** (quando a descrição da pessoa indicar esse sinal)
+
+```text
+The irises are muted grey-lilac, still well defined around dark pupils. In dim light, a faint inner luminosity is visible within each iris at close range. No bloom, light spill on the eyelids, glowing whites or neon purple.
+```
+
 **Avançado** (exceção à regra dos olhos: aparecem, mas sem íris definida)
 ```text
 Their expression is empty and peaceful. Patches of skin are milky, translucent and glass-smooth. The eyes are open and visible but waxy, the irises almost dissolved into the whites. A crust of fine lilac filigree clings to hair and clothing.
