@@ -62,7 +62,7 @@ A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificaçõ
 
 - **Sintomas Iniciais:** Serenidade extrema e atípica; erradicação de estados de alarme, pânico ou fúria; dificuldade progressiva de reter a memória de dores passadas; períodos de sono anormalmente pesados; tom de voz abafado; resfriamento periférico e surgimento de finas linhas arroxeadas na derme.
 - **Sintomas Avançados:** Perda substancial de propósitos e ambições terrenas; indiferença a juramentos e laços de sangue; conformismo perante o fim de todas as coisas; áreas corporais em vitrificação visível; olhos com brilho ceroso e perda de íris definida; crostas de filigrana fixadas aos cabelos e vestes.
-- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. O tratamento de pessoas não implica que seja possível purificar uma área tomada pela Quiesis.
+- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. O tratamento de pessoas não implica que seja possível purificar uma Área de Quietude.
 - **Estado Final:** Se a corrupção chega ao fim, a pessoa se transforma em uma criatura da Quiesis. A vitrificação não é o desfecho definitivo.
 
 Os estágios individuais, a aparência de cada um, o limite exato para tratamento e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
@@ -80,9 +80,10 @@ Fica em aberto se esse sinal é comum, quanto tempo dura e se regride com o trat
 A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#3-cosmologia-primordial-e-origem-da-quiesis-direção-definida).
 
 - **Autonomia frente às criaturas:** A Quiesis e sua raça nativa são muito próximas, mas não são a mesma coisa. A corrupção espalha-se pela realidade de forma autônoma, independentemente de existirem criaturas vivas na região — as criaturas atuam acelerando o avanço.
-- **Inabitabilidade absoluta:** Áreas dominadas pela Quiesis são completamente impossíveis de sobreviver ou existir para qualquer ser vivo conhecido, com exceção da raça nativa da corrupção.
-- **Irreversibilidade conhecida:** É conhecimento estabelecido no cenário que áreas já corrompidas permanecem tomadas mesmo após a eliminação das criaturas locais. No estado atual do mundo, não se conhece nenhum método capaz de purificar uma área já corrompida.
-- **Núcleos de corrupção:** Os núcleos das áreas de Quiesis existem de fato, mas no mundo do cenário são ainda mais teorizados por alguns estudiosos do que confirmados ou difundidos como certeza. Ninguém na história atual do cenário jamais conseguiu alcançar o núcleo de uma área de corrupção.
+- **Núcleos de corrupção:** Uma **Área de Quietude** só se forma na presença de um núcleo (uma *Rainha*). Derramar ou concentrar grandes quantidades de Quiesis refinada numa região não basta. Para os mortais, a existência dos núcleos ainda é uma hipótese defendida por alguns estudiosos. Até hoje, ninguém alcançou um deles. A natureza e o funcionamento do núcleo continuam em aberto.
+- **Inabitabilidade absoluta:** Nenhum ser vivo conhecido consegue sobreviver numa Área de Quietude, com exceção dos Khasmas.
+- **Irreversibilidade conhecida:** Mesmo que se eliminem todas as criaturas locais, a Área de Quietude permanece tomada. No estado atual do mundo, não se conhece método capaz de purificá-la.
+- **Subáreas ou focos de contaminação:** O derramamento de um grande volume de Quiesis refinada pode criar um foco de contaminação. Esses focos são mais fracos que uma Área de Quietude. É possível combatê-los e, uma vez contidos, reverter a contaminação. Sem contenção, como pode ocorrer em regiões remotas, um foco pode se alastrar e atrair Khasmas ou levar à sua manifestação no local.
 
 ---
 
@@ -92,11 +93,13 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 **Identidade visual (canônica):** As três [variantes da galeria dos Khasmas](../../assets/images/referencias/khasmas/README.md) coexistem no cenário. A anatomia pode variar, mas cada indivíduo deve ser reconhecível à primeira vista como um Khasma. As referências compartilham uma silhueta não humanoide, uma cabeça reconhecível e fissuras lilases luminosas como *kintsugi*, sem sugerir um corpo de porcelana.
 
+**Invisibilidade:** Alguns Khasmas podem ficar invisíveis. Essa capacidade torna as emboscadas em regiões de Quiesis especialmente letais.
+
 **Compartilhamento por proximidade:** Khasmas podem ter características diferentes e compartilhá-las quando estão próximos. Ainda não foi definido quais características podem ser compartilhadas, a que distância nem por quanto tempo.
 
 Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
 
-- **Habitat exclusivo e expansão:** Conseguem prosperar nas áreas dominadas pela Quiesis — onde nenhum outro ser vivo conhecido consegue existir — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
+- **Habitat exclusivo e expansão:** Conseguem prosperar nas Áreas de Quietude — onde nenhum outro ser vivo conhecido consegue existir — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
 - **Senciência e comunicação sobrenatural:** Trata-se de uma raça senciente que se comunica exclusivamente por meio de uma conexão sobrenatural.
 - **Mente de Colmeia (*Hive Mind*) e hierarquia:** Operam em uma estrutura coletiva hierárquica, abrangendo desde uma entidade principal no topo (arquétipo de "Rainha") até unidades de elite/comandantes e unidades menores ("bucha de canhão").
 
