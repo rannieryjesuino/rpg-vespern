@@ -41,20 +41,20 @@ A penetração da Geada é primordialmente sedutora. O repouso antecipa-se ao ho
 
 A Geada Violeta propaga-se de maneira completamente silenciosa pelas superfícies, resfriando e solidificando a realidade de dentro para fora, sem o recurso a ventanias, nevascas atmosféricas ou brumas agitadas.
 
-- **Renda de Gelo:** Filigranas translúcidas depositam-se sobre paredes, monumentos, armaduras, vidraças, madeiramento de sustentação e corpos, compondo padrões refinados reminiscentes de bordados funerários.
+- **Renda de Gelo:** Uma película vítrea de lilás pálido acinzentado adere a pedra, madeira, juntas e quinas, com aspecto de vidro fosco ou porcelana fria. Linhas finíssimas gravadas na película lembram um astrolábio ou um diagrama celeste simples. São fragmentos de círculos concêntricos, arcos e tangentes, com pequenos nós e pontos geométricos. Os traços são tênues, meio apagados e falham de modo irregular. Cerca de 65% a 75% de cada círculo está apagado. O alinhamento dos fragmentos permite acompanhar o mesmo desenho de uma laje à seguinte, através das juntas, pelas paredes e sobre objetos adjacentes.
 - **Vitrificação:** A pele dos seres vivos torna-se leitosa e translúcida; pedras estruturais assumem o aspecto de vidro fosco lapidado; a madeira endurece com o toque de porcelana fria; as massas de água permanecem perfeitamente inertes e os cadáveres não entram em processo de decomposição.
 - **Partículas Imóveis:** Pontos minúsculos de tonalidade lilás e prateada flutuam em suspensão no ar, desprovidos de peso, rotação ou precipitação. Toda reverberação sonora dissipa-se rapidamente.
-- **Paleta de Referência:** Cores de saturação extremamente atenuada e atmosfera fúnebre (`#9B8FA8`, `#6F5D7A`, `#C7C0CC`, `#E8E5EA`, `#2D3446`, `#B8B3BA`, `#241B2E`). São estritamente vedados, como forma da Geada, motivos de flora exuberante, ramificações de aspecto orgânico (gavinhas enroladas, raízes, coral), chamas abertas, eletricidade, tons de vermelho vivo, verde tóxico ou mutações de carne hipertrófica.
+- **Paleta de Referência:** Lilás pálido acinzentado da película (`#9D8AB5`) e cores de saturação extremamente atenuada (`#9B8FA8`, `#6F5D7A`, `#C7C0CC`, `#E8E5EA`, `#2D3446`, `#B8B3BA`, `#241B2E`). A Geada ambiental não emite luz. Evite círculos completos, nítidos ou opacos, circuitos eletrônicos, glifos luminosos e interfaces brilhantes. Motivos florais, gavinhas, raízes, coral, chamas, eletricidade, brilho neon, vermelho vivo, verde tóxico e mutações de carne hipertrófica são vedados como forma da Geada.
 
 ### Progressão Ambiental (5 Estágios)
 
-A forma da Geada acompanha o avanço: linhas finíssimas com poucas ramificações discretas no Estágio 1, ramificações curtas e angulares no Estágio 2 e, do Estágio 3 em diante, malha de renda fechada e geométrica.
+A Geada ocupa superfícies cada vez maiores à medida que avança. Os fragmentos permitem reconhecer o desenho em áreas mais extensas, com o mesmo desgaste nos arcos.
 
-1. **Estágio 1 — Frio Estranho:** Ocorre um declínio gradual da temperatura ambiente; ruídos perdem o eco natural; as cores periféricas tornam-se desbotadas e finíssimas linhas lilás tornam-se visíveis nos cantos das estruturas.
-2. **Estágio 2 — Geada:** Consolidação de uma camada vítrea delgada, que avança em ramificações curtas e rentes à superfície; a respiração dos presentes condensa-se no ar de maneira persistente; a água líquida cessa sua agitação e chamas queimam sem qualquer crepitação.
-3. **Estágio 3 — Renda:** Manifestação de filigranas complexas de gelo que mimetizam rendas funerárias; paralisação do apodrecimento orgânico; poeira e cinzas ficam inertes e imóveis no meio do espaço físico.
-4. **Estágio 4 — Vitrificação:** A matéria inorgânica e orgânica adquire propriedades de porcelana ou vidro lapidado; perda total da irradiação de calor local; tecidos biológicos mortos permanecem íntegros sem decomposição.
-5. **Estágio 5 — Quietude:** A totalidade da área consolida-se como uma tela sem tempo nem vento. Ausência completa de ruído perceptível, inércia absoluta e paralisação termodinâmica.
+1. **Estágio 1 — Frio Estranho:** A temperatura cai, os ruídos perdem o eco e as cores periféricas desbotam. Vestígios quase apagados de arcos lilás, com traços finíssimos, aparecem nas juntas e quinas.
+2. **Estágio 2 — Geada:** A película vítrea delgada se estende rente às superfícies, com arcos curtos e falhados em lilás pálido. A respiração condensa-se no ar e ali permanece. A água fica parada como vidro, e as chamas queimam eretas e sem crepitar.
+3. **Estágio 3 — Renda:** A renda se reconhece pelo alinhamento de fragmentos gastos de círculos e tangentes, pontuados por pequenos nós. O desenho atravessa juntas e superfícies adjacentes. O ar está límpido, sem vento nem precipitação. Poeira, cinzas e minúsculos pontos lilás-prateados ficam imóveis no ar, e a decomposição cessa.
+4. **Estágio 4 — Vitrificação:** A matéria inorgânica e orgânica adquire propriedades de porcelana ou vidro lapidado. Os arcos lilases continuam meio apagados sobre a matéria vitrificada. Cessa a irradiação de calor local, e os tecidos mortos permanecem íntegros.
+5. **Estágio 5 — Quietude:** Toda a área se torna uma paisagem vitrificada e intacta, com vestígios de arcos lilases sobre as superfícies e água imóvel como vidro. Ausência completa de ruído perceptível e de vento, inércia absoluta e paralisação termodinâmica.
 
 ---
 
