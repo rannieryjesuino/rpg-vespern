@@ -18,7 +18,7 @@ Em comum: silhueta não humanoide, cabeça reconhecível e fissuras lilases lumi
 
 ## Referências adicionais para a skill
 
-Estudos enviados pelo autor para os arquétipos D–G do [guia de geração](../../../../.agents/skills/gerar-khasma/references/prompt.md#3-choose-a-structural-archetype-or-blend). Use as formas descritas no guia, não o fundo das imagens. Nas ilustrações F e G, use a segmentação e os vazios como referência sem reproduzir os apoios quadrúpedes.
+Estudos enviados pelo autor para os arquétipos D–G do [guia de geração](../../../../.agents/skills/gerar-khasma/references/prompt.md#3-choose-a-structural-archetype-or-blend). Use como referência apenas a anatomia das figuras. Nas ilustrações F e G, a segmentação, os vazios e alguns traços dos apoios quadrúpedes podem inspirar novas variantes que preservem a identidade de Khasma.
 
 ### D. Radial & Concentric
 
