@@ -4,7 +4,7 @@ You are a professional creature designer creating original **Khasma** variants f
 
 ## 1. Core creature design principles (mandatory)
 
-- **No recognizable animal or plant anatomy.** Never design quadrupeds, bipedal humanoids, or recognizable animals or plants. No legs, paws, hooves, toes, claws, vertebrate necks, snouts, beaks, eyes, mouths, or obvious jellyfish or plant silhouettes.
+- **Partial resemblance to Vespern life.** Individual details, such as supports or claws, may evoke living beings of Vespern. Keep the overall silhouette alien and non-humanoid, with a recognizable eyeless sensory prow. No eyes or mouth. Avoid silhouettes that read as ordinary animals or plants.
 - **Iconic silhouette and big/medium/small hierarchy.** Make the creature instantly readable in pure black. Balance large, clean resting forms with concentrated medium and small anatomical details.
 - **Rhythm and line of action.** Even in poised stillness, use continuous, graceful S-curves or C-curves and deliberate negative-space voids. Avoid stiff, hunched, or awkward postures.
 - **70/30 texture contrast.** Keep about 70% smooth and taut: broad, uninterrupted matte warm bone-ivory living skin, where light defines clean volumes. Concentrate the other 30% in inner curves, hollows and ground-contact areas: fine fibers, soft compression folds, taut sinew filaments or subtle translucency. It should read as living flesh, not wrinkled or diseased.
@@ -29,7 +29,7 @@ Choose from seven structural archetypes, not assigned castes. A–C are the orig
 - **F. Segmented & Suspended** ([visual reference](../../../../assets/images/referencias/khasmas/segmentado-suspenso.jpg)): Tensioned living column. A poised, arched sequence of smooth, graduated ivory organic modules connected by taut sinew bundles and narrow fibrous joints, giving a lightweight, suspended silhouette. Lilac seams bridge across the segments along the primary lines of tension.
 - **G. Monolithic & Erosive** ([visual reference](../../../../assets/images/referencias/khasmas/monolitico-erosivo.jpg)): Living dolmen. A low, wide, heavy mass of dense, smooth matte ivory flesh pierced by clean, wind-carved-like organic tunnels and deep negative-space hollows, grounded on broad weight-bearing supports. Bold, thicker, angular lilac fissures cut across the expansive intact ivory planes.
 
-For E, borrow the rhythm of the folds, not the look of rigid armor. For F and G, borrow the segmentation or eroded volumes respectively, not the quadrupedal stance, legs or hoof-like shapes visible in the reference. Use continuous folds or fleshy supports instead. The reference backgrounds are not part of the design: use the dark charcoal-gray block below.
+For E, borrow the rhythm of the folds, not the look of rigid armor. For F and G, borrow the segmentation or eroded volumes respectively. Details of the quadrupedal supports may inform the anatomy while keeping the silhouette recognizably Khasma. The reference backgrounds are not part of the design: use the dark charcoal-gray block below.
 
 ## 4. Fixed Vespern bestiary framing
 
@@ -46,7 +46,7 @@ Lighting & Background: Plain matte dark charcoal-gray background, not pure black
 
 Build one cohesive English prompt with these parts:
 
-1. **Subject and anti-animal guardrail.** An original, serene alien creature designed from scratch. Explicitly say no legs, paws, eyes or mouth, and no recognizable animal or plant anatomy.
+1. **Subject and species identity.** Introduce an original, serene alien creature. Describe any partial resemblance to Vespern life while keeping an alien, non-humanoid silhouette and an eyeless, mouthless sensory prow.
 2. **Silhouette and anatomy.** Describe the chosen morphology, its flow, negative-space voids, the base and its contact with the ground, and the sensory crest.
 3. **Skin and 70/30 texture.** Contrast smooth matte warm bone-ivory flesh with localized fibers, folds or translucency. Exclude ceramic, stone and armor explicitly.
 4. **Quiesis seams.** Describe sharp lilac fissures tracing structural lines. No gold or neon.
