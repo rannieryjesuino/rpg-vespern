@@ -91,9 +91,9 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 > **Status:** Direção conceitual definida. **Khasma** (plural **Khasmas**) é o nome provisório. Nome definitivo, limites da variação anatômica, origem da conexão coletiva e detalhes das castas continuam em aberto. Para a origem divina, ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#os-deuses-e-o-erro-original).
 
-**Adaptabilidade:** Os Khasmas podem transformar criaturas em seres da Quiesis e incorporar formas e características dos seres vivos de Vespern. A semelhança é parcial e pode aparecer em traços como apoios ou garras que lembrem os de animais.
+**Adaptabilidade:** Os Khasmas são criaturas adaptáveis. Transformam criaturas em seres da Quiesis e são capazes de absorver formas e características dos seres vivos de Vespern. Por isso, alguns lembram em parte esses seres, em traços como apoios ou garras, sem deixar de ser reconhecíveis como Khasmas.
 
-**Identidade visual (canônica):** As três [variantes da galeria dos Khasmas](../../assets/images/referencias/khasmas/README.md) coexistem no cenário. Cada indivíduo deve ser reconhecível à primeira vista como um Khasma pela silhueta estranha e não humanoide, pela proa sensorial com fendas e sem olhos, pela pele viva e fosca de cor marfim, pelos vãos na anatomia e pelas fissuras lilases luminosas como *kintsugi*.
+**Identidade visual (canônica):** As três [variantes da galeria dos Khasmas](../../assets/images/referencias/khasmas/README.md) coexistem no cenário. A anatomia pode variar, mas cada indivíduo deve ser reconhecível à primeira vista como um Khasma. As referências compartilham uma silhueta não humanoide, uma cabeça reconhecível e fissuras lilases luminosas como *kintsugi*, sem sugerir um corpo de porcelana.
 
 **Invisibilidade:** Alguns Khasmas podem ficar invisíveis. Essa capacidade torna as emboscadas em regiões de Quiesis especialmente letais.
 
