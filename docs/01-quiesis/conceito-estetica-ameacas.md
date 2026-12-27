@@ -54,7 +54,7 @@ A Geada ocupa superfícies cada vez maiores à medida que avança. Os fragmentos
 2. **Estágio 2 — Geada:** A película vítrea delgada se estende rente às superfícies, com arcos curtos e falhados em lilás pálido. A respiração condensa-se no ar e ali permanece. A água fica parada como vidro, e as chamas queimam eretas e sem crepitar.
 3. **Estágio 3 — Renda:** A renda se reconhece pelo alinhamento de fragmentos gastos de círculos e tangentes, pontuados por pequenos nós. O desenho atravessa juntas e superfícies adjacentes. O ar está límpido, sem vento nem precipitação. Poeira, cinzas e minúsculos pontos lilás-prateados ficam imóveis no ar, e a decomposição cessa.
 4. **Estágio 4 — Vitrificação:** A matéria inorgânica e orgânica adquire propriedades de porcelana ou vidro lapidado. Os arcos lilases continuam meio apagados sobre a matéria vitrificada. Cessa a irradiação de calor local, e os tecidos mortos permanecem íntegros.
-5. **Estágio 5 — Quietude:** Toda a área se torna uma paisagem vitrificada e intacta, com vestígios de arcos lilases sobre as superfícies e água imóvel como vidro. Ausência completa de ruído perceptível e de vento, inércia absoluta e paralisação termodinâmica.
+5. **Estágio 5 — Quietude:** Toda a área se torna uma paisagem vitrificada e intacta, com vestígios de arcos lilases sobre as superfícies e água imóvel como vidro. Ruído e vento quase desaparecem. Perto do [núcleo](#6-comportamento-territorial-irreversibilidade-e-núcleos-direção-definida), a ausência de ambos é completa, com inércia absoluta e paralisação termodinâmica.
 
 ---
 
@@ -85,7 +85,9 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 - **Autonomia frente às criaturas:** A Quiesis e sua raça nativa são muito próximas, mas não são a mesma coisa. A corrupção espalha-se pela realidade de forma autônoma, independentemente de existirem criaturas vivas na região — as criaturas atuam acelerando o avanço.
 - **Núcleos de corrupção:** Uma **Área de Quietude** só se forma na presença de um núcleo (uma *Rainha*). Derramar ou concentrar grandes quantidades de Quiesis refinada numa região não basta. Para os mortais, a existência dos núcleos ainda é uma hipótese defendida por alguns estudiosos. Até hoje, ninguém alcançou um deles. A natureza e o funcionamento do núcleo continuam em aberto.
-- **Inabitabilidade absoluta:** Nenhum ser vivo conhecido consegue sobreviver numa Área de Quietude, com exceção dos Khasmas.
+- **Intensidade desigual:** Uma Área de Quietude não é igualmente quieta em toda parte. Nas bordas, pessoas preparadas conseguem entrar e até lutar por um tempo limitado, sob risco de corrupção. Os efeitos se agravam em direção ao núcleo.
+- **Proximidade do núcleo:** Muito perto dele, nenhum ser vivo conhecido resiste, exceto os Khasmas. Os relatos divergem. Em alguns, a corrupção acelera até transformar a pessoa em criatura da Quiesis. Em outros, o próprio ar fica tão imóvel que não se consegue respirar.
+- **Tentativas esquecidas:** Ao longo da história, pouquíssimos tentaram chegar a um núcleo, todos de poder extraordinário. Ninguém conseguiu. Séculos separam uma tentativa da outra, e a maioria das pessoas já não lembra os detalhes.
 - **Irreversibilidade conhecida:** Mesmo que se eliminem todas as criaturas locais, a Área de Quietude permanece tomada. No estado atual do mundo, não se conhece método capaz de purificá-la.
 - **Subáreas ou focos de contaminação:** O derramamento de um grande volume de Quiesis refinada pode criar um foco de contaminação. Esses focos são mais fracos que uma Área de Quietude. É possível combatê-los e, uma vez contidos, reverter a contaminação. Sem contenção, como pode ocorrer em regiões remotas, um foco pode se alastrar e atrair Khasmas ou levar à sua manifestação no local.
 
@@ -105,7 +107,7 @@ A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteã
 
 Um conjunto próprio de criaturas ligadas à corrupção (referências conceituais: *Lefeus* de Tormenta e *Fractius/Slivers* de Magic: The Gathering).
 
-- **Habitat exclusivo e expansão:** Conseguem prosperar nas Áreas de Quietude — onde nenhum outro ser vivo conhecido consegue existir — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
+- **Habitat exclusivo e expansão:** Conseguem prosperar nas Áreas de Quietude — onde nenhum outro ser vivo conhecido consegue viver — e atuam como um dos principais vetores para espalhar e acelerar a corrupção.
 - **Senciência e comunicação sobrenatural:** Trata-se de uma raça senciente que se comunica exclusivamente por meio de uma conexão sobrenatural.
 - **Mente de Colmeia (*Hive Mind*) e hierarquia:** Operam em uma estrutura coletiva hierárquica, abrangendo desde uma entidade principal no topo (arquétipo de "Rainha") até unidades de elite/comandantes e unidades menores ("bucha de canhão").
 
