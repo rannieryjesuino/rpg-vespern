@@ -60,12 +60,16 @@ A Geada ocupa superfícies cada vez maiores à medida que avança. Os fragmentos
 
 ## 5. Efeitos sobre Pessoas *(Direção Definida)*
 
+A exposição prolongada à Quiesis pode levar a uma corrupção avançada.
+
 - **Sintomas Iniciais:** Serenidade extrema e atípica; erradicação de estados de alarme, pânico ou fúria; dificuldade progressiva de reter a memória de dores passadas; períodos de sono anormalmente pesados; tom de voz abafado; resfriamento periférico e surgimento de finas linhas arroxeadas na derme.
 - **Sintomas Avançados:** Perda substancial de propósitos e ambições terrenas; indiferença a juramentos e laços de sangue; conformismo perante o fim de todas as coisas; áreas corporais em vitrificação visível; olhos com brilho ceroso e perda de íris definida; crostas de filigrana fixadas aos cabelos e vestes.
-- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. O tratamento de pessoas não implica que seja possível purificar uma Área de Quietude.
+- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. Em casos avançados, só magia divina rara, de grande poder e alto custo, poderia reduzir a corrupção, provavelmente ao longo de um tratamento prolongado. O tratamento de pessoas não implica que seja possível purificar uma Área de Quietude.
 - **Estado Final:** Se a corrupção chega ao fim, a pessoa se transforma em uma criatura da Quiesis. A vitrificação não é o desfecho definitivo.
 
 Os estágios individuais, a aparência de cada um, o limite exato para tratamento e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
+
+**Lian (proposta de registro).** A exposição prolongada à Quiesis deixou Lian com uma corrupção avançada. Por enquanto, ela é o único caso desse tipo. A corrupção antiga permanece e limita sua resistência mental. Fisicamente, ela está bem. Se acumular nova corrupção, essa parte pode ser tratada pelos meios habituais. A rixa de Odran com Lian se deve mais à Quiesis do que à raça ou ao reino dela. Talvez Lian desconheça esse motivo e atribua a rixa à raça e ao reino.
 
 ### Íris lilases *(Direção Definida)*
 
