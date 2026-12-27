@@ -64,12 +64,12 @@ A exposição prolongada à Quiesis pode levar a uma corrupção avançada.
 
 - **Sintomas Iniciais:** Serenidade extrema e atípica; erradicação de estados de alarme, pânico ou fúria; dificuldade progressiva de reter a memória de dores passadas; períodos de sono anormalmente pesados; tom de voz abafado; resfriamento periférico e surgimento de finas linhas arroxeadas na derme.
 - **Sintomas Avançados:** Perda substancial de propósitos e ambições terrenas; indiferença a juramentos e laços de sangue; conformismo perante o fim de todas as coisas; áreas corporais em vitrificação visível; olhos com brilho ceroso e perda de íris definida; crostas de filigrana fixadas aos cabelos e vestes.
-- **Tratamento:** Antes que a corrupção avance demais, é possível tratá-la e reverter parcialmente seus efeitos, mas nunca eliminá-la por completo. Em casos avançados, só magia divina rara, de grande poder e alto custo, poderia reduzir a corrupção, provavelmente ao longo de um tratamento prolongado. O tratamento de pessoas não implica que seja possível purificar uma Área de Quietude.
+- **Tratamento:** A corrupção leve pode ser eliminada por completo com tratamento comum. A corrupção avançada deixa marcas e só pode ser reduzida com magia divina rara, de grande poder e alto custo, provavelmente ao longo de um tratamento prolongado. O tratamento de pessoas não implica que seja possível purificar uma Área de Quietude.
 - **Estado Final:** Se a corrupção chega ao fim, a pessoa se transforma em uma criatura da Quiesis. A vitrificação não é o desfecho definitivo.
 
-Os estágios individuais, a aparência de cada um, o limite exato para tratamento e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
+Os estágios individuais, a aparência de cada um, o limite exato entre a corrupção leve e a avançada e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
 
-**Lian (proposta de registro).** A exposição prolongada à Quiesis deixou Lian com uma corrupção avançada. Por enquanto, ela é o único caso desse tipo. A corrupção antiga permanece e limita sua resistência mental. Fisicamente, ela está bem. Se acumular nova corrupção, essa parte pode ser tratada pelos meios habituais. A rixa de Odran com Lian se deve mais à Quiesis do que à raça ou ao reino dela. Talvez Lian desconheça esse motivo e atribua a rixa à raça e ao reino.
+**Lian.** O contato prolongado com a Quiesis deixou Lian com uma corrupção avançada, que os tratamentos comuns já não alcançam. Ela está bem fisicamente, mas mal mentalmente. Se acumular corrupção nova, essa parte ainda pode ser tratada. Por enquanto, é a única entre os personagens do jogo nessa condição. A rixa de Odran com ela vem mais da Quiesis do que da raça ou do reino. Talvez Lian não saiba disso e a atribua à rivalidade entre anão e elfa, entre o Azul e o Vermelho.
 
 ### Íris lilases *(Direção Definida)*
 
