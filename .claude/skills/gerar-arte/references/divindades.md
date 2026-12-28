@@ -33,21 +33,21 @@ Também estão aprovados no **Lote 2** e no **Lote 3** (completando o panteão d
 - [`assets/images/deuses/daliya-dancarina.png`](../../../../assets/images/deuses/daliya-dancarina.png) — **#6 Daliya — Dançarina** (variante canônica).
 - [`assets/images/deuses/daliya-matriarca.png`](../../../../assets/images/deuses/daliya-matriarca.png) — **#6 Daliya — Matriarca** (variante canônica).
 - [`assets/images/deuses/raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png) — **#4 Raizan — O Duelista Eterno** (padrão Vermelho; exceção aprovada de retrato frontal).
-- [`assets/images/deuses/taoren-padrao.png`](../../../../assets/images/deuses/taoren-padrao.png) — **#5 Taoren — O Artesão Inacabado** (padrão Vermelho, China imperial).
+- [`assets/images/deuses/taoren-padrao.png`](../../../../assets/images/deuses/taoren-padrao.png) — **#5 Taoren — O Artesão Inacabado** (padrão Vermelho, China imperial; *arte aguarda atualização para o símbolo oficial novo*).
 - [`assets/images/deuses/naledi-padrao.png`](../../../../assets/images/deuses/naledi-padrao.png) — **#7 Naledi — A Guardiã dos Nomes** (padrão Amarelo, sul da África).
 - [`assets/images/deuses/solenne-amarelo.png`](../../../../assets/images/deuses/solenne-amarelo.png) — **#1 Solenne — variante do Reino Amarelo** (sul da África; guardada para uso futuro no jogo; a padrão continua sendo `solenne-padrao.png`).
 
-| Deus | Nome | Símbolo sagrado canônico | Prancha em `assets/images/deuses/` |
-| :--- | :--- | :--- | :--- |
-| **#1** | **Solenne** | **Opção A — A Chama nas Mãos** | [`simbolos-solenne-opcoes.jpg`](../../../../assets/images/deuses/simbolos-solenne-opcoes.jpg) *(ignorar B e C)* |
-| **#2** | **Vaelor** | **Opção C — O Elo Quadrado** | [`simbolos-vaelor-opcoes.jpg`](../../../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(ignorar A e B)* |
-| **#3** | **Mizuha** | **Opção B — Broto na Onda** | [`simbolos-mizuha-opcoes.jpg`](../../../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(ignorar A e C)* |
-| **#4** | **Raizan** | **Opção C — A Cicatriz** | [`simbolos-raizan-opcoes.png`](../../../../assets/images/deuses/simbolos-raizan-opcoes.png) *(ignorar A e B)* |
-| **#5** | **Taoren** | **Opção A — A Peça que Falta** | [`simbolos-taoren-opcoes.png`](../../../../assets/images/deuses/simbolos-taoren-opcoes.png) *(ignorar B e C)* |
-| **#6** | **Daliya** | **Opção C — A Taça e a Flor** | [`simbolos-daliya-opcoes.jpg`](../../../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(ignorar A e B)* |
-| **#7** | **Naledi** | **Opção B — O Portal da Lua Cheia** | [`simbolos-naledi-opcoes.png`](../../../../assets/images/deuses/simbolos-naledi-opcoes.png) *(ignorar A e C)* |
+| Deus | Nome | Símbolo sagrado oficial | Arquivo oficial em `assets/images/deuses/simbolos/` | Prancha histórica |
+| :--- | :--- | :--- | :--- | :--- |
+| **#1** | **Solenne** | **Opção A — A Chama nas Mãos** | [`simbolo-solenne.svg`](../../../../assets/images/deuses/simbolos/simbolo-solenne.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-solenne.png) | [`simbolos-solenne-opcoes.jpg`](../../../../assets/images/deuses/simbolos-solenne-opcoes.jpg) *(ignorar B e C)* |
+| **#2** | **Vaelor** | **Opção C — O Elo Quadrado** | [`simbolo-vaelor.svg`](../../../../assets/images/deuses/simbolos/simbolo-vaelor.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-vaelor.png) | [`simbolos-vaelor-opcoes.jpg`](../../../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(ignorar A e B)* |
+| **#3** | **Mizuha** | **Opção B — Broto na Onda** | [`simbolo-mizuha.svg`](../../../../assets/images/deuses/simbolos/simbolo-mizuha.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-mizuha.png) | [`simbolos-mizuha-opcoes.jpg`](../../../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(ignorar A e C)* |
+| **#4** | **Raizan** | **Opção C — A Cicatriz** | [`simbolo-raizan.svg`](../../../../assets/images/deuses/simbolos/simbolo-raizan.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-raizan.png) | [`simbolos-raizan-opcoes.png`](../../../../assets/images/deuses/simbolos-raizan-opcoes.png) *(ignorar A e B)* |
+| **#5** | **Taoren** | **Opção G — O Vaso a Meio** | [`simbolo-taoren.svg`](../../../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-taoren.png) | [`simbolos-taoren-opcoes-2.png`](../../../../assets/images/deuses/simbolos-taoren-opcoes-2.png) *(ignorar H e I; prancha antiga descartada)* |
+| **#6** | **Daliya** | **Opção C — A Taça e a Flor** | [`simbolo-daliya.svg`](../../../../assets/images/deuses/simbolos/simbolo-daliya.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-daliya.png) | [`simbolos-daliya-opcoes.jpg`](../../../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(ignorar A e B)* |
+| **#7** | **Naledi** | **Opção B — O Portal da Lua Cheia** | [`simbolo-naledi.svg`](../../../../assets/images/deuses/simbolos/simbolo-naledi.svg) / [PNG](../../../../assets/images/deuses/simbolos/simbolo-naledi.png) | [`simbolos-naledi-opcoes.png`](../../../../assets/images/deuses/simbolos-naledi-opcoes.png) *(ignorar A e C)* |
 
-Todos os 7 deuses maiores já têm símbolo sagrado canônico aprovado. Para criar novos símbolos (por exemplo, cultos menores ou variantes), aplique o **teste do graveto na areia**: 2–3 traços fortes, legíveis em 24×24 px e em vitral, ligados ao domínio (não à cultura do Reino), mudando apenas material/estilização entre os Reinos.
+Todos os 7 deuses maiores têm símbolo sagrado oficial em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `.png`). **Use esses arquivos como referência e não redesenhe o símbolo a partir de prompt de imagem.** O SVG é a fonte oficial do desenho, usa `currentColor` e tem dourado padrão `#C9A45C`. Para criar novos símbolos (por exemplo, cultos menores ou variantes), aplique o **teste do graveto na areia**: 2–3 traços fortes, legíveis em 24×24 px e em vitral, ligados ao domínio (não à cultura do Reino), mudando apenas material/estilização entre os Reinos.
 
 ## Prompt e revisão
 
