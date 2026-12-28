@@ -69,7 +69,7 @@ A exposição prolongada à Quiesis pode levar a uma corrupção avançada.
 
 Os estágios individuais, a aparência de cada um, o limite exato entre a corrupção leve e a avançada e a natureza das sequelas continuam em aberto. Os cinco estágios da seção anterior descrevem o ambiente, não uma escala clínica.
 
-**Lian.** O contato prolongado com a Quiesis deixou Lian com uma corrupção avançada, que os tratamentos comuns já não alcançam. Ela está bem fisicamente, mas mal mentalmente. Se acumular corrupção nova, essa parte ainda pode ser tratada. Por enquanto, é a única entre os personagens do jogo nessa condição. A rixa de Odran com ela vem mais da Quiesis do que da raça ou do reino. Talvez Lian não saiba disso e a atribua à rivalidade entre anão e elfa, entre o Azul e o Vermelho.
+**Lian.** O contato prolongado com a Quiesis deixou Lian com uma corrupção avançada, que os tratamentos comuns já não alcançam. Ela está bem fisicamente, mas mal mentalmente. Se acumular corrupção nova, essa parte ainda pode ser tratada. Por enquanto, é a única entre os personagens do jogo nessa condição. A rixa de Odran com ela vem mais da Quiesis do que da raça ou do reino. Talvez Lian não saiba disso e a atribua à rivalidade entre anão e elfa, entre o Azul e o Vermelho. Para personalidade, histórico e motivações dos dois, ver [Personagens](../04-mundo-geografia-povos/personagens.md).
 
 ### Íris lilases *(Direção Definida)*
 
