@@ -7,7 +7,7 @@
 - **Devoção com Impacto Mecânico e Narrativo:** O vínculo com uma divindade é bilateral. Seguir um deus exige a observância de deveres e restrições próprias do culto, gerando contrapartidas narrativas e mecânicas (a serem detalhadas conforme a escolha do sistema de regras definitivo).
 - **Presença nos Três Reinos e Ausência de "Mal Puro":** Não há deuses de "mal puro". Todos os 7 deuses são venerados nos três Reinos em escalas diferentes — nenhum reino fica sem devotos de algum deus. Podem existir cultos mal vistos, e a expressão de fé e culto varia radicalmente entre deuses e entre reinos.
 - **Regra Global de Representações Regionais:** Um mesmo deus pode ter representações, nomes ou variantes e expressões de culto diferentes entre os Reinos — mantendo o mesmo gênero, gêneros diferentes, sem sexo aparente ou até em forma não-humanoide. A **aparência e o nome "padrão/cânone"** de cada divindade são sempre os do Reino onde seu culto é maior.
-- **Sol e Lua no Panteão:** O **Sol** é associado a **#1 Solenne** (dia, calor, cura). A **Lua** é associada a **#7** (noite, memória que brilha no escuro, funerais e *undead*). Existe ainda uma variação regional no Reino Amarelo que associa as **marés da Lua** ao **#3 (Natureza e Instinto)**.
+- **Sol e Lua no Panteão:** O **Sol** é associado a **#1 Solenne** (dia, calor, cura). A **Lua** é associada a **#7** (noite, memória que brilha no escuro, funerais e *undead*). Existe ainda uma variação regional no Reino Amarelo em que marinheiros associam as **marés da Lua** a **#3 Mizuha (Natureza e Instinto)**.
 - **Politeísmo Prático:** Não é incomum que mortais cultuem mais de um deus conforme a necessidade, mantendo um patrono principal e outros secundários.
 - **Manifestação e Influência:** Os deuses **não possuem avatares físicos**. Existem seres muito abençoados que o povo chama de "semideuses" ou "reencarnações" de um deus, mas não são avatares nem reencarnações de fato — trata-se de crença popular. As divindades influenciam o mundo **indiretamente** de forma relevante, nunca diretamente. Relatos de conversas diretas com deuses permanecem em **ambiguidade deliberada** (nem confirmados nem negados no cânone).
 - **Dependência Ontológica dos Mortais:** O poder, a lucidez e a subsistência divina estão atrelados ao plano mortal. Os deuses alimentam-se de devoção, orações, paixões, atritos e pulsões de vida dos seres vivos.
@@ -17,16 +17,16 @@
 
 ## 2. Base dos 7 Deuses Maiores *(Direção Definida — Sujeita a Revisões)*
 
-> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. O **Lote 1 (#1 Solenne e #2 Vaelor)** já possui nome próprio, retrato-âncora e símbolo sagrado canônico aprovados (ver [Direção de Arte das Divindades](direcao-arte-divindades.md)). **Nomes próprios, personalidades individuais, aparências oficiais e símbolos sagrados dos deuses #3 a #7 continuam em aberto**, e esta tabela permanece sujeita a revisões futuras.
+> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. O **Lote 1 (#1 Solenne e #2 Vaelor)** e o **Lote 2 (#3 Mizuha e #6 Daliya)** já possuem nome próprio, retratos-âncora e símbolos sagrados canônicos aprovados (ver [Direção de Arte das Divindades](direcao-arte-divindades.md)). **Nomes próprios, personalidades individuais, aparências oficiais e símbolos sagrados dos deuses #4, #5 e #7 continuam em aberto**, e esta tabela permanece sujeita a revisões futuras.
 
 | # | Nome | Esfera / Arquétipo | Cura Mágica | Vínculo e Culto nos Reinos |
 | :--- | :--- | :--- | :--- | :--- |
 | **#1** | **Solenne** | **Preservação e Amparo** *(Sol)* | **Sim** (foco principal/institucional) | Padrão no Reino Azul; culto principal: **Igreja da Cura**. Símbolo: *A Chama nas Mãos* (opção A). Devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul). |
 | **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain**. Símbolo: *O Elo Quadrado* (opção C). |
-| **#3** | *Em aberto* | **Natureza e Instinto** | **Sim** (primal/orgânica) | Formas de culto bem distintas entre Reino Vermelho, Reino Azul e Reino Amarelo (ver detalhamento abaixo). |
+| **#3** | **Mizuha** | **Natureza e Instinto** | **Sim** (primal/orgânica) | Padrão feminino no Reino Vermelho (estilo xintoísta, sem clero central). Símbolo: *Broto na Onda* (opção B). Formas bem distintas entre os reinos (ver detalhamento abaixo). |
 | **#4** | *Em aberto* | **Conflito e Coragem** | Não | Presente nos três Reinos em escalas diferentes (cultos ainda a detalhar). |
 | **#5** | *Em aberto* | **Criação e Conhecimento** | Não | Maior afinidade no Reino Vermelho (onde sua face artesã/estudiosa sobrevive ao secularismo). |
-| **#6** | *Em aberto* | **Desejo, Sorte e Liberdade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (ver nota do Lote 2 abaixo). |
+| **#6** | **Daliya** | **Desejo, Sorte, Liberdade e Fertilidade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (*Senhora da Romã*, com *Dançarina* e *Matriarca* também canônicas). Símbolo: *A Taça e a Flor* (opção C). |
 | **#7** | *Em aberto* | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Tornou os Khasmas mortais por fatores externos no Erro Original. Base teológica de ancestrais, memória, funerais e necromancia. |
 
 ### Detalhamento Preliminar
@@ -34,22 +34,27 @@
 #### #1 Solenne — Preservação e Amparo *(Cura: Sim — foco principal | Lote 1 fechado)*
 - **Culto e contexto:** Principal divindade do Reino Azul (padrão). Associada ao **Sol** (dia, calor e cura). Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. Na iconografia padrão, é a **Guardiã de Mãos Sangrando / estigmas solares**. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
 - **Símbolo sagrado canônico:** **A Chama nas Mãos** — **opção A** em [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg).
-- **Retrato-âncora oficial:** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lote-1)).
+- **Retrato-âncora oficial:** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-e-2)).
 - **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
 - **Restrições (*Anathema*):** usar ou aceitar cura quiescente; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
 
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
 - **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
 - **Símbolo sagrado canônico:** **O Elo Quadrado** — **opção C** em [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg).
-- **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lote-1)).
+- **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-e-2)).
 - **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição.
 - **Restrições (*Anathema*):** quebrar voto solene; abandonar posto ou aliados sob sua guarda; fomentar anarquia.
 
-#### #3 Natureza e Instinto *(Cura: Sim — primal/orgânica)*
+#### #3 Mizuha — Natureza e Instinto *(Cura: Sim — primal/orgânica | Lote 2 fechado)*
+- **Nome e aparência padrão:** **Reino Vermelho**, **feminina**, culto de estilo xintoísta sem clero central.
+- **Aparência padrão:** raposa branca sagrada de proporções humanoides, galhada viva com folhas e flores vermelhas, vestes xintoístas brancas e vermelhas com corda sagrada (*shimenawa*) e tiras de papel (*shide*), cauda que vira névoa.
+- **Símbolo sagrado canônico:** **Broto na Onda** (um broto que nasce de uma onda entrelaçada) — **opção B** em [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg).
+- **Retrato-âncora oficial:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-e-2)).
 - **Culto por reino:**
   - **Reino Vermelho:** estilo xintoísmo — santuários locais e espíritos, sem clero central (explicitamente sem estética budista, para não encostar na Quietude).
   - **Reino Azul:** druidismo e xamanismo tradicional.
-  - **Reino Amarelo:** altares de cais e encruzilhadas inspirados no Mediterrâneo antigo e na Rota da Seda (pedra, sal, especiarias, incenso, fitas e amuletos de bronze de animais) como forma principal, e tendas de erveiros/bênçãos em bazares como forma secundária. Há também uma **variação regional** no Reino Amarelo que associa as **marés da Lua** ao #3.
+  - **Reino Amarelo:** altares de cais e encruzilhadas inspirados no Mediterrâneo antigo e na Rota da Seda (pedra, sal, especiarias, incenso, fitas e amuletos de bronze de animais) como forma principal, e tendas de erveiros/bênçãos em bazares como forma secundária. Há também uma **variação regional** no Reino Amarelo em que marinheiros ligam a ela as **marés da Lua**.
+- **Povos-fera (*beastkin*) *(hipótese em aberto)*:** existem povos-fera em Vespern (raposa, guaxinim, lobo etc.), com proporções humanoides sérias (referência de nível anatômico: *Unicorn Overlord* — **não** é referência de estilo de arte). O autor apontou que eles **provavelmente** são tidos como filhos de Mizuha; isso permanece registrado como **hipótese em aberto**, não como cânone fechado.
 - **Deveres (*Edicts*):** respeitar ciclos naturais e ofertar antes de tomar da terra ou do mar; caçar sem desperdício; proteger rotas e bichos.
 - **Restrições (*Anathema*):** profanar ou desperdiçar fontes de vida (rios, colheitas, crias); aprisionar a natureza por luxo; facilitar a Quiesis na terra viva.
 
@@ -62,8 +67,13 @@
 - **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; questionar dogmas cegos.
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
 
-#### #6 Desejo, Sorte e Liberdade *(Cura: Sim — alívio/vitalidade)*
-- **Culto e contexto:** Maior afinidade no Reino Amarelo (**nota adiantada do Lote 2:** padrão **feminino** no Reino Amarelo, também cultuada pela **fertilidade e filhos**). Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
+#### #6 Daliya — Desejo, Sorte, Liberdade e Fertilidade *(Cura: Sim — alívio/vitalidade | Lote 2 fechado)*
+- **Nome e aparência padrão:** **Reino Amarelo**, **feminina**, também cultuada pela **fertilidade e filhos**. Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
+- **Símbolo sagrado canônico:** **A Taça e a Flor** (tigela em meia-lua com flor de três pétalas) — **opção C** em [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg).
+- **Três representações canônicas** (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-e-2)):
+  - **Senhora da Romã *(Padrão)*:** sedas de vinho, açafrão e turquesa, romã partida na mão, dados e moedas em órbita — [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png).
+  - **Dançarina:** véus, guizos nos pulsos e desenhos dourados na pele; comum em tavernas e bordéis — [`daliya-dancarina.png`](../../assets/images/deuses/daliya-dancarina.png).
+  - **Matriarca:** mulher madura de veludo ocre, taça e lanternas; comum em lares e também em alguns bordéis — [`daliya-matriarca.png`](../../assets/images/deuses/daliya-matriarca.png).
 - **Deveres (*Edicts*):** viver intensamente; celebrar prazer consentido, arte e vínculo; defender liberdade e arriscar.
 - **Restrições (*Anathema*):** impor servidão ou policiamento moral sobre prazer consentido alheio; violar hospitalidade; sufocar a própria vontade.
 
@@ -112,7 +122,8 @@ Por esse motivo, a Quiesis é extremamente antiga, anterior aos povos mortais at
 
 | Eixo Temático | O que Falta Definir | Implicações de Cenário |
 | :--- | :--- | :--- |
-| **Identidade dos Deuses #3 a #7** | Nomes próprios, personalidades individuais, egos específicos, aparências oficiais, símbolos sagrados e eventuais revisões da tabela-base *(Lote 1 — #1 Solenne e #2 Vaelor — já fechado)*. | Consolida o fichário definitivo das divindades, a liturgia e as referências visuais de cada culto. |
+| **Identidade dos Deuses #4, #5 e #7** | Nomes próprios, personalidades individuais, egos específicos, aparências oficiais, símbolos sagrados e eventuais revisões da tabela-base *(Lote 1 — #1 Solenne e #2 Vaelor — e Lote 2 — #3 Mizuha e #6 Daliya — já fechados)*. | Consolida o fichário definitivo das divindades, a liturgia e as referências visuais de cada culto. |
+| **Povos-fera (*beastkin*) e Mizuha** | Confirmar se os povos-fera (raposa, guaxinim, lobo etc.) são tidos como filhos de Mizuha, além de cultura e ancestralidade jogável. | Define a relação religiosa entre povos-fera e o culto de Mizuha; referência anatômica: *Unicorn Overlord* (não é referência de estilo de arte). |
 | **Cultos e Entidades Menores** | Detalhar cultos menores, ordens, santos, espíritos e entidades abaixo dos 7 deuses maiores, bem como expressões regionais ainda não descritas (ex.: #4 e #7 em cada reino). | Dá profundidade local às crenças nos três Reinos e enriquece o politeísmo prático do cotidiano. |
 | **Detalhes do Erro Original** | Motivações individuais de cada um dos 7 deuses na criação da vida perfeita, quem queria a imortalidade absoluta, e detalhes da criação posterior dos povos mortais. | Conecta a mitologia de criação diretamente às rivalidades divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
 | **Contrapartidas Mecânicas** | Tradução de deveres, restrições e bênçãos (incluindo os três estilos de cura divina/primal) quando o sistema de regras for definido. | Fecha a fundação imediata para fichas de personagem e equilíbrio de jogo. |

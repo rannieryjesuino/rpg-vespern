@@ -21,18 +21,27 @@ Retratos de divindades **não** usam o bloco fixo de estilo mortal (aquarela des
 
 ## Âncoras obrigatórias e status dos símbolos
 
-Anexe sempre as duas âncoras aprovadas como referência de estilo e consistência (não anexe `estilo-artistico-padrao.jpg` para retratos divinos):
+Anexe sempre as duas âncoras principais aprovadas como referência de estilo e consistência (não anexe `estilo-artistico-padrao.jpg` para retratos divinos):
 
 1. [`assets/images/deuses/solenne-padrao.png`](../../../../assets/images/deuses/solenne-padrao.png) — **#1 Solenne** (padrão Azul, Igreja da Cura).
 2. [`assets/images/deuses/vaelor-padrao.png`](../../../../assets/images/deuses/vaelor-padrao.png) — **#2 Vaelor** (padrão Azul, Marechal de Ferro).
+
+Também estão aprovados no **Lote 2** (para consistência quando o pedido envolver diretamente essas divindades):
+
+- [`assets/images/deuses/mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png) — **#3 Mizuha** (padrão Vermelho, raposa branca sagrada de culto xintoísta).
+- [`assets/images/deuses/daliya-padrao.png`](../../../../assets/images/deuses/daliya-padrao.png) — **#6 Daliya — Senhora da Romã** (padrão Amarelo).
+- [`assets/images/deuses/daliya-dancarina.png`](../../../../assets/images/deuses/daliya-dancarina.png) — **#6 Daliya — Dançarina** (variante canônica).
+- [`assets/images/deuses/daliya-matriarca.png`](../../../../assets/images/deuses/daliya-matriarca.png) — **#6 Daliya — Matriarca** (variante canônica).
 
 | Deus | Nome | Símbolo sagrado canônico | Prancha em `assets/images/deuses/` |
 | :--- | :--- | :--- | :--- |
 | **#1** | **Solenne** | **Opção A — A Chama nas Mãos** | [`simbolos-solenne-opcoes.jpg`](../../../../assets/images/deuses/simbolos-solenne-opcoes.jpg) *(ignorar B e C)* |
 | **#2** | **Vaelor** | **Opção C — O Elo Quadrado** | [`simbolos-vaelor-opcoes.jpg`](../../../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(ignorar A e B)* |
-| **#3–#7** | Em aberto | Em aberto | — |
+| **#3** | **Mizuha** | **Opção B — Broto na Onda** | [`simbolos-mizuha-opcoes.jpg`](../../../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(ignorar A e C)* |
+| **#6** | **Daliya** | **Opção C — A Taça e a Flor** | [`simbolos-daliya-opcoes.jpg`](../../../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(ignorar A e B)* |
+| **#4, #5 e #7** | Em aberto | Em aberto | — |
 
-Para criar novos símbolos sagrados, aplique o **teste do graveto na areia**: 2–3 traços fortes, legíveis em 24×24 px e em vitral, mudando apenas material/estilização entre os Reinos. Não invente nomes nem símbolos canônicos para #3–#7 sem marcar como proposta.
+Para criar novos símbolos sagrados, aplique o **teste do graveto na areia**: 2–3 traços fortes, legíveis em 24×24 px e em vitral, mudando apenas material/estilização entre os Reinos. Não invente nomes nem símbolos canônicos para #4, #5 e #7 sem marcar como proposta.
 
 ## Prompt e revisão
 

@@ -72,9 +72,11 @@ Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 
 ---
 
-## 6. Âncoras Visuais Aprovadas (Lote 1)
+## 6. Âncoras Visuais Aprovadas (Lotes 1 e 2)
 
-As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images/deuses/README.md) e servem como **âncoras obrigatórias de estilo e consistência** para futuras divindades. Os deuses **#3 a #7** ainda não têm nomes, retratos-âncora nem símbolos sagrados definidos.
+As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images/deuses/README.md) e servem como **âncoras oficiais de estilo e consistência** para futuras divindades. Os deuses **#4, #5 e #7** ainda não têm nomes, retratos-âncora nem símbolos sagrados definidos.
+
+### Lote 1 — Solenne e Vaelor
 
 ### #1 Solenne *(padrão Reino Azul — Igreja da Cura)*
 
@@ -101,6 +103,42 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
   5. Enquadramento 3:4 de busto amplo visto levemente de baixo, empunhando lança de comando em repouso monumental, com azul-cobalto sombrio, ferro e ouro velho e *rim light* frio/dourado.
 
 ![Vaelor — retrato-âncora padrão](../../assets/images/deuses/vaelor-padrao.png)
+
+### Lote 2 — Mizuha e Daliya
+
+#### #3 Mizuha *(padrão Reino Vermelho — culto xintoísta sem clero central)*
+
+- **Retrato-âncora:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) — **somente a opção B (*Broto na Onda*) é canônica** (as opções A e C não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Galhada viva com folhas verdes e flores vermelhas saindo da cabeça; cauda/barra inferior se desfazendo em névoa clara com raízes e folhas; cajado de madeira viva brotando folhas com guizos e corda vermelha.
+  2. Broto luminoso verde-dourado flutuando acima da palma estendida; folhas, pétalas vermelhas, partículas douradas e fitas de névoa suspensas em órbita.
+  3. Aro circular vermelho com amarras de corda sagrada (*shimenawa*), tiras de papel (*shide*) e treliça botânica dourada/verde atrás da cabeça; símbolo **B (*Broto na Onda*)** no medalhão circular central sobre o nó da cintura.
+  4. Corpo humanoide de raposa branca sagrada (focinho, orelhas, pelagem branca, marcações rituais vermelhas no rosto e unhas escuras), galhada viva e olhos dourados acesos sem pupila mortal.
+  5. Enquadramento 3:4 de busto amplo, focinho erguido em três quartos visto levemente de baixo, em branco/marfim, vermelho-santuário e ouro velho/madeira escura, sobre fundo cinza-carvão fosco.
+- **Nota de cânone:** para a hipótese em aberto sobre os povos-fera (*beastkin*) e a referência anatômica (*Unicorn Overlord*, **não** é referência de estilo de arte), ver [Panteão e Influência Divina](panteao-influencia-divina.md#3-mizuha--natureza-e-instinto-cura-sim--primalorgânica--lote-2-fechado).
+
+![Mizuha — retrato-âncora padrão](../../assets/images/deuses/mizuha-padrao.png)
+
+#### #6 Daliya *(padrão Reino Amarelo — três representações canônicas)*
+
+- **Prancha de estudo do símbolo:** [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg) — **somente a opção C (*A Taça e a Flor*) é canônica** (as opções A e B não são cânone).
+- **Senhora da Romã *(Padrão)*:** [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png)
+  1. Cabelos longos se desfazendo em fitas fluidas de vinho, açafrão e turquesa; sementes rubi escapando da romã partida em direção ao ar.
+  2. Dados de marfim, moedas cunhadas com o símbolo sagrado e pétalas vermelhas em órbita, junto das sementes flutuantes da romã.
+  3. Halo dourado vazado com ramagens e cinco romãs ao redor da cabeça; símbolo **C (*A Taça e a Flor*)** no fecho circular da cintura e nas moedas em órbita.
+  4. Olhos inteiramente acesos em dourado (sem pupila mortal) e sardas douradas luminosas sob os olhos.
+  5. Enquadramento 3:4 de três quartos visto levemente de baixo, em vinho profundo (cor-assinatura dominante), açafrão, turquesa e ouro velho sobre fundo cinza-carvão fosco.
+
+![Daliya — Senhora da Romã (padrão)](../../assets/images/deuses/daliya-padrao.png)
+
+- **Dançarina *(variante canônica — tavernas e bordéis)*:** [`daliya-dancarina.png`](../../assets/images/deuses/daliya-dancarina.png) — vestimenta vinho com bordados dourados, véus translúcidos em vinho e açafrão esvoaçando como moldura curva no lugar de um halo rígido, guizos dourados nos pulsos, desenhos botânicos dourados na pele, olhos dourados sem pupila, pétalas e faíscas douradas em órbita; símbolo **C (*A Taça e a Flor*)** no cinto e estilizado nos brincos.
+
+![Daliya — Dançarina](../../assets/images/deuses/daliya-dancarina.png)
+
+- **Matriarca *(variante canônica — lares e também alguns bordéis)*:** [`daliya-matriarca.png`](../../assets/images/deuses/daliya-matriarca.png) — mulher madura com mechas grisalhas, olhos dourados sem pupila, manto pesado de veludo ocre bordado com romãs e flores sobre vestido azul-petróleo escuro, taça dourada com romã erguida na mão; halo em arco ogival/geométrico dourado atrás da cabeça; três lanternas vazadas acesas e flores douradas em órbita; símbolo **C (*A Taça e a Flor*)** no fecho central do cinto.
+
+![Daliya — Matriarca](../../assets/images/deuses/daliya-matriarca.png)
 
 ---
 
@@ -139,4 +177,4 @@ Antes de salvar um retrato divino ou símbolo como aprovado em `assets/images/de
 - [ ] **Zero roupagem grega:** sem togas, sandálias gregas ou coroa de louros? Vestimenta fiel ao Reino onde o culto é padrão?
 - [ ] **5 gatilhos presentes:** (1) domínio fundido ao corpo/veste, (2) gravidade quebrada + partículas em órbita, (3) halo/moldura + símbolo integrado, (4) 1–2 traços não-humanos, (5) pose de monumento 3:4 vista levemente de baixo com 1 cor-assinatura dominante?
 - [ ] **Símbolo sagrado (quando aplicável):** passa no teste do graveto na areia (2–3 traços fortes, legível em 24×24 px e em vitral) e não imita símbolo religioso real?
-- [ ] **Cânone:** se for #1 ou #2, reproduz corretamente a opção **A** (Solenne) ou **C** (Vaelor)? Se for #3–#7, está claramente marcado como estudo/proposta até aprovação do autor?
+- [ ] **Cânone:** se for #1, #2, #3 ou #6, reproduz corretamente o símbolo canônico correspondente (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Daliya)? Se for #4, #5 ou #7, está claramente marcado como estudo/proposta até aprovação do autor?
