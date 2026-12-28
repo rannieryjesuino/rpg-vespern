@@ -17,7 +17,7 @@ Retratos de divindades **não** usam o bloco fixo de estilo mortal (aquarela des
 2. **Gravidade quebrada + partículas em órbita** (gotas, chamas, elos, selos, cinzas, folhas etc.).
 3. **Moldura / Halo natural atrás da cabeça + Símbolo Sagrado integrado** (peito, fecho e/ou halo).
 4. **1–2 traços biológicos não-humanos** (olhos acesos sem pupila mortal, pele de porcelana/pedra/bronze, vazio luminoso sob o elmo, ou forma não-humanoide quando aplicável).
-5. **Pose de monumento** (retrato **3:4**, busto amplo/3/4 visto levemente de baixo, nunca pose de combate mortal, 1 cor-assinatura dominante). **Exceção aprovada:** o retrato padrão de **#4 Raizan** ([`raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png)) é frontal.
+5. **Pose de monumento** (retrato **3:4**, busto amplo/3/4 visto levemente de baixo, nunca pose de combate mortal, 1 cor-assinatura dominante). **Exceções aprovadas:** os retratos padrão de **#4 Raizan** ([`raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png)) e de **#3 Mizuha** ([`mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png), agachada sobre a raiz) são frontais.
 
 ## Âncoras obrigatórias e status dos símbolos
 
@@ -28,7 +28,7 @@ Anexe sempre as duas âncoras principais aprovadas como referência de estilo e 
 
 Também estão aprovados no **Lote 2** e no **Lote 3** (completando o panteão de sete deuses maiores, para consistência quando o pedido envolver diretamente essas divindades):
 
-- [`assets/images/deuses/mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png) — **#3 Mizuha** (padrão Vermelho, raposa branca sagrada de culto xintoísta).
+- [`assets/images/deuses/mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png) — **#3 Mizuha** (padrão Vermelho, raposa branca sagrada de culto xintoísta; exceção aprovada de retrato frontal, agachada sobre a raiz).
 - [`assets/images/deuses/daliya-padrao.png`](../../../../assets/images/deuses/daliya-padrao.png) — **#6 Daliya — Senhora da Romã** (padrão Amarelo).
 - [`assets/images/deuses/daliya-dancarina.png`](../../../../assets/images/deuses/daliya-dancarina.png) — **#6 Daliya — Dançarina** (variante canônica).
 - [`assets/images/deuses/daliya-matriarca.png`](../../../../assets/images/deuses/daliya-matriarca.png) — **#6 Daliya — Matriarca** (variante canônica).
