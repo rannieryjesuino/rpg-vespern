@@ -15,7 +15,7 @@ Arquivos aprovados pelo autor como referência oficial de consistência visual p
 
 | Arquivo | Divindade | Papel | Observação de cânone |
 | :--- | :--- | :--- | :--- |
-| `mizuha-padrao.png` | **#3 Mizuha** | Retrato-âncora oficial (padrão Reino Vermelho — culto xintoísta sem clero central) | Raposa branca sagrada de proporções humanoides, galhada viva, *shimenawa*, *shide* e cauda que vira névoa |
+| `mizuha-padrao.png` | **#3 Mizuha** | Retrato-âncora oficial (padrão Reino Vermelho — culto xintoísta sem clero central) | Raposa branca sagrada de proporções humanoides, galhada viva, *shimenawa*, *shide* e cauda que vira névoa. **Exceção aprovada:** retrato frontal, agachada sobre a raiz |
 | `daliya-padrao.png` | **#6 Daliya** *(Senhora da Romã)* | Retrato-âncora oficial **padrão** (Reino Amarelo) | Uma das três representações canônicas de Daliya — é a aparência padrão |
 | `daliya-dancarina.png` | **#6 Daliya** *(Dançarina)* | Representação canônica variante (Reino Amarelo) | Comum em tavernas e bordéis; véus, guizos nos pulsos e desenhos dourados na pele |
 | `daliya-matriarca.png` | **#6 Daliya** *(Matriarca)* | Representação canônica variante (Reino Amarelo) | Comum em lares e também em alguns bordéis; mulher madura de veludo ocre, taça e lanternas |
