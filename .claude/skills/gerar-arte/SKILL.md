@@ -7,7 +7,7 @@ description: Gera imagens no estilo oficial de Vespern (nanquim, hachura, dark f
 
 Para Khasmas nativos, use [Gerar Khasma](../../../.agents/skills/gerar-khasma/SKILL.md). Não aplique as regras gerais de olhos visíveis ou granulação a eles.
 
-Para **divindades e símbolos sagrados**, siga obrigatoriamente [`references/divindades.md`](references/divindades.md) e [`docs/03-deuses-e-cosmologia/direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md). Não use o bloco fixo de estilo mortal (aquarela em papel gasto) em retratos divinos; anexe os retratos-âncora aprovados de **Solenne** e **Vaelor** em `assets/images/deuses/` (onde também ficam as âncoras aprovadas do Lote 2 — **Mizuha** e **Daliya** — e do Lote 3 — **Raizan**, **Taoren**, **Naledi** e a variante **Solenne** do Reino Amarelo, completando os 7 deuses maiores).
+Para **divindades e símbolos sagrados**, siga obrigatoriamente [`references/divindades.md`](references/divindades.md) e [`docs/03-deuses-e-cosmologia/direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md). Não use o bloco fixo de estilo mortal (aquarela em papel gasto) em retratos divinos; anexe os retratos-âncora aprovados de **Solenne** e **Vaelor** em `assets/images/deuses/` (onde também ficam as âncoras aprovadas do Lote 2 — **Mizuha** e **Daliya** — e do Lote 3 — **Raizan**, **Weiyang**, **Naledi** e a variante **Solenne** do Reino Amarelo, completando os 7 deuses maiores).
 
 O resultado desta skill é a **imagem gerada**, acompanhada do prompt que a criou.
 
@@ -107,7 +107,7 @@ Cada reino tem um arquivo com lugar, pessoas, objetos, paleta e recortes. **Abra
 - **Pessoas variadas.** A influência define arquitetura e roupa. Os povos ainda não são cânone: descreva os traços da pessoa pedida, sem caricatura.
 - **Cores:** no prompt, use nomes. Os códigos servem para conferir o resultado.
 - **Sem reino definido** (Zona Neutra, estradas): pedra, madeira e lã em cinzas e marrons. Em grupo misto, cada pessoa carrega a cor do seu reino em **uma** peça.
-- **Símbolos:** a heráldica dos reinos continua em aberto (use estandartes lisos ou gastos demais para ler nesses casos). Os **7 deuses maiores** têm símbolos sagrados oficiais em `assets/images/deuses/simbolos/` (SVG e PNG) — **#1 Solenne** (opção **A** — *A Chama nas Mãos*), **#2 Vaelor** (opção **C** — *O Elo Quadrado*), **#3 Mizuha** (opção **B** — *Broto na Onda*), **#4 Raizan** (opção **C** — *A Cicatriz*), **#5 Taoren** (opção **G** — *O Vaso a Meio*, prancha `simbolos-taoren-opcoes-2.png`), **#6 Daliya** (opção **C** — *A Taça e a Flor*) e **#7 Naledi** (opção **B** — *O Portal da Lua Cheia*) — ver [`references/divindades.md`](references/divindades.md). Use sempre o arquivo oficial em `assets/images/deuses/simbolos/` como referência; **não redesenhe o símbolo a partir de prompt de imagem**. O símbolo sagrado vem do domínio do deus, não da cultura do Reino onde ele é padrão. Os símbolos presentes nas pranchas antigas dos reinos não são cânone.
+- **Símbolos:** a heráldica dos reinos continua em aberto (use estandartes lisos ou gastos demais para ler nesses casos). Os **7 deuses maiores** têm símbolos sagrados oficiais em `assets/images/deuses/simbolos/` (SVG e PNG) — **#1 Solenne** (opção **A** — *A Chama nas Mãos*), **#2 Vaelor** (opção **C** — *O Elo Quadrado*), **#3 Mizuha** (opção **B** — *Broto na Onda*), **#4 Raizan** (opção **C** — *A Cicatriz*), **#5 Weiyang** (opção **G** — *O Vaso a Meio*, prancha `simbolos-weiyang-opcoes-2.png`), **#6 Daliya** (opção **C** — *A Taça e a Flor*) e **#7 Naledi** (opção **B** — *O Portal da Lua Cheia*) — ver [`references/divindades.md`](references/divindades.md). Use sempre o arquivo oficial em `assets/images/deuses/simbolos/` como referência; **não redesenhe o símbolo a partir de prompt de imagem**. O símbolo sagrado vem do domínio do deus, não da cultura do Reino onde ele é padrão. Os símbolos presentes nas pranchas antigas dos reinos não são cânone.
 
 ## Luz
 
@@ -164,7 +164,7 @@ Hair and cloth: a few heavy, black-outlined clumps and folds, not fine strands o
 - [ ] Você abriu o arquivo do reino e, se houver Geada, o `quiesis.md`.
 - [ ] Dois elementos do reino estão descritos na abertura, e o nome do reino não aparece.
 - [ ] Um estágio de Quiesis por área, com clima e fogo compatíveis com ele.
-- [ ] Nenhum símbolo religioso real (cruz, crescente). O panteão é fictício: use os símbolos oficiais em `assets/images/deuses/simbolos/` (#1 Solenne — A; #2 Vaelor — C; #3 Mizuha — B; #4 Raizan — C; #5 Taoren — G, *O Vaso a Meio*; #6 Daliya — C; #7 Naledi — B), sem redesenhá-los por prompt.
+- [ ] Nenhum símbolo religioso real (cruz, crescente). O panteão é fictício: use os símbolos oficiais em `assets/images/deuses/simbolos/` (#1 Solenne — A; #2 Vaelor — C; #3 Mizuha — B; #4 Raizan — C; #5 Weiyang — G, *O Vaso a Meio*; #6 Daliya — C; #7 Naledi — B), sem redesenhá-los por prompt.
 - [ ] Se for divindade, abriu `references/divindades.md` e cumpriu os 5 gatilhos obrigatórios, fundo cinza-carvão fosco e zero roupagem grega.
 - [ ] Os blocos fixos estão inteiros, e nada na cena contradiz esses blocos.
 - [ ] Não sobrou nenhum `[colchete]` sem preencher.
