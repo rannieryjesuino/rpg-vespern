@@ -75,7 +75,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Retrato-âncora oficial (padrão Azul):** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Variante do Reino Amarelo — Nomalanga *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
 - **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
-- **Restrições (*Anathema*):** usar ou aceitar cura quiescente; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
+- **Restrições (*Anathema*):** usar ou aceitar a Quiesis para qualquer fim, sobretudo a cura; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
 
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
 - **Nomes por Reino:** **Vaelor** (Azul, padrão; Torvain, sub-seita sobretudo entre anões) · Jenyue (Vermelho) · Dadvar (Amarelo).
