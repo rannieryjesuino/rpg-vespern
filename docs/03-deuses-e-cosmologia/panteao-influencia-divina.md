@@ -17,17 +17,40 @@
 
 ## 2. Base dos 7 Deuses Maiores *(Direção Definida — Sujeita a Revisões)*
 
-> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. Os **7 deuses maiores** estão completos com nome próprio, retrato-âncora e símbolo sagrado canônicos aprovados (ver [Direção de Arte das Divindades](direcao-arte-divindades.md)): **Lote 1** (**#1 Solenne** e **#2 Vaelor**), **Lote 2** (**#3 Mizuha** e **#6 Daliya**) e **Lote 3** (**#4 Raizan**, **#5 Taoren**, **#7 Naledi** e a variante de **Solenne** no Reino Amarelo). Esta tabela permanece sujeita a revisões futuras.
+> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. Os **7 deuses maiores** estão completos com nome próprio, nomes regionais por Reino, retrato-âncora e símbolo sagrado canônicos aprovados (ver [Nomes por Reino](#nomes-por-reino) e [Direção de Arte das Divindades](direcao-arte-divindades.md)): **Lote 1** (**#1 Solenne** e **#2 Vaelor**), **Lote 2** (**#3 Mizuha** e **#6 Daliya**) e **Lote 3** (**#4 Raizan**, **#5 Taoren**, **#7 Naledi** e **Nomalanga**, variante de **Solenne** no Reino Amarelo). Esta tabela permanece sujeita a revisões futuras.
 
 | # | Nome | Esfera / Arquétipo | Cura Mágica | Vínculo e Culto nos Reinos |
 | :--- | :--- | :--- | :--- | :--- |
-| **#1** | **Solenne** | **Preservação e Amparo** *(Sol)* | **Sim** (foco principal/institucional) | Padrão no Reino Azul; culto principal: **Igreja da Cura** (há também variante aprovada do Reino Amarelo para uso futuro). Símbolo: *A Chama nas Mãos* (opção A). Devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul). |
-| **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain**. Símbolo: *O Elo Quadrado* (opção C). |
+| **#1** | **Solenne** | **Preservação e Amparo** *(Sol)* | **Sim** (foco principal/institucional) | Padrão no Reino Azul; culto principal: **Igreja da Cura** (há também **Nomalanga**, variante aprovada do Reino Amarelo para uso futuro). Símbolo: *A Chama nas Mãos* (opção A). Devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul). |
+| **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain** (cultuada sobretudo entre anões). Símbolo: *O Elo Quadrado* (opção C). |
 | **#3** | **Mizuha** | **Natureza e Instinto** | **Sim** (primal/orgânica) | Padrão feminino no Reino Vermelho (estilo xintoísta, sem clero central). Símbolo: *Broto na Onda* (opção B). Formas bem distintas entre os reinos (ver detalhamento abaixo). |
 | **#4** | **Raizan** | **Conflito e Coragem** | Não | Padrão masculino no Reino Vermelho (*O Duelista Eterno*). Símbolo: *A Cicatriz* (opção C). Presente nos três Reinos em escalas diferentes. |
 | **#5** | **Taoren** | **Criação e Conhecimento** | Não | Padrão sem gênero/andrógino no Reino Vermelho, estética de China imperial (*O Artesão Inacabado*). Símbolo: *O Vaso a Meio* (opção G). Sua face artesã/estudiosa sobrevive ao secularismo do Reino Vermelho. |
 | **#6** | **Daliya** | **Desejo, Sorte, Liberdade e Fertilidade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (*Senhora da Romã*, com *Dançarina* e *Matriarca* também canônicas). Símbolo: *A Taça e a Flor* (opção C). |
 | **#7** | **Naledi** | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Padrão andrógina de leitura feminina, negra, no Reino Amarelo, inspiração no sul da África (*A Guardiã dos Nomes*). Símbolo: *O Portal da Lua Cheia* (opção B). Tornou os Khasmas mortais por fatores externos no Erro Original. |
+
+### Nomes por Reino
+
+| Deus | Reino Azul | Reino Vermelho | Reino Amarelo |
+| :--- | :--- | :--- | :--- |
+| **#1** | **Solenne** (padrão) | Mingxi | Nomalanga |
+| **#2** | **Vaelor** (padrão); Torvain (anões) | Jenyue | Dadvar |
+| **#3** | Ondraine | **Mizuha** (padrão) | Mauja |
+| **#4** | Ferrant | **Raizan** (padrão) | Nizal |
+| **#5** | Fabrel | **Taoren** (padrão) | Nakash |
+| **#6** | Liesse | Shiliu | **Daliya** (padrão) |
+| **#7** | Morvane | Zuling | **Naledi** (padrão) |
+
+**Regras:**
+- São o mesmo deus com outro nome; o nome padrão continua sendo o do Reino onde o culto é maior.
+- **Torvain** é nome extra, da sub-seita cultuada sobretudo entre anões ([Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) é devoto); não é o nome do Reino Azul inteiro.
+- **Nomalanga** é o nome da variante de **Solenne** do Reino Amarelo, que já tem retrato aprovado ([`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png)).
+- Só os nomes estão fechados. Aparências regionais sem retrato continuam em aberto. **Morvane** e **Zuling** não fecham as ideias de ceifador e de culto aos ancestrais.
+
+**Inspiração dos nomes *(inspiração, não tradução exata)*:**
+- **Reino Azul (francês antigo):** Ondraine (onda), Ferrant (ferro, cavaleiro errante), Fabrel (faber, artesão), Liesse (alegria coletiva), Morvane (inventado, eco de "morte").
+- **Reino Vermelho (chinês):** Mingxi (luz clara da manhã), Jenyue (grafia simplificada de Zhenyue, o que firma as montanhas), Shiliu (romã), Zuling (espírito ancestral).
+- **Reino Amarelo (sul da África e Oriente Médio):** Nomalanga (mãe do sol, zulu), Dadvar (juiz, persa antigo), Mauja (onda), Nizal (duelo), Nakash (quem grava e pinta).
 
 ### Símbolos Sagrados Oficiais
 
@@ -46,14 +69,16 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 ### Detalhamento Preliminar
 
 #### #1 Solenne — Preservação e Amparo *(Cura: Sim — foco principal | Lote 1 fechado; variante Amarelo no Lote 3)*
+- **Nomes por Reino:** **Solenne** (Azul, padrão) · Mingxi (Vermelho) · Nomalanga (Amarelo).
 - **Culto e contexto:** Principal divindade do Reino Azul (padrão). Associada ao **Sol** (dia, calor e cura). Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. Na iconografia padrão, é a **Guardiã de Mãos Sangrando / estigmas solares**. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
 - **Símbolo sagrado canônico:** **A Chama nas Mãos** — [`simbolo-solenne.svg`](../../assets/images/deuses/simbolos/simbolo-solenne.svg) / [`simbolo-solenne.png`](../../assets/images/deuses/simbolos/simbolo-solenne.png) *(prancha de estudo histórica, opção A: [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg))*.
 - **Retrato-âncora oficial (padrão Azul):** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
-- **Variante do Reino Amarelo *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
+- **Variante do Reino Amarelo — Nomalanga *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
 - **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
 - **Restrições (*Anathema*):** usar ou aceitar cura quiescente; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
 
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
+- **Nomes por Reino:** **Vaelor** (Azul, padrão; Torvain, sub-seita sobretudo entre anões) · Jenyue (Vermelho) · Dadvar (Amarelo).
 - **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
 - **Símbolo sagrado canônico:** **O Elo Quadrado** — [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) / [`simbolo-vaelor.png`](../../assets/images/deuses/simbolos/simbolo-vaelor.png) *(prancha de estudo histórica, opção C: [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
@@ -61,6 +86,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Restrições (*Anathema*):** quebrar voto solene; abandonar posto ou aliados sob sua guarda; fomentar anarquia.
 
 #### #3 Mizuha — Natureza e Instinto *(Cura: Sim — primal/orgânica | Lote 2 fechado)*
+- **Nomes por Reino:** Ondraine (Azul) · **Mizuha** (Vermelho, padrão) · Mauja (Amarelo).
 - **Nome e aparência padrão:** **Reino Vermelho**, **feminina**, culto de estilo xintoísta sem clero central.
 - **Aparência padrão:** raposa branca sagrada de proporções humanoides, galhada viva com folhas e flores vermelhas, vestes xintoístas brancas e vermelhas com corda sagrada (*shimenawa*) e tiras de papel (*shide*), cauda que vira névoa.
 - **Símbolo sagrado canônico:** **Broto na Onda** (um broto que nasce de uma onda entrelaçada) — [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) / [`simbolo-mizuha.png`](../../assets/images/deuses/simbolos/simbolo-mizuha.png) *(prancha de estudo histórica, opção B: [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg))*.
@@ -74,6 +100,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Restrições (*Anathema*):** profanar ou desperdiçar fontes de vida (rios, colheitas, crias); aprisionar a natureza por luxo; facilitar a Quiesis na terra viva.
 
 #### #4 Raizan — Conflito e Coragem *(Cura: Não | Lote 3 fechado)*
+- **Nomes por Reino:** Ferrant (Azul) · **Raizan** (Vermelho, padrão) · Nizal (Amarelo).
 - **Nome e aparência padrão:** **Reino Vermelho**, **masculino**. **O Duelista Eterno:** samurai colossal, elmo de chifres com um partido, máscara de guerra demoníaca (*menpo*) quebrada, armadura laqueada preta e vermelha destruída e remendada, halo de armas gastas de rivais vencidos.
 - **Falha:** ama tanto um bom rival que prolonga guerras que já podiam ter acabado.
 - **Símbolo sagrado canônico:** **A Cicatriz** (círculo cortado por um talho diagonal) — [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) / [`simbolo-raizan.png`](../../assets/images/deuses/simbolos/simbolo-raizan.png) *(prancha de estudo histórica, opção C: [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png))*.
@@ -82,6 +109,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Restrições (*Anathema*):** recuar por covardia; massacrar indefesos por crueldade preguiçosa; aceitar a apatia sem lutar.
 
 #### #5 Taoren — Criação e Conhecimento *(Cura: Não | Lote 3 fechado)*
+- **Nomes por Reino:** Fabrel (Azul) · **Taoren** (Vermelho, padrão) · Nakash (Amarelo).
 - **Nome e aparência padrão:** **Reino Vermelho**, **sem gênero/andrógino**, estética de **China imperial**. **O Artesão Inacabado:** corpo de porcelana com grampos de ouro, parte do rosto por esculpir e quatro braços, cada um criando algo (partitura, alquimia, pássaro mecânico e o próprio rosto).
 - **Falha:** nunca pergunta se devia criar, só se consegue.
 - **Culto e contexto:** Maior afinidade no Reino Vermelho, onde sua face artesã e estudiosa sobrevive ao secularismo.
@@ -92,6 +120,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
 
 #### #6 Daliya — Desejo, Sorte, Liberdade e Fertilidade *(Cura: Sim — alívio/vitalidade | Lote 2 fechado)*
+- **Nomes por Reino:** Liesse (Azul) · Shiliu (Vermelho) · **Daliya** (Amarelo, padrão).
 - **Nome e aparência padrão:** **Reino Amarelo**, **feminina**, também cultuada pela **fertilidade e filhos**. Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
 - **Símbolo sagrado canônico:** **A Taça e a Flor** (tigela em meia-lua com flor de três pétalas) — [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) / [`simbolo-daliya.png`](../../assets/images/deuses/simbolos/simbolo-daliya.png) *(prancha de estudo histórica, opção C: [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg))*.
 - **Três representações canônicas** (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)):
@@ -102,6 +131,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Restrições (*Anathema*):** impor servidão ou policiamento moral sobre prazer consentido alheio; violar hospitalidade; sufocar a própria vontade.
 
 #### #7 Naledi — Fim, Memória e Persistência *(Cura: Não — alma/morte | Lote 3 fechado)*
+- **Nomes por Reino:** Morvane (Azul) · Zuling (Vermelho) · **Naledi** (Amarelo, padrão).
 - **Nome e aparência padrão:** **Reino Amarelo**, **andrógina de leitura feminina**, negra, com inspiração no **sul da África**. **A Guardiã dos Nomes:** céu estrelado na pele escura, colares em que cada conta é o nome de um morto, lamparinas ligadas por um fio que ela segura — uma delas apagada (alguém esquecido) —, portal de pedra com lua cheia.
 - **Falha:** não sabe deixar ir; daí os mortos-vivos.
 - **Símbolo sagrado canônico:** **O Portal da Lua Cheia** (portal em arco com disco de lua cheia no vão) — [`simbolo-naledi.svg`](../../assets/images/deuses/simbolos/simbolo-naledi.svg) / [`simbolo-naledi.png`](../../assets/images/deuses/simbolos/simbolo-naledi.png) *(prancha de estudo histórica, opção B: [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png))*.

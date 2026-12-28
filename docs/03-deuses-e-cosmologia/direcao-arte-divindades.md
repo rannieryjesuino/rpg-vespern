@@ -151,7 +151,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Daliya — Matriarca](../../assets/images/deuses/daliya-matriarca.png)
 
-### Lote 3 — Raizan, Taoren, Naledi e Solenne (variante do Reino Amarelo)
+### Lote 3 — Raizan, Taoren, Naledi e Solenne (Nomalanga, variante do Reino Amarelo)
 
 #### #4 Raizan *(padrão Reino Vermelho — O Duelista Eterno)*
 
@@ -193,7 +193,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Naledi — retrato-âncora padrão](../../assets/images/deuses/naledi-padrao.png)
 
-#### #1 Solenne *(variante do Reino Amarelo — uso futuro no jogo)*
+#### #1 Solenne — Nomalanga *(variante do Reino Amarelo — uso futuro no jogo)*
 
 - **Retrato variante:** [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png) — arte guardada para uso futuro no jogo; a aparência **padrão** continua sendo a do Reino Azul ([`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)).
 - **Como cumpre os 5 gatilhos:**
@@ -203,7 +203,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
   4. Olhos inteiramente acesos em dourado sem pupila mortal e fissuras luminosas na pele.
   5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em ocre solar, vermelho-terra e ouro velho sobre fundo cinza-carvão fosco.
 
-![Solenne — variante do Reino Amarelo](../../assets/images/deuses/solenne-amarelo.png)
+![Solenne — Nomalanga, variante do Reino Amarelo](../../assets/images/deuses/solenne-amarelo.png)
 
 ---
 
