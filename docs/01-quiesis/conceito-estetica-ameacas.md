@@ -81,7 +81,7 @@ Fica em aberto se esse sinal é comum, quanto tempo dura e se regride com o trat
 
 ## 6. Comportamento Territorial, Irreversibilidade e Núcleos *(Direção Definida)*
 
-A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#3-cosmologia-primordial-e-origem-da-quiesis-direção-definida).
+A origem cosmológica e a antiguidade da Quiesis estão documentadas em [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#4-cosmologia-primordial-e-origem-da-quiesis-direção-definida).
 
 - **Autonomia frente às criaturas:** A Quiesis e sua raça nativa são muito próximas, mas não são a mesma coisa. A corrupção espalha-se pela realidade de forma autônoma, independentemente de existirem criaturas vivas na região — as criaturas atuam acelerando o avanço.
 - **Núcleos de corrupção:** Uma **Área de Quietude** só se forma na presença de um núcleo (uma *Rainha*). Derramar ou concentrar grandes quantidades de Quiesis refinada numa região não basta. Para os mortais, a existência dos núcleos ainda é uma hipótese defendida por alguns estudiosos. Até hoje, ninguém alcançou um deles. A natureza e o funcionamento do núcleo continuam em aberto.
