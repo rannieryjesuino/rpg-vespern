@@ -71,6 +71,16 @@ Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 - Quando o culto muda de Reino, o **símbolo permanece o mesmo** em sua geometria essencial — mudam apenas o **material, o acabamento e a estilização** (ex.: ouro velho e vitral no Azul, bronze martelado e fita no Amarelo, madeira escura e ferro fosco no Vermelho).
 - Evitar símbolos religiosos reais (cruz latina, crescente islâmico, estrela de seis pontas etc.).
 
+### Arquivos Oficiais dos Símbolos Sagrados
+
+Os sete símbolos sagrados oficiais ficam em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `simbolo-<nome>.png`; ver tabela em [Panteão e Influência Divina](panteao-influencia-divina.md#símbolos-sagrados-oficiais)).
+
+- **Fonte oficial:** o **SVG** é a fonte oficial do desenho.
+- **Cor:** os SVGs usam `currentColor`, então a cor pode mudar conforme a aplicação. O **dourado padrão** é **`#C9A45C`**.
+- **Uso em arte:** **não redesenhar o símbolo a partir de prompt de imagem** — parta sempre do arquivo oficial em SVG/PNG.
+- **Leitura em 24 px (em aberto):** em **24 px**, os símbolos de **Vaelor** e **Mizuha** perdem o entrelaçado; uma versão simplificada para ícone fica **em aberto**.
+- **Pranchas de estudo:** as pranchas `simbolos-*-opcoes.*` em `assets/images/deuses/` permanecem no repositório **apenas como histórico**.
+
 ---
 
 ## 6. Âncoras Visuais Aprovadas (Lotes 1, 2 e 3)

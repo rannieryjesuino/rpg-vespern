@@ -29,11 +29,25 @@
 | **#6** | **Daliya** | **Desejo, Sorte, Liberdade e Fertilidade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (*Senhora da Romã*, com *Dançarina* e *Matriarca* também canônicas). Símbolo: *A Taça e a Flor* (opção C). |
 | **#7** | **Naledi** | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Padrão andrógina de leitura feminina, negra, no Reino Amarelo, inspiração no sul da África (*A Guardiã dos Nomes*). Símbolo: *O Portal da Lua Cheia* (opção B). Tornou os Khasmas mortais por fatores externos no Erro Original. |
 
+### Símbolos Sagrados Oficiais
+
+Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência canônica dos sete símbolos (o SVG é a fonte oficial do desenho; regras de uso e cor em [Direção de Arte das Divindades](direcao-arte-divindades.md#5-regra-dos-símbolos-sagrados-teste-do-graveto-na-areia)). As pranchas de opções em `assets/images/deuses/` continuam **apenas como histórico**.
+
+| # | Divindade | Símbolo | Prévia (PNG) | Arquivo oficial (SVG) | Prancha de opções *(histórico)* |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **#1** | **Solenne** | *A Chama nas Mãos* | ![Símbolo de Solenne](../../assets/images/deuses/simbolos/simbolo-solenne.png) | [`simbolo-solenne.svg`](../../assets/images/deuses/simbolos/simbolo-solenne.svg) | [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg) *(opção A)* |
+| **#2** | **Vaelor** | *O Elo Quadrado* | ![Símbolo de Vaelor](../../assets/images/deuses/simbolos/simbolo-vaelor.png) | [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) | [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(opção C)* |
+| **#3** | **Mizuha** | *Broto na Onda* | ![Símbolo de Mizuha](../../assets/images/deuses/simbolos/simbolo-mizuha.png) | [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) | [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(opção B)* |
+| **#4** | **Raizan** | *A Cicatriz* | ![Símbolo de Raizan](../../assets/images/deuses/simbolos/simbolo-raizan.png) | [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) | [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) *(opção C)* |
+| **#5** | **Taoren** | *A Peça que Falta* | ![Símbolo de Taoren](../../assets/images/deuses/simbolos/simbolo-taoren.png) | [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) | [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) *(opção A)* |
+| **#6** | **Daliya** | *A Taça e a Flor* | ![Símbolo de Daliya](../../assets/images/deuses/simbolos/simbolo-daliya.png) | [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) | [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(opção C)* |
+| **#7** | **Naledi** | *O Portal da Lua Cheia* | ![Símbolo de Naledi](../../assets/images/deuses/simbolos/simbolo-naledi.png) | [`simbolo-naledi.svg`](../../assets/images/deuses/simbolos/simbolo-naledi.svg) | [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png) *(opção B)* |
+
 ### Detalhamento Preliminar
 
 #### #1 Solenne — Preservação e Amparo *(Cura: Sim — foco principal | Lote 1 fechado; variante Amarelo no Lote 3)*
 - **Culto e contexto:** Principal divindade do Reino Azul (padrão). Associada ao **Sol** (dia, calor e cura). Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. Na iconografia padrão, é a **Guardiã de Mãos Sangrando / estigmas solares**. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
-- **Símbolo sagrado canônico:** **A Chama nas Mãos** — **opção A** em [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg).
+- **Símbolo sagrado canônico:** **A Chama nas Mãos** — [`simbolo-solenne.svg`](../../assets/images/deuses/simbolos/simbolo-solenne.svg) / [`simbolo-solenne.png`](../../assets/images/deuses/simbolos/simbolo-solenne.png) *(prancha de estudo histórica, opção A: [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg))*.
 - **Retrato-âncora oficial (padrão Azul):** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Variante do Reino Amarelo *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
 - **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
@@ -41,7 +55,7 @@
 
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
 - **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
-- **Símbolo sagrado canônico:** **O Elo Quadrado** — **opção C** em [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg).
+- **Símbolo sagrado canônico:** **O Elo Quadrado** — [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) / [`simbolo-vaelor.png`](../../assets/images/deuses/simbolos/simbolo-vaelor.png) *(prancha de estudo histórica, opção C: [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição.
 - **Restrições (*Anathema*):** quebrar voto solene; abandonar posto ou aliados sob sua guarda; fomentar anarquia.
@@ -49,7 +63,7 @@
 #### #3 Mizuha — Natureza e Instinto *(Cura: Sim — primal/orgânica | Lote 2 fechado)*
 - **Nome e aparência padrão:** **Reino Vermelho**, **feminina**, culto de estilo xintoísta sem clero central.
 - **Aparência padrão:** raposa branca sagrada de proporções humanoides, galhada viva com folhas e flores vermelhas, vestes xintoístas brancas e vermelhas com corda sagrada (*shimenawa*) e tiras de papel (*shide*), cauda que vira névoa.
-- **Símbolo sagrado canônico:** **Broto na Onda** (um broto que nasce de uma onda entrelaçada) — **opção B** em [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg).
+- **Símbolo sagrado canônico:** **Broto na Onda** (um broto que nasce de uma onda entrelaçada) — [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) / [`simbolo-mizuha.png`](../../assets/images/deuses/simbolos/simbolo-mizuha.png) *(prancha de estudo histórica, opção B: [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Culto por reino:**
   - **Reino Vermelho:** estilo xintoísmo — santuários locais e espíritos, sem clero central (explicitamente sem estética budista, para não encostar na Quietude).
@@ -62,7 +76,7 @@
 #### #4 Raizan — Conflito e Coragem *(Cura: Não | Lote 3 fechado)*
 - **Nome e aparência padrão:** **Reino Vermelho**, **masculino**. **O Duelista Eterno:** samurai colossal, elmo de chifres com um partido, máscara de guerra demoníaca (*menpo*) quebrada, armadura laqueada preta e vermelha destruída e remendada, halo de armas gastas de rivais vencidos.
 - **Falha:** ama tanto um bom rival que prolonga guerras que já podiam ter acabado.
-- **Símbolo sagrado canônico:** **A Cicatriz** (círculo cortado por um talho diagonal) — **opção C** em [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png).
+- **Símbolo sagrado canônico:** **A Cicatriz** (círculo cortado por um talho diagonal) — [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) / [`simbolo-raizan.png`](../../assets/images/deuses/simbolos/simbolo-raizan.png) *(prancha de estudo histórica, opção C: [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png))*.
 - **Retrato-âncora oficial:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png) — exceção aprovada à regra de busto visto de baixo (retrato frontal; ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** enfrentar o perigo de frente; testar limites; honrar rivais dignos e resistir até cair.
 - **Restrições (*Anathema*):** recuar por covardia; massacrar indefesos por crueldade preguiçosa; aceitar a apatia sem lutar.
@@ -71,14 +85,14 @@
 - **Nome e aparência padrão:** **Reino Vermelho**, **sem gênero/andrógino**, estética de **China imperial**. **O Artesão Inacabado:** corpo de porcelana com grampos de ouro, parte do rosto por esculpir e quatro braços, cada um criando algo (partitura, alquimia, pássaro mecânico e o próprio rosto).
 - **Falha:** nunca pergunta se devia criar, só se consegue.
 - **Culto e contexto:** Maior afinidade no Reino Vermelho, onde sua face artesã e estudiosa sobrevive ao secularismo.
-- **Símbolo sagrado canônico:** **A Peça que Falta** (anel com o trecho que falta flutuando junto ao vão) — **opção A** em [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png).
+- **Símbolo sagrado canônico:** **A Peça que Falta** (anel com o trecho que falta flutuando junto ao vão) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png) *(prancha de estudo histórica, opção A: [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png))*.
 - **Retrato-âncora oficial:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; questionar dogmas cegos.
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
 
 #### #6 Daliya — Desejo, Sorte, Liberdade e Fertilidade *(Cura: Sim — alívio/vitalidade | Lote 2 fechado)*
 - **Nome e aparência padrão:** **Reino Amarelo**, **feminina**, também cultuada pela **fertilidade e filhos**. Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
-- **Símbolo sagrado canônico:** **A Taça e a Flor** (tigela em meia-lua com flor de três pétalas) — **opção C** em [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg).
+- **Símbolo sagrado canônico:** **A Taça e a Flor** (tigela em meia-lua com flor de três pétalas) — [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) / [`simbolo-daliya.png`](../../assets/images/deuses/simbolos/simbolo-daliya.png) *(prancha de estudo histórica, opção C: [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg))*.
 - **Três representações canônicas** (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)):
   - **Senhora da Romã *(Padrão)*:** sedas de vinho, açafrão e turquesa, romã partida na mão, dados e moedas em órbita — [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png).
   - **Dançarina:** véus, guizos nos pulsos e desenhos dourados na pele; comum em tavernas e bordéis — [`daliya-dancarina.png`](../../assets/images/deuses/daliya-dancarina.png).
@@ -89,7 +103,7 @@
 #### #7 Naledi — Fim, Memória e Persistência *(Cura: Não — alma/morte | Lote 3 fechado)*
 - **Nome e aparência padrão:** **Reino Amarelo**, **andrógina de leitura feminina**, negra, com inspiração no **sul da África**. **A Guardiã dos Nomes:** céu estrelado na pele escura, colares em que cada conta é o nome de um morto, lamparinas ligadas por um fio que ela segura — uma delas apagada (alguém esquecido) —, portal de pedra com lua cheia.
 - **Falha:** não sabe deixar ir; daí os mortos-vivos.
-- **Símbolo sagrado canônico:** **O Portal da Lua Cheia** (portal em arco com disco de lua cheia no vão) — **opção B** em [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png).
+- **Símbolo sagrado canônico:** **O Portal da Lua Cheia** (portal em arco com disco de lua cheia no vão) — [`simbolo-naledi.svg`](../../assets/images/deuses/simbolos/simbolo-naledi.svg) / [`simbolo-naledi.png`](../../assets/images/deuses/simbolos/simbolo-naledi.png) *(prancha de estudo histórica, opção B: [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png))*.
 - **Retrato-âncora oficial:** [`naledi-padrao.png`](../../assets/images/deuses/naledi-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Culto e contexto:** Associada à **Lua** (noite, memória que brilha no escuro, funerais e *undead*). Foi a divindade responsável por tornar os Khasmas mortais por fatores externos no Erro Original. Torna teologicamente viável a existência de **mortos-vivos (*undead*) e necromantes** no cenário sem ser um deus "maligno caricato": seus cultos comuns honram ancestrais e memória, enquanto alas radicais ou mal vistas praticam necromancia como recusa ao esquecimento e à Quietude.
 - **Ênfase por Reino e Lua/Maré:**
