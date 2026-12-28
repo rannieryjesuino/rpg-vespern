@@ -73,7 +73,7 @@ Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 
 ### Arquivos Oficiais dos Símbolos Sagrados
 
-Os sete símbolos sagrados oficiais ficam em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `simbolo-<nome>.png`; ver tabela em [Panteão e Influência Divina](panteao-influencia-divina.md#símbolos-sagrados-oficiais)).
+Os **seis** símbolos sagrados oficiais já gravados ficam em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `simbolo-<nome>.png`; ver tabela em [Panteão e Influência Divina](panteao-influencia-divina.md#símbolos-sagrados-oficiais)). O símbolo de **#5 Taoren** está **em revisão** e ainda não foi gravado como oficial.
 
 - **Fonte oficial:** o **SVG** é a fonte oficial do desenho.
 - **Cor:** os SVGs usam `currentColor`, então a cor pode mudar conforme a aplicação. O **dourado padrão** é **`#C9A45C`**.
@@ -169,7 +169,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 #### #5 Taoren *(padrão Reino Vermelho — O Artesão Inacabado)*
 
 - **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png)
-- **Prancha de estudo do símbolo:** [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **somente a opção A (*A Peça que Falta*: anel com o trecho que falta flutuando junto ao vão) é canônica** (as opções B e C não são cânone).
+- **Prancha de estudo do símbolo:** [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **símbolo em revisão** *(o autor vai substituir a opção A — A Peça que Falta; as opções B e C também não são cânone)*.
 - **Como cumpre os 5 gatilhos:**
   1. Corpo de porcelana com desenhos azuis e grampos de ouro mantendo as peças juntas; parte do rosto ainda em blocos por esculpir; quatro braços, cada um criando algo diferente (partitura, alquimia, pássaro mecânico e o próprio rosto com um cinzel).
   2. Lascas de porcelana flutuando junto ao rosto, engrenagens e faíscas douradas ao redor do pássaro mecânico, fumaça colorida subindo do frasco alquímico.

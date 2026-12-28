@@ -25,13 +25,13 @@
 | **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain**. Símbolo: *O Elo Quadrado* (opção C). |
 | **#3** | **Mizuha** | **Natureza e Instinto** | **Sim** (primal/orgânica) | Padrão feminino no Reino Vermelho (estilo xintoísta, sem clero central). Símbolo: *Broto na Onda* (opção B). Formas bem distintas entre os reinos (ver detalhamento abaixo). |
 | **#4** | **Raizan** | **Conflito e Coragem** | Não | Padrão masculino no Reino Vermelho (*O Duelista Eterno*). Símbolo: *A Cicatriz* (opção C). Presente nos três Reinos em escalas diferentes. |
-| **#5** | **Taoren** | **Criação e Conhecimento** | Não | Padrão sem gênero/andrógino no Reino Vermelho, estética de China imperial (*O Artesão Inacabado*). Símbolo: *A Peça que Falta* (opção A). Sua face artesã/estudiosa sobrevive ao secularismo do Reino Vermelho. |
+| **#5** | **Taoren** | **Criação e Conhecimento** | Não | Padrão sem gênero/andrógino no Reino Vermelho, estética de China imperial (*O Artesão Inacabado*). Símbolo: **em revisão** *(estudo anterior: A Peça que Falta, opção A)*. Sua face artesã/estudiosa sobrevive ao secularismo do Reino Vermelho. |
 | **#6** | **Daliya** | **Desejo, Sorte, Liberdade e Fertilidade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (*Senhora da Romã*, com *Dançarina* e *Matriarca* também canônicas). Símbolo: *A Taça e a Flor* (opção C). |
 | **#7** | **Naledi** | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Padrão andrógina de leitura feminina, negra, no Reino Amarelo, inspiração no sul da África (*A Guardiã dos Nomes*). Símbolo: *O Portal da Lua Cheia* (opção B). Tornou os Khasmas mortais por fatores externos no Erro Original. |
 
 ### Símbolos Sagrados Oficiais
 
-Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência canônica dos sete símbolos (o SVG é a fonte oficial do desenho; regras de uso e cor em [Direção de Arte das Divindades](direcao-arte-divindades.md#5-regra-dos-símbolos-sagrados-teste-do-graveto-na-areia)). As pranchas de opções em `assets/images/deuses/` continuam **apenas como histórico**.
+Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência canônica de **seis** símbolos (**#5 Taoren** está **em revisão**, aguardando novo arquivo). O SVG é a fonte oficial do desenho; regras de uso e cor em [Direção de Arte das Divindades](direcao-arte-divindades.md#5-regra-dos-símbolos-sagrados-teste-do-graveto-na-areia). As pranchas de opções em `assets/images/deuses/` continuam **apenas como histórico**.
 
 | # | Divindade | Símbolo | Prévia (PNG) | Arquivo oficial (SVG) | Prancha de opções *(histórico)* |
 | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -39,7 +39,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 | **#2** | **Vaelor** | *O Elo Quadrado* | ![Símbolo de Vaelor](../../assets/images/deuses/simbolos/simbolo-vaelor.png) | [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) | [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(opção C)* |
 | **#3** | **Mizuha** | *Broto na Onda* | ![Símbolo de Mizuha](../../assets/images/deuses/simbolos/simbolo-mizuha.png) | [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) | [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(opção B)* |
 | **#4** | **Raizan** | *A Cicatriz* | ![Símbolo de Raizan](../../assets/images/deuses/simbolos/simbolo-raizan.png) | [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) | [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) *(opção C)* |
-| **#5** | **Taoren** | *A Peça que Falta* | ![Símbolo de Taoren](../../assets/images/deuses/simbolos/simbolo-taoren.png) | [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) | [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) *(opção A)* |
+| **#5** | **Taoren** | *Em revisão* | *Em revisão* | *Em revisão* | [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) *(estudo anterior, opção A)* |
 | **#6** | **Daliya** | *A Taça e a Flor* | ![Símbolo de Daliya](../../assets/images/deuses/simbolos/simbolo-daliya.png) | [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) | [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(opção C)* |
 | **#7** | **Naledi** | *O Portal da Lua Cheia* | ![Símbolo de Naledi](../../assets/images/deuses/simbolos/simbolo-naledi.png) | [`simbolo-naledi.svg`](../../assets/images/deuses/simbolos/simbolo-naledi.svg) | [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png) *(opção B)* |
 
@@ -85,7 +85,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Nome e aparência padrão:** **Reino Vermelho**, **sem gênero/andrógino**, estética de **China imperial**. **O Artesão Inacabado:** corpo de porcelana com grampos de ouro, parte do rosto por esculpir e quatro braços, cada um criando algo (partitura, alquimia, pássaro mecânico e o próprio rosto).
 - **Falha:** nunca pergunta se devia criar, só se consegue.
 - **Culto e contexto:** Maior afinidade no Reino Vermelho, onde sua face artesã e estudiosa sobrevive ao secularismo.
-- **Símbolo sagrado canônico:** **A Peça que Falta** (anel com o trecho que falta flutuando junto ao vão) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png) *(prancha de estudo histórica, opção A: [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png))*.
+- **Símbolo sagrado:** **em revisão** *(o autor vai substituir o símbolo de Taoren; prancha de estudo histórica, opção A — A Peça que Falta: [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png))*.
 - **Retrato-âncora oficial:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; questionar dogmas cegos.
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
