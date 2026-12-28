@@ -2,6 +2,8 @@
 
 **Ideia visual:** calor que está acabando. Riqueza gasta pelo uso, tudo embalado para viagem.
 
+> **Nota de cânone:** O Reino Amarelo reúne inspiração do **Oriente Médio medieval** e do **sul da África**. Os recortes e blocos de lugar abaixo descrevem as cidades portuárias de inspiração no Oriente Médio já registradas nas pranchas de referência; ao retratar aspectos culturais ou divindades do reino (como Naledi e a variante amarela de Solenne), considere também a inspiração do sul da África.
+
 Cânone: `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`.
 
 ## Lugar

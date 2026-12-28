@@ -22,4 +22,16 @@ Arquivos aprovados pelo autor como referência oficial de consistência visual p
 | `simbolos-mizuha-opcoes.jpg` | **#3 Mizuha** | Prancha de estudo do símbolo sagrado | **Somente a opção B (*Broto na Onda*) é o símbolo canônico.** As opções A e C são estudos descartados |
 | `simbolos-daliya-opcoes.jpg` | **#6 Daliya** | Prancha de estudo do símbolo sagrado | **Somente a opção C (*A Taça e a Flor*) é o símbolo canônico.** As opções A e B são estudos descartados |
 
-> **Status do panteão:** Os deuses **#1 Solenne**, **#2 Vaelor**, **#3 Mizuha** e **#6 Daliya** possuem retrato-âncora e símbolo sagrado canônicos aprovados. Os deuses **#4**, **#5** e **#7** permanecem em aberto — veja [Panteão e Influência Divina](../../../docs/03-deuses-e-cosmologia/panteao-influencia-divina.md).
+## Lote 3 — Aprovados
+
+| Arquivo | Divindade | Papel | Observação de cânone |
+| :--- | :--- | :--- | :--- |
+| `raizan-padrao.png` | **#4 Raizan** *(O Duelista Eterno)* | Retrato-âncora oficial (padrão Reino Vermelho) | Samurai colossal, elmo com um chifre partido, *menpo* quebrada, armadura laqueada preta e vermelha destruída e remendada, halo de armas gastas de rivais vencidos. **Exceção aprovada:** retrato frontal |
+| `taoren-padrao.png` | **#5 Taoren** *(O Artesão Inacabado)* | Retrato-âncora oficial (padrão Reino Vermelho — China imperial) | Sem gênero/andrógino, corpo de porcelana com grampos de ouro, parte do rosto por esculpir e quatro braços criando partitura, alquimia, pássaro mecânico e o próprio rosto |
+| `naledi-padrao.png` | **#7 Naledi** *(A Guardiã dos Nomes)* | Retrato-âncora oficial (padrão Reino Amarelo — sul da África) | Andrógina de leitura feminina, negra, céu estrelado na pele escura, colares de contas (nomes de mortos), lamparinas ligadas por um fio com uma apagada, portal de pedra com lua cheia |
+| `solenne-amarelo.png` | **#1 Solenne** *(variante do Reino Amarelo)* | Representação canônica variante (Reino Amarelo — sul da África) | Mulher negra, sol do meio-dia que também dá sombra com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando. Arte guardada para uso futuro no jogo; a aparência **padrão** continua sendo `solenne-padrao.png` |
+| `simbolos-raizan-opcoes.png` | **#4 Raizan** | Prancha de estudo do símbolo sagrado | **Somente a opção C (*A Cicatriz*) é o símbolo canônico.** As opções A e B são estudos descartados |
+| `simbolos-taoren-opcoes.png` | **#5 Taoren** | Prancha de estudo do símbolo sagrado | **Somente a opção A (*A Peça que Falta*) é o símbolo canônico.** As opções B e C são estudos descartados |
+| `simbolos-naledi-opcoes.png` | **#7 Naledi** | Prancha de estudo do símbolo sagrado | **Somente a opção B (*O Portal da Lua Cheia*) é o símbolo canônico.** As opções A e C são estudos descartados |
+
+> **Status do panteão:** Com o Lote 3, o panteão de **sete deuses maiores** está completo (**#1 Solenne**, **#2 Vaelor**, **#3 Mizuha**, **#4 Raizan**, **#5 Taoren**, **#6 Daliya** e **#7 Naledi**), todos com retrato-âncora e símbolo sagrado canônicos aprovados — veja [Panteão e Influência Divina](../../../docs/03-deuses-e-cosmologia/panteao-influencia-divina.md).

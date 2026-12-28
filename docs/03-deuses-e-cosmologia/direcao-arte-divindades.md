@@ -42,8 +42,8 @@ Cada divindade veste a estética do **Reino onde seu culto é padrão** (ver a r
 | Reino padrão do culto | Referência estética da vestimenta e do ornamento |
 | :--- | :--- |
 | **Reino Azul** | Catedral gótica, hábitos litúrgicos estruturados, mantos pesados com fechos em relevo, armadura monumental de placas com arcos ogivais e ouro velho |
-| **Reino Amarelo** | Seda pesada, camadas de viagem e estrada, bronze trabalhado, fitas, véus, amuletos e geometria de porto/encruzilhada |
-| **Reino Vermelho** | Minimalismo ritual, estética artesã/erudita e santuário xintoísta (sem estética budista), camadas cruzadas, madeira escura, cerâmica e metal escovado |
+| **Reino Amarelo** | Inspiração do **Oriente Médio medieval** e do **sul da África**: seda pesada, camadas de viagem e estrada, bronze trabalhado, fitas, véus, contas de miçanga, tecidos geométricos, amuletos e geometria de porto/encruzilhada |
+| **Reino Vermelho** | China imperial, minimalismo ritual, estética artesã/erudita e santuário xintoísta (sem estética budista), camadas cruzadas, madeira escura, cerâmica/porcelana, laca e metal escovado |
 
 Representações regionais secundárias mantêm o núcleo simbólico da divindade, mas adaptam materiais, corte e adereços à cultura local.
 
@@ -57,7 +57,7 @@ Todo retrato divino oficial deve cumprir **os 5 gatilhos** abaixo:
 2. **Gravidade quebrada + partículas em órbita:** elementos suspensos no ar sem direção de queda natural — gotas, chamas, elos, selos partidos, cinzas, folhas ou fitas em órbita serena.
 3. **Moldura / Halo natural atrás da cabeça + Símbolo Sagrado integrado:** um halo/moldura coerente com o domínio e o reino (ex.: rosácea de vitral, arco gótico com selos acorrentados) **e** o símbolo sagrado canônico integrado à veste ou ao adorno (peito, fecho, ombreiras e/ou topo do halo).
 4. **1–2 traços biológicos não-humanos:** olhos acesos sem pupila mortal, pele de porcelana/pedra/bronze, vazio luminoso sob o elmo fechado, ou forma não-humanoide quando aplicável à divindade.
-5. **Pose de monumento:** retrato **3:4** de busto amplo / três quartos visto **levemente de baixo**, nunca em pose de combate tático mortal. Uma única **cor-assinatura dominante** sustenta o ícone (além do preto, do cinza-carvão do fundo e dos metálicos velhos).
+5. **Pose de monumento:** retrato **3:4** de busto amplo / três quartos visto **levemente de baixo**, nunca em pose de combate tático mortal. Uma única **cor-assinatura dominante** sustenta o ícone (além do preto, do cinza-carvão do fundo e dos metálicos velhos). **Exceção aprovada:** o retrato padrão de **#4 Raizan** ([`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)) é frontal.
 
 ---
 
@@ -66,15 +66,16 @@ Todo retrato divino oficial deve cumprir **os 5 gatilhos** abaixo:
 Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 
 - Construído com **2 a 3 traços fortes**, de silhueta simples e imediata.
+- **Nasce do domínio do deus, não da cultura do Reino onde ele é padrão.**
 - Legível tanto em **24×24 px** (ícone pequeno, carta, mapa) quanto em **vitral de catedral** ou selo de cera.
 - Quando o culto muda de Reino, o **símbolo permanece o mesmo** em sua geometria essencial — mudam apenas o **material, o acabamento e a estilização** (ex.: ouro velho e vitral no Azul, bronze martelado e fita no Amarelo, madeira escura e ferro fosco no Vermelho).
 - Evitar símbolos religiosos reais (cruz latina, crescente islâmico, estrela de seis pontas etc.).
 
 ---
 
-## 6. Âncoras Visuais Aprovadas (Lotes 1 e 2)
+## 6. Âncoras Visuais Aprovadas (Lotes 1, 2 e 3)
 
-As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images/deuses/README.md) e servem como **âncoras oficiais de estilo e consistência** para futuras divindades. Os deuses **#4, #5 e #7** ainda não têm nomes, retratos-âncora nem símbolos sagrados definidos.
+As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images/deuses/README.md) e servem como **âncoras oficiais de estilo e consistência** para o panteão completo dos **sete deuses maiores** de Vespern.
 
 ### Lote 1 — Solenne e Vaelor
 
@@ -140,6 +141,59 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Daliya — Matriarca](../../assets/images/deuses/daliya-matriarca.png)
 
+### Lote 3 — Raizan, Taoren, Naledi e Solenne (variante do Reino Amarelo)
+
+#### #4 Raizan *(padrão Reino Vermelho — O Duelista Eterno)*
+
+- **Retrato-âncora:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) — **somente a opção C (*A Cicatriz*: círculo cortado por um talho diagonal) é canônica** (as opções A e B não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Armadura laqueada preta e vermelha destruída e remendada com chapas de metal; máscara de guerra demoníaca (*menpo*) quebrada revelando fendas vazias; elmo de chifres com um partido.
+  2. Faixas vermelhas esvoaçantes contra a gravidade, brasas e lascas avermelhadas suspensas ao redor da silhueta.
+  3. Halo de armas gastas de rivais vencidos em leque atrás da cabeça; símbolo **C (*A Cicatriz*)** no medalhão frontal do elmo.
+  4. Escala colossal de duelista imortal e olhos dourados acesos sem pupila mortal sob o elmo e a *menpo* partida.
+  5. Enquadramento 3:4 em vermelho-laca e preto sobre fundo cinza-carvão fosco — **exceção aprovada:** o retrato é **frontal**, em vez de busto três quartos visto de baixo.
+
+![Raizan — retrato-âncora padrão](../../assets/images/deuses/raizan-padrao.png)
+
+#### #5 Taoren *(padrão Reino Vermelho — O Artesão Inacabado)*
+
+- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **somente a opção A (*A Peça que Falta*: anel com o trecho que falta flutuando junto ao vão) é canônica** (as opções B e C não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Corpo de porcelana com desenhos azuis e grampos de ouro mantendo as peças juntas; parte do rosto ainda em blocos por esculpir; quatro braços, cada um criando algo diferente (partitura, alquimia, pássaro mecânico e o próprio rosto com um cinzel).
+  2. Lascas de porcelana flutuando junto ao rosto, engrenagens e faíscas douradas ao redor do pássaro mecânico, fumaça colorida subindo do frasco alquímico.
+  3. Esfera armilar/astrolábio dourado com treliça geométrica atrás da cabeça; símbolo **A (*A Peça que Falta*)** no grande fecho circular da cintura.
+  4. Anatomia andrógina/sem gênero com quatro braços, pele de porcelana fendida/grampeada em ouro e olhos dourados acesos sem pupila mortal.
+  5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em vermelho imperial, marfim de porcelana e ouro velho sobre fundo cinza-carvão fosco.
+
+![Taoren — retrato-âncora padrão](../../assets/images/deuses/taoren-padrao.png)
+
+#### #7 Naledi *(padrão Reino Amarelo — A Guardiã dos Nomes)*
+
+- **Retrato-âncora:** [`naledi-padrao.png`](../../assets/images/deuses/naledi-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png) — **somente a opção B (*O Portal da Lua Cheia*: portal em arco com disco de lua cheia no vão) é canônica** (as opções A e C não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Pele escura coberta por constelações e céu estrelado vivo; colares de contas coloridas inspirados no sul da África em que cada conta representa o nome de um morto.
+  2. Lamparinas ligadas por um fio dourado que ela segura no ar — uma delas apagada, com um fino fio de fumaça (alguém esquecido) — e poeira estelar em órbita.
+  3. Portal de pedra em arco com lua cheia no vão atrás da cabeça; símbolo **B (*O Portal da Lua Cheia*)** no medalhão peitoral de contas.
+  4. Andrógina de leitura feminina, negra, com céu estrelado incrustado na pele e olhos acesos em marfim/dourado sem pupila mortal.
+  5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em azul-noite profundo, ocre/dourado e marfim lunar sobre fundo cinza-carvão fosco.
+
+![Naledi — retrato-âncora padrão](../../assets/images/deuses/naledi-padrao.png)
+
+#### #1 Solenne *(variante do Reino Amarelo — uso futuro no jogo)*
+
+- **Retrato variante:** [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png) — arte guardada para uso futuro no jogo; a aparência **padrão** continua sendo a do Reino Azul ([`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)).
+- **Como cumpre os 5 gatilhos:**
+  1. Mulher negra de inspiração no sul da África, vestes em ocre, vinho e faixas geométricas; fissuras douradas nos braços e no rosto; sol do meio-dia que também dá sombra com um véu dourado translúcido arqueado como toldo.
+  2. Chama dourada levitando entre as palmas erguidas; gotas de água e sementes germinando suspensas em órbita junto de faíscas solares.
+  3. Halo solar em raios triangulares ocre e marfim atrás da cabeça; símbolo **A (*A Chama nas Mãos*)** no grande medalhão circular no peito.
+  4. Olhos inteiramente acesos em dourado sem pupila mortal e fissuras luminosas na pele.
+  5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em ocre solar, vermelho-terra e ouro velho sobre fundo cinza-carvão fosco.
+
+![Solenne — variante do Reino Amarelo](../../assets/images/deuses/solenne-amarelo.png)
+
 ---
 
 ## 7. Template Reutilizável de Prompt
@@ -177,4 +231,4 @@ Antes de salvar um retrato divino ou símbolo como aprovado em `assets/images/de
 - [ ] **Zero roupagem grega:** sem togas, sandálias gregas ou coroa de louros? Vestimenta fiel ao Reino onde o culto é padrão?
 - [ ] **5 gatilhos presentes:** (1) domínio fundido ao corpo/veste, (2) gravidade quebrada + partículas em órbita, (3) halo/moldura + símbolo integrado, (4) 1–2 traços não-humanos, (5) pose de monumento 3:4 vista levemente de baixo com 1 cor-assinatura dominante?
 - [ ] **Símbolo sagrado (quando aplicável):** passa no teste do graveto na areia (2–3 traços fortes, legível em 24×24 px e em vitral) e não imita símbolo religioso real?
-- [ ] **Cânone:** se for #1, #2, #3 ou #6, reproduz corretamente o símbolo canônico correspondente (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Daliya)? Se for #4, #5 ou #7, está claramente marcado como estudo/proposta até aprovação do autor?
+- [ ] **Cânone:** reproduz corretamente o símbolo canônico da divindade (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Raizan, **A** — Taoren, **C** — Daliya, **B** — Naledi)? Respeita a exceção de retrato frontal apenas para Raizan?
