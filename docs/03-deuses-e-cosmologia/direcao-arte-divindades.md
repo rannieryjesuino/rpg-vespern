@@ -122,11 +122,11 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 - **Retrato-âncora:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) — **somente a opção B (*Broto na Onda*) é canônica** (as opções A e C não são cânone).
 - **Como cumpre os 5 gatilhos:**
-  1. Galhada viva com folhas verdes e flores vermelhas saindo da cabeça; cauda/barra inferior se desfazendo em névoa clara com raízes e folhas; cajado de madeira viva brotando folhas com guizos e corda vermelha.
-  2. Broto luminoso verde-dourado flutuando acima da palma estendida; folhas, pétalas vermelhas, partículas douradas e fitas de névoa suspensas em órbita.
+  1. Galhada viva com folhas verdes e flores vermelhas saindo da cabeça; cauda que contorna o corpo e vira névoa; uma mão com garras toca uma raiz enorme, de onde nascem brotos e um fio de água; cajado de galho brotando folhas com guizos e corda vermelha.
+  2. Folhas, pétalas vermelhas, partículas douradas e fitas de névoa suspensas em órbita.
   3. Aro circular vermelho com amarras de corda sagrada (*shimenawa*), tiras de papel (*shide*) e treliça botânica dourada/verde atrás da cabeça; símbolo **B (*Broto na Onda*)** no medalhão circular central sobre o nó da cintura.
   4. Corpo humanoide de raposa branca sagrada (focinho, orelhas, pelagem branca, marcações rituais vermelhas no rosto e unhas escuras), galhada viva e olhos dourados acesos sem pupila mortal.
-  5. Enquadramento 3:4 de busto amplo, focinho erguido em três quartos visto levemente de baixo, em branco/marfim, vermelho-santuário e ouro velho/madeira escura, sobre fundo cinza-carvão fosco.
+  5. Enquadramento 3:4: agachada sobre uma raiz enorme, de frente, cabeça baixa e olhos dourados fixos em quem olha; uma mão com garras toca a raiz, de onde nascem brotos e um fio de água; o cajado de galho repousa sobre os joelhos; a cauda contorna o corpo e vira névoa — em branco/marfim, vermelho-santuário e ouro velho/madeira escura, sobre fundo cinza-carvão fosco.
 - **Nota de cânone:** para a hipótese em aberto sobre os povos-fera (*beastkin*) e a referência anatômica (*Unicorn Overlord*, **não** é referência de estilo de arte), ver [Panteão e Influência Divina](panteao-influencia-divina.md#3-mizuha--natureza-e-instinto-cura-sim--primalorgânica--lote-2-fechado).
 
 ![Mizuha — retrato-âncora padrão](../../assets/images/deuses/mizuha-padrao.png)
