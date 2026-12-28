@@ -33,7 +33,7 @@ Também estão aprovados no **Lote 2** e no **Lote 3** (completando o panteão d
 - [`assets/images/deuses/daliya-dancarina.png`](../../../../assets/images/deuses/daliya-dancarina.png) — **#6 Daliya — Dançarina** (variante canônica).
 - [`assets/images/deuses/daliya-matriarca.png`](../../../../assets/images/deuses/daliya-matriarca.png) — **#6 Daliya — Matriarca** (variante canônica).
 - [`assets/images/deuses/raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png) — **#4 Raizan — O Duelista Eterno** (padrão Vermelho; exceção aprovada de retrato frontal).
-- [`assets/images/deuses/taoren-padrao.png`](../../../../assets/images/deuses/taoren-padrao.png) — **#5 Taoren — O Artesão Inacabado** (padrão Vermelho, China imperial; *arte aguarda atualização para o símbolo oficial novo*).
+- [`assets/images/deuses/taoren-padrao.png`](../../../../assets/images/deuses/taoren-padrao.png) — **#5 Taoren — O Artesão Inacabado** (padrão Vermelho, China imperial).
 - [`assets/images/deuses/naledi-padrao.png`](../../../../assets/images/deuses/naledi-padrao.png) — **#7 Naledi — A Guardiã dos Nomes** (padrão Amarelo, sul da África).
 - [`assets/images/deuses/solenne-amarelo.png`](../../../../assets/images/deuses/solenne-amarelo.png) — **#1 Solenne — variante do Reino Amarelo** (sul da África; guardada para uso futuro no jogo; a padrão continua sendo `solenne-padrao.png`).
 

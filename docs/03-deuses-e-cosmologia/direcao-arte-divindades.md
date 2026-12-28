@@ -168,13 +168,13 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 #### #5 Taoren *(padrão Reino Vermelho — O Artesão Inacabado)*
 
-- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png) *(aguarda futura atualização da arte para o símbolo oficial novo)*
+- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png)
 - **Símbolo sagrado oficial:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Taoren é quem não sabe parar.
 - **Pranchas de estudo (histórico):** [`simbolos-taoren-opcoes-2.png`](../../assets/images/deuses/simbolos-taoren-opcoes-2.png) — **somente a opção G (*O Vaso a Meio*) é canônica** (H e I descartadas); [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **estudo descartado** (*A Peça que Falta*, opção A, foi descartada por ser parecida demais com *A Cicatriz* de Raizan; B e C também descartadas).
 - **Como cumpre os 5 gatilhos:**
   1. Corpo de porcelana com desenhos azuis e grampos de ouro mantendo as peças juntas; parte do rosto ainda em blocos por esculpir; quatro braços, cada um criando algo diferente (partitura, alquimia, pássaro mecânico e o próprio rosto com um cinzel).
   2. Lascas de porcelana flutuando junto ao rosto, engrenagens e faíscas douradas ao redor do pássaro mecânico, fumaça colorida subindo do frasco alquímico.
-  3. Esfera armilar/astrolábio dourado com treliça geométrica atrás da cabeça. *(A arte atual ainda aguarda atualização para incorporar **O Vaso a Meio**.)*
+  3. Esfera armilar/astrolábio dourado com treliça geométrica atrás da cabeça; símbolo **G (*O Vaso a Meio*)** no medalhão do cinto.
   4. Anatomia andrógina/sem gênero com quatro braços, pele de porcelana fendida/grampeada em ouro e olhos dourados acesos sem pupila mortal.
   5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em vermelho imperial, marfim de porcelana e ouro velho sobre fundo cinza-carvão fosco.
 
