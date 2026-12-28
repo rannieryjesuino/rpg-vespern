@@ -1,0 +1,142 @@
+# Direção de Arte das Divindades *(Direção Definida)*
+
+Guia reproduzível para ilustrar os deuses maiores e seus símbolos sagrados em Vespern. Para o cânone teológico, cultos regionais e status de cada divindade, consulte [Panteão e Influência Divina](panteao-influencia-divina.md). Para o fluxo operacional de geração e revisão, use a skill [`gerar-arte`](../../.claude/skills/gerar-arte/SKILL.md) e [`divindades.md`](../../.claude/skills/gerar-arte/references/divindades.md).
+
+---
+
+## 1. Propósito
+
+Este guia separa visualmente as **divindades** — voltadas ao futuro PDF do cenário e ao `vespern-tactics` — da arte dos personagens mortais, cenas, locais e criaturas.
+
+- **Mortais, cenas e reinos:** seguem a Direção de Arte Padrão (nanquim e hachura com aquarela dessaturada em papel gasto, estilo *Darkest Dungeon*, com olhos visíveis).
+- **Divindades:** seguem uma linguagem própria de **ícone sacro em *graphic novel*** — monumental, limpa, geométrica e imediatamente reconhecível como algo acima do plano mortal.
+
+Essa separação não substitui a direção de arte padrão de Vespern; ela cria uma assinatura visual exclusiva para o sagrado.
+
+---
+
+## 2. Linhagem Gráfica e Adaptação ao Clima de Vespern
+
+### Linhagem gráfica
+Ilustração *graphic novel* / ícone sacro inspirada nos retratos divinos de *Hades* (Jen Zee), combinando:
+
+- **Nanquim preto firme de espessura variável:** contorno externo pesado e decidido, mais fino nos detalhes internos.
+- **Blocos pesados de sombra em preto puro chapado** (linhagem Mike Mignola): grandes massas de preto sólido com bordas nítidas e hachura angular pontual apenas onde a forma vira para a luz.
+- **Enquadramento de altar / vitral** (linhagem Alphonse Mucha): silhueta centralizada e geométrica, moldura ornamental integrada atrás da cabeça e leitura clara de ícone.
+- **Pintura semi-chapada estilizada:** planos de cor limpos e definidos. **Nunca** 3D fotorrealista, pintura digital mole/aerografada ou pincelada genérica suave.
+- **Fundo limpo cinza-carvão fosco:** liso e sem cenário dispersivo, para que o retrato funcione tanto em página de livro/PDF quanto em recorte de interface/carta.
+
+### Adaptação ao clima de Vespern
+- Manter ***rim light* saturado** nas bordas das sombras pretas (como se um vitral emitisse luz própria).
+- Usar **paleta joia mais fria e solene**, ancorada em **folha de ouro velho, prata e marfim**.
+- Evitar aparência de HQ pop vibrante demais ou neon: a luz de borda recorta o monumento com rigor litúrgico, sem quebrar a sobriedade sombria do cenário.
+
+---
+
+## 3. Restrição Rígida de Vestimenta
+
+**Estritamente sem roupagem grega.** São proibidos togas clássicas, drapearias helênicas, sandálias gregas e coroas de louros.
+
+Cada divindade veste a estética do **Reino onde seu culto é padrão** (ver a regra global de representações regionais em [Panteão e Influência Divina](panteao-influencia-divina.md#1-premissas-e-filosofia-do-panteão-direção-definida)):
+
+| Reino padrão do culto | Referência estética da vestimenta e do ornamento |
+| :--- | :--- |
+| **Reino Azul** | Catedral gótica, hábitos litúrgicos estruturados, mantos pesados com fechos em relevo, armadura monumental de placas com arcos ogivais e ouro velho |
+| **Reino Amarelo** | Seda pesada, camadas de viagem e estrada, bronze trabalhado, fitas, véus, amuletos e geometria de porto/encruzilhada |
+| **Reino Vermelho** | Minimalismo ritual, estética artesã/erudita e santuário xintoísta (sem estética budista), camadas cruzadas, madeira escura, cerâmica e metal escovado |
+
+Representações regionais secundárias mantêm o núcleo simbólico da divindade, mas adaptam materiais, corte e adereços à cultura local.
+
+---
+
+## 4. Os 5 Gatilhos Obrigatórios de Divindade
+
+Todo retrato divino oficial deve cumprir **os 5 gatilhos** abaixo:
+
+1. **Domínio fundido à anatomia ou veste:** algo impossível acontece no próprio corpo ou manto (ex.: rachaduras douradas e estigmas luminosos na pele de porcelana, manto virando fumaça de incenso, armadura monumental vazia por dentro com luz vazando pelas frestas).
+2. **Gravidade quebrada + partículas em órbita:** elementos suspensos no ar sem direção de queda natural — gotas, chamas, elos, selos partidos, cinzas, folhas ou fitas em órbita serena.
+3. **Moldura / Halo natural atrás da cabeça + Símbolo Sagrado integrado:** um halo/moldura coerente com o domínio e o reino (ex.: rosácea de vitral, arco gótico com selos acorrentados) **e** o símbolo sagrado canônico integrado à veste ou ao adorno (peito, fecho, ombreiras e/ou topo do halo).
+4. **1–2 traços biológicos não-humanos:** olhos acesos sem pupila mortal, pele de porcelana/pedra/bronze, vazio luminoso sob o elmo fechado, ou forma não-humanoide quando aplicável à divindade.
+5. **Pose de monumento:** retrato **3:4** de busto amplo / três quartos visto **levemente de baixo**, nunca em pose de combate tático mortal. Uma única **cor-assinatura dominante** sustenta o ícone (além do preto, do cinza-carvão do fundo e dos metálicos velhos).
+
+---
+
+## 5. Regra dos Símbolos Sagrados ("Teste do Graveto na Areia")
+
+Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
+
+- Construído com **2 a 3 traços fortes**, de silhueta simples e imediata.
+- Legível tanto em **24×24 px** (ícone pequeno, carta, mapa) quanto em **vitral de catedral** ou selo de cera.
+- Quando o culto muda de Reino, o **símbolo permanece o mesmo** em sua geometria essencial — mudam apenas o **material, o acabamento e a estilização** (ex.: ouro velho e vitral no Azul, bronze martelado e fita no Amarelo, madeira escura e ferro fosco no Vermelho).
+- Evitar símbolos religiosos reais (cruz latina, crescente islâmico, estrela de seis pontas etc.).
+
+---
+
+## 6. Âncoras Visuais Aprovadas (Lote 1)
+
+As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images/deuses/README.md) e servem como **âncoras obrigatórias de estilo e consistência** para futuras divindades. Os deuses **#3 a #7** ainda não têm nomes, retratos-âncora nem símbolos sagrados definidos.
+
+### #1 Solenne *(padrão Reino Azul — Igreja da Cura)*
+
+- **Retrato-âncora:** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg) — **somente a opção A (*A Chama nas Mãos*) é canônica** (as opções B e C não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Pele de porcelana com fissuras douradas no pulso, estigmas solares nas palmas e ponta do manto se desfazendo em fitas de fumaça de incenso.
+  2. Gotas/chamas douradas suspensas em órbita e fitas de fumaça flutuando contra a gravidade.
+  3. Halo de rosácea de vitral solar atrás da cabeça; símbolo **A (*A Chama nas Mãos*)** integrado no fecho central do manto e repetido no topo do halo.
+  4. Olhos inteiramente acesos em dourado (sem pupila mortal) e pele com textura de porcelana fendida.
+  5. Enquadramento 3:4 de busto amplo, rosto erguido visto levemente de baixo, em azul litúrgico profundo, marfim e ouro velho.
+
+![Solenne — retrato-âncora padrão](../../assets/images/deuses/solenne-padrao.png)
+
+### #2 Vaelor *(padrão Reino Azul — Marechal de Ferro)*
+
+- **Retrato-âncora:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png)
+- **Prancha de estudo do símbolo:** [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) — **somente a opção C (*O Elo Quadrado*) é canônica** (as opções A e B não são cânone).
+- **Como cumpre os 5 gatilhos:**
+  1. Armadura gótica monumental com ombreiras em forma de muralha e arcos ogivais; nenhuma carne visível sob o elmo coroado.
+  2. Corrente de selos circulares trincados suspensa em órbita atrás da cabeça, estilhaços e feixes retos de luz, mais fitas claras flutuando ao redor da lança.
+  3. Halo em arco de catedral gótica com raios rígidos; símbolo **C (*O Elo Quadrado*)** em grande destaque no peitoral e repetido nos dois fechos das ombreiras.
+  4. Vazio escuro sob o elmo fechado com três fendas luminosas verticais no lugar dos olhos.
+  5. Enquadramento 3:4 de busto amplo visto levemente de baixo, empunhando lança de comando em repouso monumental, com azul-cobalto sombrio, ferro e ouro velho e *rim light* frio/dourado.
+
+![Vaelor — retrato-âncora padrão](../../assets/images/deuses/vaelor-padrao.png)
+
+---
+
+## 7. Template Reutilizável de Prompt
+
+Use este template em inglês (como nas demais regras da skill `gerar-arte`), anexando **`solenne-padrao.png` e `vaelor-padrao.png`** como âncoras de estilo. Se a divindade já tiver símbolo sagrado aprovado, anexe também a prancha correspondente e diga explicitamente qual letra é a canônica.
+
+```text
+Image 1 and Image 2 are the official divine portrait style anchors (Solenne and Vaelor). Match their graphic-novel sacred-icon rendering exactly: bold variable-weight black India ink contours, large flat shapes of pure black shadow with sharp edges, sparing angular hatching, semi-flat stylized cel painting, saturated stained-glass rim light along the black shadow edges, and a clean flat matte charcoal-grey background. Do not copy their faces, armor, robes, halos, poses or symbols. [If a sacred symbol sheet is attached: Image 3 shows symbol studies; use ONLY Option [A/B/C], ignore the other options.]
+
+Sacred graphic-novel bust portrait of [NAME / NUMBER AND DOMAIN], a monumental deity worshipped primarily in [KINGDOM AESTHETIC WITHOUT USING "BLUE/RED/YELLOW KINGDOM" — describe concrete gothic / imperial-artisan-Shinto / Silk-Road-bronze attire]. Strictly no Greek or classical clothing: no togas, no Greek sandals, no laurel wreaths.
+
+Monumental 3:4 portrait, wide chest-up three-quarter view seen slightly from below, calm commanding altar-icon pose (not a combat action pose).
+
+Mandatory divine markers:
+1. Domain fused to body or garment: [impossible physical merge on skin, armor, or cloak].
+2. Broken gravity and orbiting particles: [floating drops, embers, seals, ash, chains, leaves, incense ribbons, etc.].
+3. Halo frame and sacred symbol: behind the head, a structured [stained-glass / architectural / crafted] halo matching the domain and culture; integrate the sacred symbol ([simple 2-3 stroke description]) onto the [chest / clasp / shoulders / halo crest].
+4. Non-human biological traits: [1-2 traits, e.g. glowing pupilless eyes, porcelain/stone/bronze skin, luminous void inside a sealed helm, or non-humanoid anatomy].
+5. Palette: one dominant solemn jewel signature color ([COLOR]) paired with tarnished gold leaf, aged silver and ivory, crisp pure black shadows, and saturated rim light on shadow edges, on a plain flat matte charcoal-grey background (#1E2024 range).
+
+Single full-bleed 3:4 image, no text, no lettering, no frame border around the whole canvas, no watermark. Not photorealistic, not a 3D render, not soft painterly blending, not anime, not neon pop-comic colors.
+```
+
+> **Dica de consistência para símbolos isolados:** peça o símbolo em fundo liso cinza-carvão fosco, com **2 a 3 traços limpos**, ouro velho ou marfim plano, sem cenários nem ornamentos extras, e confira se continua legível reduzido para 24×24 px.
+
+---
+
+## 8. Checklist de Aprovação Visual
+
+Antes de salvar um retrato divino ou símbolo como aprovado em `assets/images/deuses/`:
+
+- [ ] **Separação visual:** parece um ícone divino compatível com `solenne-padrao.png` e `vaelor-padrao.png`, e claramente distinto dos retratos mortais em aquarela (*Darkest Dungeon*)?
+- [ ] **Linhagem gráfica:** nanquim preto de espessura variável, sombras em preto puro chapado, pintura semi-chapada estilizada e fundo cinza-carvão fosco? (Sem 3D, sem pincelada mole/aerografada.)
+- [ ] **Clima de Vespern:** *rim light* saturado nas bordas das sombras com paleta joia fria/solene + ouro velho, prata e marfim? (Sem cara de HQ pop vibrante demais nem neon.)
+- [ ] **Zero roupagem grega:** sem togas, sandálias gregas ou coroa de louros? Vestimenta fiel ao Reino onde o culto é padrão?
+- [ ] **5 gatilhos presentes:** (1) domínio fundido ao corpo/veste, (2) gravidade quebrada + partículas em órbita, (3) halo/moldura + símbolo integrado, (4) 1–2 traços não-humanos, (5) pose de monumento 3:4 vista levemente de baixo com 1 cor-assinatura dominante?
+- [ ] **Símbolo sagrado (quando aplicável):** passa no teste do graveto na areia (2–3 traços fortes, legível em 24×24 px e em vitral) e não imita símbolo religioso real?
+- [ ] **Cânone:** se for #1 ou #2, reproduz corretamente a opção **A** (Solenne) ou **C** (Vaelor)? Se for #3–#7, está claramente marcado como estudo/proposta até aprovação do autor?

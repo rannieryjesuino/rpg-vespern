@@ -6,6 +6,8 @@
 - **Natureza:** São entidades falíveis, cheias de ego e de personalidades marcantes (referências: *Tormenta*, *Golarion* e Mitologia Grega), com influência concreta sobre o mundo. São deuses de **todos os seres vivos**, não apenas das raças humanoides — embora sejam cultuados formalmente apenas por povos inteligentes.
 - **Devoção com Impacto Mecânico e Narrativo:** O vínculo com uma divindade é bilateral. Seguir um deus exige a observância de deveres e restrições próprias do culto, gerando contrapartidas narrativas e mecânicas (a serem detalhadas conforme a escolha do sistema de regras definitivo).
 - **Presença nos Três Reinos e Ausência de "Mal Puro":** Não há deuses de "mal puro". Todos os 7 deuses são venerados nos três Reinos em escalas diferentes — nenhum reino fica sem devotos de algum deus. Podem existir cultos mal vistos, e a expressão de fé e culto varia radicalmente entre deuses e entre reinos.
+- **Regra Global de Representações Regionais:** Um mesmo deus pode ter representações, nomes ou variantes e expressões de culto diferentes entre os Reinos — mantendo o mesmo gênero, gêneros diferentes, sem sexo aparente ou até em forma não-humanoide. A **aparência e o nome "padrão/cânone"** de cada divindade são sempre os do Reino onde seu culto é maior.
+- **Sol e Lua no Panteão:** O **Sol** é associado a **#1 Solenne** (dia, calor, cura). A **Lua** é associada a **#7** (noite, memória que brilha no escuro, funerais e *undead*). Existe ainda uma variação regional no Reino Amarelo que associa as **marés da Lua** ao **#3 (Natureza e Instinto)**.
 - **Politeísmo Prático:** Não é incomum que mortais cultuem mais de um deus conforme a necessidade, mantendo um patrono principal e outros secundários.
 - **Manifestação e Influência:** Os deuses **não possuem avatares físicos**. Existem seres muito abençoados que o povo chama de "semideuses" ou "reencarnações" de um deus, mas não são avatares nem reencarnações de fato — trata-se de crença popular. As divindades influenciam o mundo **indiretamente** de forma relevante, nunca diretamente. Relatos de conversas diretas com deuses permanecem em **ambiguidade deliberada** (nem confirmados nem negados no cânone).
 - **Dependência Ontológica dos Mortais:** O poder, a lucidez e a subsistência divina estão atrelados ao plano mortal. Os deuses alimentam-se de devoção, orações, paixões, atritos e pulsões de vida dos seres vivos.
@@ -15,27 +17,31 @@
 
 ## 2. Base dos 7 Deuses Maiores *(Direção Definida — Sujeita a Revisões)*
 
-> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. **Nomes próprios, personalidades individuais, aparências oficiais e símbolos sagrados ainda estão em aberto** e esta tabela permanece sujeita a revisões futuras.
+> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. O **Lote 1 (#1 Solenne e #2 Vaelor)** já possui nome próprio, retrato-âncora e símbolo sagrado canônico aprovados (ver [Direção de Arte das Divindades](direcao-arte-divindades.md)). **Nomes próprios, personalidades individuais, aparências oficiais e símbolos sagrados dos deuses #3 a #7 continuam em aberto**, e esta tabela permanece sujeita a revisões futuras.
 
-| # | Esfera / Arquétipo | Cura Mágica | Vínculo e Culto nos Reinos |
-| :--- | :--- | :--- | :--- |
-| **#1** | **Preservação e Amparo** | **Sim** (foco principal/institucional) | Principal divindade do Reino Azul; culto principal: **Igreja da Cura**. Devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul). |
-| **#2** | **Ordem, Lei e Domínio** | Não | Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (no Reino Azul); também relevante em contratos, guildas e disciplina. |
-| **#3** | **Natureza e Instinto** | **Sim** (primal/orgânica) | Formas de culto bem distintas entre Reino Vermelho, Reino Azul e Reino Amarelo (ver detalhamento abaixo). |
-| **#4** | **Conflito e Coragem** | Não | Presente nos três Reinos em escalas diferentes (cultos ainda a detalhar). |
-| **#5** | **Criação e Conhecimento** | Não | Maior afinidade no Reino Vermelho (onde sua face artesã/estudiosa sobrevive ao secularismo). |
-| **#6** | **Desejo, Sorte e Liberdade** | **Sim** (alívio/vitalidade) | Maior afinidade no Reino Amarelo (prazer adulto consentido visto de modo mais liberal que nos outros dois reinos). |
-| **#7** | **Fim, Memória e Persistência** | Não (alma/morte) | Tornou os Khasmas mortais por fatores externos no Erro Original. Base teológica de ancestrais, memória e necromancia. |
+| # | Nome | Esfera / Arquétipo | Cura Mágica | Vínculo e Culto nos Reinos |
+| :--- | :--- | :--- | :--- | :--- |
+| **#1** | **Solenne** | **Preservação e Amparo** *(Sol)* | **Sim** (foco principal/institucional) | Padrão no Reino Azul; culto principal: **Igreja da Cura**. Símbolo: *A Chama nas Mãos* (opção A). Devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul). |
+| **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain**. Símbolo: *O Elo Quadrado* (opção C). |
+| **#3** | *Em aberto* | **Natureza e Instinto** | **Sim** (primal/orgânica) | Formas de culto bem distintas entre Reino Vermelho, Reino Azul e Reino Amarelo (ver detalhamento abaixo). |
+| **#4** | *Em aberto* | **Conflito e Coragem** | Não | Presente nos três Reinos em escalas diferentes (cultos ainda a detalhar). |
+| **#5** | *Em aberto* | **Criação e Conhecimento** | Não | Maior afinidade no Reino Vermelho (onde sua face artesã/estudiosa sobrevive ao secularismo). |
+| **#6** | *Em aberto* | **Desejo, Sorte e Liberdade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (ver nota do Lote 2 abaixo). |
+| **#7** | *Em aberto* | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Tornou os Khasmas mortais por fatores externos no Erro Original. Base teológica de ancestrais, memória, funerais e necromancia. |
 
 ### Detalhamento Preliminar
 
-#### #1 Preservação e Amparo *(Cura: Sim — foco principal)*
-- **Culto e contexto:** Principal divindade do Reino Azul. Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
+#### #1 Solenne — Preservação e Amparo *(Cura: Sim — foco principal | Lote 1 fechado)*
+- **Culto e contexto:** Principal divindade do Reino Azul (padrão). Associada ao **Sol** (dia, calor e cura). Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. Na iconografia padrão, é a **Guardiã de Mãos Sangrando / estigmas solares**. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
+- **Símbolo sagrado canônico:** **A Chama nas Mãos** — **opção A** em [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg).
+- **Retrato-âncora oficial:** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lote-1)).
 - **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
 - **Restrições (*Anathema*):** usar ou aceitar cura quiescente; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
 
-#### #2 Ordem, Lei e Domínio *(Cura: Não)*
-- **Culto e contexto:** Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) no Reino Azul; também relevante em contratos, guildas e disciplina.
+#### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
+- **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
+- **Símbolo sagrado canônico:** **O Elo Quadrado** — **opção C** em [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg).
+- **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lote-1)).
 - **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição.
 - **Restrições (*Anathema*):** quebrar voto solene; abandonar posto ou aliados sob sua guarda; fomentar anarquia.
 
@@ -43,7 +49,7 @@
 - **Culto por reino:**
   - **Reino Vermelho:** estilo xintoísmo — santuários locais e espíritos, sem clero central (explicitamente sem estética budista, para não encostar na Quietude).
   - **Reino Azul:** druidismo e xamanismo tradicional.
-  - **Reino Amarelo:** altares de cais e encruzilhadas inspirados no Mediterrâneo antigo e na Rota da Seda (pedra, sal, especiarias, incenso, fitas e amuletos de bronze de animais) como forma principal, e tendas de erveiros/bênçãos em bazares como forma secundária.
+  - **Reino Amarelo:** altares de cais e encruzilhadas inspirados no Mediterrâneo antigo e na Rota da Seda (pedra, sal, especiarias, incenso, fitas e amuletos de bronze de animais) como forma principal, e tendas de erveiros/bênçãos em bazares como forma secundária. Há também uma **variação regional** no Reino Amarelo que associa as **marés da Lua** ao #3.
 - **Deveres (*Edicts*):** respeitar ciclos naturais e ofertar antes de tomar da terra ou do mar; caçar sem desperdício; proteger rotas e bichos.
 - **Restrições (*Anathema*):** profanar ou desperdiçar fontes de vida (rios, colheitas, crias); aprisionar a natureza por luxo; facilitar a Quiesis na terra viva.
 
@@ -57,12 +63,12 @@
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
 
 #### #6 Desejo, Sorte e Liberdade *(Cura: Sim — alívio/vitalidade)*
-- **Culto e contexto:** Maior afinidade no Reino Amarelo, onde temas de sensualidade e prazer adulto consentido são vistos de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
+- **Culto e contexto:** Maior afinidade no Reino Amarelo (**nota adiantada do Lote 2:** padrão **feminino** no Reino Amarelo, também cultuada pela **fertilidade e filhos**). Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
 - **Deveres (*Edicts*):** viver intensamente; celebrar prazer consentido, arte e vínculo; defender liberdade e arriscar.
 - **Restrições (*Anathema*):** impor servidão ou policiamento moral sobre prazer consentido alheio; violar hospitalidade; sufocar a própria vontade.
 
 #### #7 Fim, Memória e Persistência *(Cura: Não — alma/morte)*
-- **Culto e contexto:** Foi o deus responsável por tornar os Khasmas mortais por fatores externos no Erro Original. Torna teologicamente viável a existência de **mortos-vivos (*undead*) e necromantes** no cenário sem ser um deus "maligno caricato": seus cultos comuns honram ancestrais e memória, enquanto alas radicais ou mal vistas praticam necromancia como recusa ao esquecimento e à Quietude.
+- **Culto e contexto:** Associado à **Lua** (noite, memória que brilha no escuro, funerais e *undead*). Foi o deus responsável por tornar os Khasmas mortais por fatores externos no Erro Original. Torna teologicamente viável a existência de **mortos-vivos (*undead*) e necromantes** no cenário sem ser um deus "maligno caricato": seus cultos comuns honram ancestrais e memória, enquanto alas radicais ou mal vistas praticam necromancia como recusa ao esquecimento e à Quietude.
 - **Deveres (*Edicts*):** honrar mortos e guardar nomes e histórias; cobrar promessas feitas em vida; resistir ao esquecimento.
 - **Restrições (*Anathema*):** apagar de propósito a memória de alguém; render-se à Quietude; destruir uma alma *(reerguer mortos-vivos não é anátema quando preserva propósito ou vontade)*.
 
@@ -106,7 +112,7 @@ Por esse motivo, a Quiesis é extremamente antiga, anterior aos povos mortais at
 
 | Eixo Temático | O que Falta Definir | Implicações de Cenário |
 | :--- | :--- | :--- |
-| **Identidade dos 7 Deuses** | Nomes próprios, personalidades individuais, egos específicos, aparências oficiais, símbolos sagrados e eventuais revisões da tabela-base. | Consolida o fichário definitivo das divindades, a liturgia e as referências visuais de cada culto. |
+| **Identidade dos Deuses #3 a #7** | Nomes próprios, personalidades individuais, egos específicos, aparências oficiais, símbolos sagrados e eventuais revisões da tabela-base *(Lote 1 — #1 Solenne e #2 Vaelor — já fechado)*. | Consolida o fichário definitivo das divindades, a liturgia e as referências visuais de cada culto. |
 | **Cultos e Entidades Menores** | Detalhar cultos menores, ordens, santos, espíritos e entidades abaixo dos 7 deuses maiores, bem como expressões regionais ainda não descritas (ex.: #4 e #7 em cada reino). | Dá profundidade local às crenças nos três Reinos e enriquece o politeísmo prático do cotidiano. |
 | **Detalhes do Erro Original** | Motivações individuais de cada um dos 7 deuses na criação da vida perfeita, quem queria a imortalidade absoluta, e detalhes da criação posterior dos povos mortais. | Conecta a mitologia de criação diretamente às rivalidades divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
 | **Contrapartidas Mecânicas** | Tradução de deveres, restrições e bênçãos (incluindo os três estilos de cura divina/primal) quando o sistema de regras for definido. | Fecha a fundação imediata para fichas de personagem e equilíbrio de jogo. |

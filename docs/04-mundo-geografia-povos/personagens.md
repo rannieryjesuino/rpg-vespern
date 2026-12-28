@@ -1,6 +1,6 @@
 # Personagens *(Direção Definida)*
 
-Registro de direção definida para os personagens de Vespern. Detalhes ainda abertos (como nomes próprios das divindades de Odran, nomes familiares, batalhão e cidade) estão indicados nos respectivos tópicos.
+Registro de direção definida para os personagens de Vespern. Detalhes ainda abertos (como nomes familiares, batalhão e cidade) estão indicados nos respectivos tópicos.
 
 ---
 
@@ -17,7 +17,7 @@ Para o estado de corrupção avançada de Lian pela Quiesis e sua relação com 
 
 ## Odran (Reino Azul)
 
-- **Fé e linhagem:** Paladino profundamente devoto por toda a vida, assim como sua família sempre foi — algo de que sempre se orgulhou muito. Seu patrono principal é o deus **#2 (Ordem, Lei e Domínio)** e ele também mantém devoção secundária ao deus **#1 (Preservação e Amparo — Igreja da Cura)**, ambos ainda sem nomes definidos no [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md). Essa devoção secundária explica seu acesso a cura divina de paladino (referência: `Lay on Hands`).
+- **Fé e linhagem:** Paladino profundamente devoto por toda a vida, assim como sua família sempre foi — algo de que sempre se orgulhou muito. Seu patrono principal é **Vaelor** (**#2 Ordem, Lei e Domínio**), cultuado por ele na variante/sub-seita **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*), e ele também mantém devoção secundária a **Solenne** (**#1 Preservação e Amparo — Igreja da Cura**), conforme registrado no [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md). Essa devoção secundária explica seu acesso a cura divina de paladino (referência: `Lay on Hands`).
 - **Crise interna:** Depois do ocorrido com seu batalhão, algo quebrou dentro dele. Hoje luta contra si mesmo para permanecer na própria fé, mesmo achando cada vez menos sentido.
 - **Bebida e ruína familiar:** Sempre teve problema com bebida, que piorou muito após o trauma do batalhão e levou à ruína da família (os filhos já eram crescidos nessa época).
 - **Esposa:** Está separado da esposa. Não estão mais brigados e ela já o perdoou, embora não vá mais voltar a conviver ou morar com ele.

@@ -2,6 +2,8 @@
 
 Abra a imagem e compare com `assets/images/estilo-artistico-padrao.jpg` antes de opinar. Diga primeiro se aprova, depois o que falhou, do mais grave ao menos grave.
 
+> **Exceção para divindades e símbolos sagrados:** não compare com `estilo-artistico-padrao.jpg`. Use [`divindades.md`](divindades.md) e o checklist de [`direcao-arte-divindades.md`](../../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md), comparando com `assets/images/deuses/solenne-padrao.png` e `assets/images/deuses/vaelor-padrao.png`.
+
 ## O que reprova
 
 1. **Olhos:** cobertos de preto, sem estar nas exceções de `SKILL.md`.

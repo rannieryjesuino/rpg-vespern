@@ -7,6 +7,8 @@ description: Gera imagens no estilo oficial de Vespern (nanquim, hachura, dark f
 
 Para Khasmas nativos, use [Gerar Khasma](../../../.agents/skills/gerar-khasma/SKILL.md). Não aplique as regras gerais de olhos visíveis ou granulação a eles.
 
+Para **divindades e símbolos sagrados**, siga obrigatoriamente [`references/divindades.md`](references/divindades.md) e [`docs/03-deuses-e-cosmologia/direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md). Não use o bloco fixo de estilo mortal (aquarela em papel gasto) em retratos divinos; anexe os retratos-âncora aprovados de **Solenne** e **Vaelor** em `assets/images/deuses/`.
+
 O resultado desta skill é a **imagem gerada**, acompanhada do prompt que a criou.
 
 - **Se você consegue gerar imagens** (ferramenta nativa, como no ChatGPT e no Gemini), gere. Não pare no prompt nem peça confirmação.
@@ -21,7 +23,8 @@ Converse em português. Escreva o prompt em inglês, que os geradores seguem com
 1. **Entenda o pedido.** Só o assunto é obrigatório. Complete o resto a partir dos docs e diga o que escolheu. Pergunte apenas se não der para saber o que desenhar.
 2. **Consulte o cânone.** Leia o doc do tema em `docs/`. Se a imagem exigir um detalhe que o cânone não define, escolha algo discreto e avise.
 3. **Leia só as referências necessárias:**
-   - [`references/modelos.md`](references/modelos.md): sempre. Formato e abertura para personagem, cena ou criatura.
+   - [`references/modelos.md`](references/modelos.md): sempre para personagens mortais, cenas e criaturas.
+   - [`references/divindades.md`](references/divindades.md): **obrigatório** quando houver divindade ou símbolo sagrado (junto com [`direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md)).
    - `references/reinos/<reino>.md`: **obrigatório** quando houver lugar, pessoa ou objeto de um reino. Ver "Reinos".
    - [`references/quiesis.md`](references/quiesis.md): **obrigatório** quando houver Geada, pessoa afetada ou criatura.
 4. **Procure um personagem existente** em `assets/images/personagens/`. Se houver, use a identidade salva sem reescrevê-la.
@@ -35,6 +38,7 @@ Converse em português. Escreva o prompt em inglês, que os geradores seguem com
 Os links desta página são relativos. Se você abriu a skill por URL, use os endereços completos:
 
 - https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/references/modelos.md
+- https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/references/divindades.md
 - https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/references/reinos/azul.md
 - https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/references/reinos/vermelho.md
 - https://raw.githubusercontent.com/rannieryjesuino/rpg-vespern/main/.claude/skills/gerar-arte/references/reinos/amarelo.md
@@ -103,7 +107,7 @@ Cada reino tem um arquivo com lugar, pessoas, objetos, paleta e recortes. **Abra
 - **Pessoas variadas.** A influência define arquitetura e roupa. Os povos ainda não são cânone: descreva os traços da pessoa pedida, sem caricatura.
 - **Cores:** no prompt, use nomes. Os códigos servem para conferir o resultado.
 - **Sem reino definido** (Zona Neutra, estradas): pedra, madeira e lã em cinzas e marrons. Em grupo misto, cada pessoa carrega a cor do seu reino em **uma** peça.
-- **Símbolos:** heráldica e símbolos dos deuses não foram definidos. Use estandartes lisos ou gastos demais para ler. Para mostrar fé, use velas, gestos, incenso e pedra desgastada por joelhos.
+- **Símbolos:** a heráldica dos reinos e os símbolos dos deuses **#3 a #7** continuam em aberto (use estandartes lisos ou gastos demais para ler nesses casos). Apenas **#1 Solenne** (opção **A** — *A Chama nas Mãos*) e **#2 Vaelor** (opção **C** — *O Elo Quadrado*) já têm símbolos sagrados canônicos aprovados, guardados em `assets/images/deuses/` — ver [`references/divindades.md`](references/divindades.md). Os símbolos presentes nas pranchas antigas dos reinos não são cânone.
 
 ## Luz
 
@@ -118,6 +122,7 @@ Use uma fonte dominante. O contraste entre o frio do mundo e um único ponto que
 De 1 a 3 imagens de `assets/images/`. Mais que isso dilui o estilo.
 
 - **Personagem:** `estilo-artistico-padrao.jpg`, mais um recorte do reino.
+- **Divindade ou símbolo sagrado:** `deuses/solenne-padrao.png` e `deuses/vaelor-padrao.png` (âncoras de estilo e consistência), mais a prancha de símbolo correspondente se for #1 ou #2. **Não** anexe `estilo-artistico-padrao.jpg`.
 - **Cena:** um ou dois recortes do reino, em `assets/images/referencias/`. A tabela está no arquivo de cada reino.
 - **Criatura:** só `estilo-artistico-padrao.jpg`, pelo traço.
 
@@ -159,7 +164,8 @@ Hair and cloth: a few heavy, black-outlined clumps and folds, not fine strands o
 - [ ] Você abriu o arquivo do reino e, se houver Geada, o `quiesis.md`.
 - [ ] Dois elementos do reino estão descritos na abertura, e o nome do reino não aparece.
 - [ ] Um estágio de Quiesis por área, com clima e fogo compatíveis com ele.
-- [ ] Nenhum símbolo religioso real (cruz, crescente). O panteão é fictício.
+- [ ] Nenhum símbolo religioso real (cruz, crescente). O panteão é fictício: use os símbolos canônicos apenas para #1 Solenne (opção A) e #2 Vaelor (opção C); #3–#7 continuam em aberto.
+- [ ] Se for divindade, abriu `references/divindades.md` e cumpriu os 5 gatilhos obrigatórios, fundo cinza-carvão fosco e zero roupagem grega.
 - [ ] Os blocos fixos estão inteiros, e nada na cena contradiz esses blocos.
 - [ ] Não sobrou nenhum `[colchete]` sem preencher.
 
@@ -179,7 +185,7 @@ Entregue uma imagem e um prompt. Faça variações só se pedirem, e nesse caso 
 
 ## Salvar uma arte aprovada
 
-Só quando a pessoa aprovar. Salve a imagem e, ao lado, um `.md` com o mesmo nome. Pastas: `assets/images/personagens/`, `cenas/` ou `criaturas/`. Nome em minúsculas, com hífen e sem acento.
+Só quando a pessoa aprovar. Salve a imagem e, ao lado, um `.md` com o mesmo nome. Pastas: `assets/images/personagens/`, `cenas/`, `criaturas/` ou `deuses/`. Nome em minúsculas, com hífen e sem acento.
 
 ```markdown
 # <Nome>
