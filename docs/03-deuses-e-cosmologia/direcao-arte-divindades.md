@@ -73,7 +73,7 @@ Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 
 ### Arquivos Oficiais dos Símbolos Sagrados
 
-Os **seis** símbolos sagrados oficiais já gravados ficam em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `simbolo-<nome>.png`; ver tabela em [Panteão e Influência Divina](panteao-influencia-divina.md#símbolos-sagrados-oficiais)). O símbolo de **#5 Taoren** está **em revisão** e ainda não foi gravado como oficial.
+Os **sete** símbolos sagrados oficiais ficam em `assets/images/deuses/simbolos/` (`simbolo-<nome>.svg` e `simbolo-<nome>.png`; ver tabela em [Panteão e Influência Divina](panteao-influencia-divina.md#símbolos-sagrados-oficiais)).
 
 - **Fonte oficial:** o **SVG** é a fonte oficial do desenho.
 - **Cor:** os SVGs usam `currentColor`, então a cor pode mudar conforme a aplicação. O **dourado padrão** é **`#C9A45C`**.
@@ -168,12 +168,13 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 #### #5 Taoren *(padrão Reino Vermelho — O Artesão Inacabado)*
 
-- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png)
-- **Prancha de estudo do símbolo:** [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **símbolo em revisão** *(o autor vai substituir a opção A — A Peça que Falta; as opções B e C também não são cânone)*.
+- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png) *(aguarda futura atualização da arte para o símbolo oficial novo)*
+- **Símbolo sagrado oficial:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Taoren é quem não sabe parar.
+- **Pranchas de estudo (histórico):** [`simbolos-taoren-opcoes-2.png`](../../assets/images/deuses/simbolos-taoren-opcoes-2.png) — **somente a opção G (*O Vaso a Meio*) é canônica** (H e I descartadas); [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **estudo descartado** (*A Peça que Falta*, opção A, foi descartada por ser parecida demais com *A Cicatriz* de Raizan; B e C também descartadas).
 - **Como cumpre os 5 gatilhos:**
   1. Corpo de porcelana com desenhos azuis e grampos de ouro mantendo as peças juntas; parte do rosto ainda em blocos por esculpir; quatro braços, cada um criando algo diferente (partitura, alquimia, pássaro mecânico e o próprio rosto com um cinzel).
   2. Lascas de porcelana flutuando junto ao rosto, engrenagens e faíscas douradas ao redor do pássaro mecânico, fumaça colorida subindo do frasco alquímico.
-  3. Esfera armilar/astrolábio dourado com treliça geométrica atrás da cabeça; símbolo **A (*A Peça que Falta*)** no grande fecho circular da cintura.
+  3. Esfera armilar/astrolábio dourado com treliça geométrica atrás da cabeça. *(A arte atual ainda aguarda atualização para incorporar **O Vaso a Meio**.)*
   4. Anatomia andrógina/sem gênero com quatro braços, pele de porcelana fendida/grampeada em ouro e olhos dourados acesos sem pupila mortal.
   5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em vermelho imperial, marfim de porcelana e ouro velho sobre fundo cinza-carvão fosco.
 
@@ -241,4 +242,4 @@ Antes de salvar um retrato divino ou símbolo como aprovado em `assets/images/de
 - [ ] **Zero roupagem grega:** sem togas, sandálias gregas ou coroa de louros? Vestimenta fiel ao Reino onde o culto é padrão?
 - [ ] **5 gatilhos presentes:** (1) domínio fundido ao corpo/veste, (2) gravidade quebrada + partículas em órbita, (3) halo/moldura + símbolo integrado, (4) 1–2 traços não-humanos, (5) pose de monumento 3:4 vista levemente de baixo com 1 cor-assinatura dominante?
 - [ ] **Símbolo sagrado (quando aplicável):** passa no teste do graveto na areia (2–3 traços fortes, legível em 24×24 px e em vitral) e não imita símbolo religioso real?
-- [ ] **Cânone:** reproduz corretamente o símbolo canônico da divindade (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Raizan, **A** — Taoren, **C** — Daliya, **B** — Naledi)? Respeita a exceção de retrato frontal apenas para Raizan?
+- [ ] **Cânone:** reproduz corretamente o símbolo canônico da divindade (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Raizan, **G** — Taoren, **C** — Daliya, **B** — Naledi), partindo sempre do arquivo oficial em `assets/images/deuses/simbolos/`? Respeita a exceção de retrato frontal apenas para Raizan?
