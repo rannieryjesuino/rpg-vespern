@@ -74,16 +74,17 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Símbolo sagrado canônico:** **A Chama nas Mãos** — [`simbolo-solenne.svg`](../../assets/images/deuses/simbolos/simbolo-solenne.svg) / [`simbolo-solenne.png`](../../assets/images/deuses/simbolos/simbolo-solenne.png) *(prancha de estudo histórica, opção A: [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg))*.
 - **Retrato-âncora oficial (padrão Azul):** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Variante do Reino Amarelo — Nomalanga *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
-- **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura.
-- **Restrições (*Anathema*):** usar ou aceitar a Quiesis para qualquer fim, sobretudo a cura; negar socorro a quem pode ser salvo; criar ou sustentar mortos-vivos.
+- **Deveres (*Edicts*):** socorrer feridos e doentes; preservar vidas e lares; combater a Quiesis pela via pura; oferecer uma segunda chance a quem se arrepende; manter uma luz acesa para quem ainda não voltou.
+- **Restrições (*Anathema*):** usar ou aceitar a Quiesis para qualquer fim, sobretudo a cura; negar socorro a quem pode ser salvo; lucrar com o socorro, pedindo mais do que ele custa; negar redenção a um arrependido sincero; criar ou sustentar mortos-vivos.
+- **Custo da cura contra a Quiesis:** as magias que tratam a Quiesis consomem **âmbar solar**, recurso raro e não fabricável que a própria Geada engole; a cura divina comum não depende dele. Por isso a Igreja da Cura pede o âmbar ou o valor dele — e cobrar além do custo é anátema e heresia, mesmo quando há exploradores ou vista grossa. Detalhes em [As Três Facções e a Guerra Fria](../02-reinos-e-faccoes/tres-faccoes-guerra-fria.md#o-custo-da-cura-e-o-âmbar-solar).
 
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
 - **Nomes por Reino:** **Vaelor** (Azul, padrão; Torvain, sub-seita sobretudo entre anões) · Jenyue (Vermelho) · Dadvar (Amarelo).
 - **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
 - **Símbolo sagrado canônico:** **O Elo Quadrado** — [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) / [`simbolo-vaelor.png`](../../assets/images/deuses/simbolos/simbolo-vaelor.png) *(prancha de estudo histórica, opção C: [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
-- **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição.
-- **Restrições (*Anathema*):** quebrar voto solene; abandonar posto ou aliados sob sua guarda; fomentar anarquia.
+- **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição; dizer a verdade ao dar testemunho; responder pelos erros de quem comanda.
+- **Restrições (*Anathema*):** quebrar voto solene; mentir sob juramento; abandonar posto ou aliados sob sua guarda; dar uma ordem que não teria coragem de cumprir; fomentar anarquia.
 
 #### #3 Mizuha — Natureza e Instinto *(Cura: Sim — primal/orgânica | Lote 2 fechado)*
 - **Nomes por Reino:** Ondraine (Azul) · **Mizuha** (Vermelho, padrão) · Mauja (Amarelo).
@@ -96,8 +97,8 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
   - **Reino Azul:** druidismo e xamanismo tradicional.
   - **Reino Amarelo:** altares de cais e encruzilhadas inspirados no Mediterrâneo antigo e na Rota da Seda (pedra, sal, especiarias, incenso, fitas e amuletos de bronze de animais) como forma principal, e tendas de erveiros/bênçãos em bazares como forma secundária. Há também uma **variação regional** no Reino Amarelo em que marinheiros ligam a ela as **marés da Lua**: a Lua é de **#7 Naledi** e a maré que ela puxa é de Mizuha — o marinheiro reza para Mizuha para voltar vivo e para Naledi para ser lembrado se não voltar.
 - **Povos-fera (*beastkin*) *(hipótese em aberto)*:** existem povos-fera em Vespern (raposa, guaxinim, lobo etc.), com proporções humanoides sérias (referência de nível anatômico: *Unicorn Overlord* — **não** é referência de estilo de arte). O autor apontou que eles **provavelmente** são tidos como filhos de Mizuha; isso permanece registrado como **hipótese em aberto**, não como cânone fechado.
-- **Deveres (*Edicts*):** respeitar ciclos naturais e ofertar antes de tomar da terra ou do mar; caçar sem desperdício; proteger rotas e bichos.
-- **Restrições (*Anathema*):** profanar ou desperdiçar fontes de vida (rios, colheitas, crias); aprisionar a natureza por luxo; facilitar a Quiesis na terra viva.
+- **Deveres (*Edicts*):** respeitar ciclos naturais e ofertar antes de tomar da terra ou do mar; caçar sem desperdício; proteger rotas e bichos; deixar uma oferenda aos bichos do caminho; confiar no instinto quando a razão travar.
+- **Restrições (*Anathema*):** profanar ou desperdiçar fontes de vida (rios, colheitas, crias); matar por esporte; aprisionar a natureza por luxo; tratar um animal companheiro como ferramenta; facilitar a Quiesis na terra viva.
 
 #### #4 Raizan — Conflito e Coragem *(Cura: Não | Lote 3 fechado)*
 - **Nomes por Reino:** Ferrant (Azul) · **Raizan** (Vermelho, padrão) · Nizal (Amarelo).
@@ -105,8 +106,8 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Falha:** ama tanto um bom rival que prolonga guerras que já podiam ter acabado.
 - **Símbolo sagrado canônico:** **A Cicatriz** (círculo cortado por um talho diagonal) — [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) / [`simbolo-raizan.png`](../../assets/images/deuses/simbolos/simbolo-raizan.png) *(prancha de estudo histórica, opção C: [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png))*.
 - **Retrato-âncora oficial:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png) — exceção aprovada à regra de busto três quartos (retrato visto de baixo e de frente; ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
-- **Deveres (*Edicts*):** enfrentar o perigo de frente; testar limites; honrar rivais dignos e resistir até cair.
-- **Restrições (*Anathema*):** recuar por covardia; massacrar indefesos por crueldade preguiçosa; aceitar a apatia sem lutar.
+- **Deveres (*Edicts*):** enfrentar o perigo de frente; testar limites; honrar rivais dignos e resistir até cair; dizer o próprio nome antes de um duelo; guardar a memória de quem quase o venceu.
+- **Restrições (*Anathema*):** recuar por covardia; matar quem se rendeu; recusar o desafio de um igual; massacrar indefesos por crueldade preguiçosa; aceitar a apatia sem lutar.
 
 #### #5 Weiyang — Criação e Conhecimento *(Cura: Não | Lote 3 fechado)*
 - **Nomes por Reino:** Fabrel (Azul) · **Weiyang** (Vermelho, padrão) · Nakash (Amarelo).
@@ -116,8 +117,9 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Símbolo sagrado canônico:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-weiyang.svg`](../../assets/images/deuses/simbolos/simbolo-weiyang.svg) / [`simbolo-weiyang.png`](../../assets/images/deuses/simbolos/simbolo-weiyang.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Weiyang é quem não sabe parar. *(Prancha histórica escolhida — opção G, com H e I descartadas: [`simbolos-weiyang-opcoes-2.png`](../../assets/images/deuses/simbolos-weiyang-opcoes-2.png). Estudo anterior descartado — opção A, A Peça que Falta, parecida demais com A Cicatriz de Raizan: [`simbolos-weiyang-opcoes.png`](../../assets/images/deuses/simbolos-weiyang-opcoes.png)).*
 - **Costume das obras incompletas (Reino Vermelho):** no culto de Weiyang, todo artesão deixa de propósito uma parte por fazer em cada obra — casas e pontes com um azulejo faltando, um degrau sem polir, a última página de um livro em branco. Nada deve ficar totalmente cheio ou terminado; sempre sobra espaço, em diálogo com *O Vaso a Meio*. Ironia: para o devoto, o vazio ensina a hora de parar; Weiyang lê o mesmo vazio como convite para continuar. No mundo, é um detalhe visual que se percebe antes de alguém explicar.
 - **Retrato-âncora oficial:** [`weiyang-padrao.png`](../../assets/images/deuses/weiyang-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
-- **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; questionar dogmas cegos.
-- **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
+- **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; espalhar o que sabe, ensinando a quem quiser aprender; nunca mentir sobre uma obra: a quem perguntar, dizer como foi feita, o que faz e que defeito tem; questionar dogmas cegos.
+- **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; enterrar descoberta vital ou negar a quem pergunta o segredo de um ofício; tomar para si a obra de outro; declarar uma obra perfeita; estagnar por medo de mudar.
+- **O saber se espalha:** para Weiyang não basta saber fazer; o conhecimento tem de circular. A verdade obrigatória vale só para obras, ofícios e engenhos, não para a vida pessoal do devoto. Isso cria atrito no Reino Vermelho: um engenheiro devoto não pode esconder como funciona, nem o defeito de, uma arma secreta.
 
 #### #6 Daliya — Desejo, Sorte, Liberdade e Fertilidade *(Cura: Sim — alívio/vitalidade | Lote 2 fechado)*
 - **Nomes por Reino:** Liesse (Azul) · Shiliu (Vermelho) · **Daliya** (Amarelo, padrão).
@@ -127,8 +129,8 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
   - **Senhora da Romã *(Padrão)*:** sedas de vinho, açafrão e turquesa, romã partida na mão, dados e moedas em órbita — [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png).
   - **Dançarina:** véus, guizos nos pulsos e desenhos dourados na pele; comum em tavernas e bordéis — [`daliya-dancarina.png`](../../assets/images/deuses/daliya-dancarina.png).
   - **Matriarca:** mulher madura de veludo ocre, taça e lanternas; comum em lares e também em alguns bordéis — [`daliya-matriarca.png`](../../assets/images/deuses/daliya-matriarca.png).
-- **Deveres (*Edicts*):** viver intensamente; celebrar prazer consentido, arte e vínculo; defender liberdade e arriscar.
-- **Restrições (*Anathema*):** impor servidão ou policiamento moral sobre prazer consentido alheio; violar hospitalidade; sufocar a própria vontade.
+- **Deveres (*Edicts*):** viver intensamente; celebrar prazer consentido, arte e vínculo; defender liberdade e arriscar; aceitar uma aposta justa e pagar o que perdeu; dividir mesa e bebida com um estranho.
+- **Restrições (*Anathema*):** impor servidão ou policiamento moral sobre prazer consentido alheio; tomar sem consentimento; trapacear no jogo ou no amor; violar hospitalidade; sufocar a própria vontade.
 
 #### #7 Naledi — Fim, Memória e Persistência *(Cura: Não — alma/morte | Lote 3 fechado)*
 - **Nomes por Reino:** Morvane (Azul) · Zuling (Vermelho) · **Naledi** (Amarelo, padrão).
@@ -141,8 +143,9 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
   - **Reino Amarelo:** destaca-se a Lua e a noite, pelos costumes marítimos do povo. A Lua é de Naledi; a maré que ela puxa é de **#3 Mizuha** — o marinheiro reza para Mizuha para voltar vivo e para Naledi para ser lembrado se não voltar.
   - **Rito das lamparinas (Reino Amarelo):** quem morre no mar muitas vezes não volta para ser enterrado; acender uma lamparina e guardar o nome numa conta de miçanga é o enterro possível.
   - **Em aberto *(não é cânone)*:** no Reino Azul, representação mais próxima do ceifador tradicional; no Reino Vermelho, culto aos ancestrais com altar doméstico, incenso e nome da família.
-- **Deveres (*Edicts*):** honrar mortos e guardar nomes e histórias; cobrar promessas feitas em vida; resistir ao esquecimento.
-- **Restrições (*Anathema*):** apagar de propósito a memória de alguém; render-se à Quietude; destruir uma alma *(reerguer mortos-vivos não é anátema quando preserva propósito ou vontade)*.
+- **Deveres (*Edicts*):** honrar mortos e guardar nomes e histórias; dizer em voz alta o nome de um morto antes de dormir; dar enterro ou lamparina a quem não teve; cobrar promessas feitas em vida; resistir ao esquecimento.
+- **Restrições (*Anathema*):** apagar de propósito a memória de alguém; reerguer quem não consentiu ou prender quem já quer partir; roubar dos mortos; render-se à Quietude; destruir uma alma *(reerguer com consentimento não é anátema)*.
+- **O consentimento do morto:** há três formas de consentimento: em vida, por um voto deixado como testamento; depois da morte, quando o ritual chama o espírito e pergunta — e um "não" encerra tudo; e sozinho, quando o morto se recusa a partir e volta por conta própria. Naledi tolera os mortos-vivos como pessoas, não como mão de obra: quem levanta um cemitério para fazer um exército ofende justamente a deusa dos mortos-vivos. A segunda metade do anátema ("prender quem já quer partir") toca na falha dela, que não sabe deixar ir.
 
 ---
 

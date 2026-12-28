@@ -83,6 +83,13 @@ A subsistência das populações do continente e a estabilidade das ordens polí
 | **Time Vermelho** | Livre pesquisa, autogoverno acadêmico e incentivo estatal | Suplantada progressivamente pela farmacologia arcana e clínica | Difusão da cura com Quiesis como serviço público acessível; rejeição ao clero |
 | **Time Amarelo** | Regulada por taxas de guildas e licenças comerciais municipais | Ampla oferta por corporações de ofício e hospitais de bordo | Mercado híbrido: venda de milagres azuis ou infusões quiescentes conforme o bolso |
 
+### O Custo da Cura e o Âmbar Solar
+
+- **Âmbar solar:** as magias que tratam a **Quiesis** consomem **âmbar solar**, uma resina que passou séculos guardando a luz do sol. Não pode ser plantada nem fabricada, é rara de achar e de comprar, e a própria Geada ainda engole as jazidas. A cura divina comum não depende dela.
+- **Motivo da cobrança:** por causa dessa escassez, a Igreja da Cura não consegue bancar o tratamento de toda a população e pede que o doente traga o âmbar ou pague o valor dele. Na origem é escassez, não má vontade nem ganância.
+- **Anátema e vista grossa:** pedir mais do que o tratamento custa é anátema de **#1 Solenne** e heresia (ver [Panteão e Influência Divina](../03-deuses-e-cosmologia/panteao-influencia-divina.md#1-solenne--preservação-e-amparo-cura-sim--foco-principal--lote-1-fechado-variante-amarelo-no-lote-3)). Mesmo assim há exploradores, e não é incomum a Igreja fazer vista grossa: é difícil vigiar quem está de fato sem âmbar e quem finge estar sem para poder cobrar.
+- **Efeito em cadeia:** quanto mais a Quiesis avança, mais âmbar se perde, mais cara fica a cura pura e mais gente depende da própria Quiesis. O elixir quiescente vira tentação de quem não pode pagar, não só de gente ruim.
+
 ---
 
 ## 4. Próximos Passos e Definições Abertas
