@@ -17,7 +17,7 @@
 
 ## 2. Base dos 7 Deuses Maiores *(Direção Definida — Sujeita a Revisões)*
 
-> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. Os **7 deuses maiores** estão completos com nome próprio, nomes regionais por Reino, retrato-âncora e símbolo sagrado canônicos aprovados (ver [Nomes por Reino](#nomes-por-reino) e [Direção de Arte das Divindades](direcao-arte-divindades.md)): **Lote 1** (**#1 Solenne** e **#2 Vaelor**), **Lote 2** (**#3 Mizuha** e **#6 Daliya**) e **Lote 3** (**#4 Raizan**, **#5 Taoren**, **#7 Naledi** e **Nomalanga**, variante de **Solenne** no Reino Amarelo). Esta tabela permanece sujeita a revisões futuras.
+> **Nota:** Esta base define os domínios, os deveres (*Edicts*), as restrições (*Anathema*) e a relação inicial com os reinos. Os **7 deuses maiores** estão completos com nome próprio, nomes regionais por Reino, retrato-âncora e símbolo sagrado canônicos aprovados (ver [Nomes por Reino](#nomes-por-reino) e [Direção de Arte das Divindades](direcao-arte-divindades.md)): **Lote 1** (**#1 Solenne** e **#2 Vaelor**), **Lote 2** (**#3 Mizuha** e **#6 Daliya**) e **Lote 3** (**#4 Raizan**, **#5 Weiyang**, **#7 Naledi** e **Nomalanga**, variante de **Solenne** no Reino Amarelo). Esta tabela permanece sujeita a revisões futuras.
 
 | # | Nome | Esfera / Arquétipo | Cura Mágica | Vínculo e Culto nos Reinos |
 | :--- | :--- | :--- | :--- | :--- |
@@ -25,7 +25,7 @@
 | **#2** | **Vaelor** | **Ordem, Lei e Domínio** | Não | Padrão no Reino Azul (*Marechal de Ferro*). Patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) na variante/sub-seita **Torvain** (cultuada sobretudo entre anões). Símbolo: *O Elo Quadrado* (opção C). |
 | **#3** | **Mizuha** | **Natureza e Instinto** | **Sim** (primal/orgânica) | Padrão feminino no Reino Vermelho (estilo xintoísta, sem clero central). Símbolo: *Broto na Onda* (opção B). Formas bem distintas entre os reinos (ver detalhamento abaixo). |
 | **#4** | **Raizan** | **Conflito e Coragem** | Não | Padrão masculino no Reino Vermelho (*O Duelista Eterno*). Símbolo: *A Cicatriz* (opção C). Presente nos três Reinos em escalas diferentes. |
-| **#5** | **Taoren** | **Criação e Conhecimento** | Não | Padrão sem gênero/andrógino no Reino Vermelho, estética de China imperial (*O Artesão Inacabado*). Símbolo: *O Vaso a Meio* (opção G). Sua face artesã/estudiosa sobrevive ao secularismo do Reino Vermelho. |
+| **#5** | **Weiyang** | **Criação e Conhecimento** | Não | Padrão sem gênero/andrógino no Reino Vermelho, estética de China imperial (*O Artesão Inacabado*). Símbolo: *O Vaso a Meio* (opção G). Sua face artesã/estudiosa sobrevive ao secularismo do Reino Vermelho. |
 | **#6** | **Daliya** | **Desejo, Sorte, Liberdade e Fertilidade** | **Sim** (alívio/vitalidade) | Padrão feminino no Reino Amarelo (*Senhora da Romã*, com *Dançarina* e *Matriarca* também canônicas). Símbolo: *A Taça e a Flor* (opção C). |
 | **#7** | **Naledi** | **Fim, Memória e Persistência** *(Lua)* | Não (alma/morte) | Padrão andrógina de leitura feminina, negra, no Reino Amarelo, inspiração no sul da África (*A Guardiã dos Nomes*). Símbolo: *O Portal da Lua Cheia* (opção B). Tornou os Khasmas mortais por fatores externos no Erro Original. |
 
@@ -37,7 +37,7 @@
 | **#2** | **Vaelor** (padrão); Torvain (anões) | Jenyue | Dadvar |
 | **#3** | Ondraine | **Mizuha** (padrão) | Mauja |
 | **#4** | Ferrant | **Raizan** (padrão) | Nizal |
-| **#5** | Fabrel | **Taoren** (padrão) | Nakash |
+| **#5** | Fabrel | **Weiyang** (padrão) | Nakash |
 | **#6** | Liesse | Shiliu | **Daliya** (padrão) |
 | **#7** | Morvane | Zuling | **Naledi** (padrão) |
 
@@ -49,7 +49,7 @@
 
 **Inspiração dos nomes *(inspiração, não tradução exata)*:**
 - **Reino Azul (francês antigo):** Ondraine (onda), Ferrant (ferro, cavaleiro errante), Fabrel (faber, artesão), Liesse (alegria coletiva), Morvane (inventado, eco de "morte").
-- **Reino Vermelho (chinês):** Mingxi (luz clara da manhã), Jenyue (grafia simplificada de Zhenyue, o que firma as montanhas), Shiliu (romã), Zuling (espírito ancestral).
+- **Reino Vermelho (chinês):** Mingxi (luz clara da manhã), Jenyue (grafia simplificada de Zhenyue, o que firma as montanhas), Weiyang (未央, "ainda não acabou"; som aproximado "uei-iang"), Shiliu (romã), Zuling (espírito ancestral).
 - **Reino Amarelo (sul da África e Oriente Médio):** Nomalanga (mãe do sol, zulu), Dadvar (juiz, persa antigo), Mauja (onda), Nizal (duelo), Nakash (quem grava e pinta).
 
 ### Símbolos Sagrados Oficiais
@@ -62,7 +62,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 | **#2** | **Vaelor** | *O Elo Quadrado* | ![Símbolo de Vaelor](../../assets/images/deuses/simbolos/simbolo-vaelor.png) | [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) | [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) *(opção C)* |
 | **#3** | **Mizuha** | *Broto na Onda* | ![Símbolo de Mizuha](../../assets/images/deuses/simbolos/simbolo-mizuha.png) | [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) | [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) *(opção B)* |
 | **#4** | **Raizan** | *A Cicatriz* | ![Símbolo de Raizan](../../assets/images/deuses/simbolos/simbolo-raizan.png) | [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) | [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) *(opção C)* |
-| **#5** | **Taoren** | *O Vaso a Meio* | ![Símbolo de Taoren](../../assets/images/deuses/simbolos/simbolo-taoren.png) | [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) | [`simbolos-taoren-opcoes-2.png`](../../assets/images/deuses/simbolos-taoren-opcoes-2.png) *(opção G; H e I descartadas)*; [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) *(descartada)* |
+| **#5** | **Weiyang** | *O Vaso a Meio* | ![Símbolo de Weiyang](../../assets/images/deuses/simbolos/simbolo-weiyang.png) | [`simbolo-weiyang.svg`](../../assets/images/deuses/simbolos/simbolo-weiyang.svg) | [`simbolos-weiyang-opcoes-2.png`](../../assets/images/deuses/simbolos-weiyang-opcoes-2.png) *(opção G; H e I descartadas)*; [`simbolos-weiyang-opcoes.png`](../../assets/images/deuses/simbolos-weiyang-opcoes.png) *(descartada)* |
 | **#6** | **Daliya** | *A Taça e a Flor* | ![Símbolo de Daliya](../../assets/images/deuses/simbolos/simbolo-daliya.png) | [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) | [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg) *(opção C)* |
 | **#7** | **Naledi** | *O Portal da Lua Cheia* | ![Símbolo de Naledi](../../assets/images/deuses/simbolos/simbolo-naledi.png) | [`simbolo-naledi.svg`](../../assets/images/deuses/simbolos/simbolo-naledi.svg) | [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png) *(opção B)* |
 
@@ -101,21 +101,21 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 
 #### #4 Raizan — Conflito e Coragem *(Cura: Não | Lote 3 fechado)*
 - **Nomes por Reino:** Ferrant (Azul) · **Raizan** (Vermelho, padrão) · Nizal (Amarelo).
-- **Nome e aparência padrão:** **Reino Vermelho**, **masculino**. **O Duelista Eterno:** samurai colossal, elmo de chifres com um partido, máscara de guerra demoníaca (*menpo*) quebrada, armadura laqueada preta e vermelha destruída e remendada, halo de armas gastas de rivais vencidos.
+- **Nome e aparência padrão:** **Reino Vermelho**, **masculino**. **O Duelista Eterno:** samurai colossal, visto de baixo e de frente, elmo com um chifre inteiro e outro quebrado, katana erguida com as duas mãos, fogo jorrando do peito aberto e das rachaduras da máscara, armadura laqueada vermelha e preta, halo circular fechado de lâminas de rivais vencidos em brasa.
 - **Falha:** ama tanto um bom rival que prolonga guerras que já podiam ter acabado.
 - **Símbolo sagrado canônico:** **A Cicatriz** (círculo cortado por um talho diagonal) — [`simbolo-raizan.svg`](../../assets/images/deuses/simbolos/simbolo-raizan.svg) / [`simbolo-raizan.png`](../../assets/images/deuses/simbolos/simbolo-raizan.png) *(prancha de estudo histórica, opção C: [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png))*.
-- **Retrato-âncora oficial:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png) — exceção aprovada à regra de busto visto de baixo (retrato frontal; ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
+- **Retrato-âncora oficial:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png) — exceção aprovada à regra de busto três quartos (retrato visto de baixo e de frente; ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** enfrentar o perigo de frente; testar limites; honrar rivais dignos e resistir até cair.
 - **Restrições (*Anathema*):** recuar por covardia; massacrar indefesos por crueldade preguiçosa; aceitar a apatia sem lutar.
 
-#### #5 Taoren — Criação e Conhecimento *(Cura: Não | Lote 3 fechado)*
-- **Nomes por Reino:** Fabrel (Azul) · **Taoren** (Vermelho, padrão) · Nakash (Amarelo).
+#### #5 Weiyang — Criação e Conhecimento *(Cura: Não | Lote 3 fechado)*
+- **Nomes por Reino:** Fabrel (Azul) · **Weiyang** (Vermelho, padrão) · Nakash (Amarelo).
 - **Nome e aparência padrão:** **Reino Vermelho**, **sem gênero/andrógino**, estética de **China imperial**. **O Artesão Inacabado:** corpo de porcelana com grampos de ouro, parte do rosto por esculpir e quatro braços, cada um criando algo (partitura, alquimia, pássaro mecânico e o próprio rosto).
 - **Falha:** nunca pergunta se devia criar, só se consegue.
 - **Culto e contexto:** Maior afinidade no Reino Vermelho, onde sua face artesã e estudiosa sobrevive ao secularismo.
-- **Símbolo sagrado canônico:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Taoren é quem não sabe parar. *(Prancha histórica escolhida — opção G, com H e I descartadas: [`simbolos-taoren-opcoes-2.png`](../../assets/images/deuses/simbolos-taoren-opcoes-2.png). Estudo anterior descartado — opção A, A Peça que Falta, parecida demais com A Cicatriz de Raizan: [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png)).*
-- **Costume das obras incompletas (Reino Vermelho):** no culto de Taoren, todo artesão deixa de propósito uma parte por fazer em cada obra — casas e pontes com um azulejo faltando, um degrau sem polir, a última página de um livro em branco. Nada deve ficar totalmente cheio ou terminado; sempre sobra espaço, em diálogo com *O Vaso a Meio*. Ironia: para o devoto, o vazio ensina a hora de parar; Taoren lê o mesmo vazio como convite para continuar. No mundo, é um detalhe visual que se percebe antes de alguém explicar.
-- **Retrato-âncora oficial:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
+- **Símbolo sagrado canônico:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-weiyang.svg`](../../assets/images/deuses/simbolos/simbolo-weiyang.svg) / [`simbolo-weiyang.png`](../../assets/images/deuses/simbolos/simbolo-weiyang.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Weiyang é quem não sabe parar. *(Prancha histórica escolhida — opção G, com H e I descartadas: [`simbolos-weiyang-opcoes-2.png`](../../assets/images/deuses/simbolos-weiyang-opcoes-2.png). Estudo anterior descartado — opção A, A Peça que Falta, parecida demais com A Cicatriz de Raizan: [`simbolos-weiyang-opcoes.png`](../../assets/images/deuses/simbolos-weiyang-opcoes.png)).*
+- **Costume das obras incompletas (Reino Vermelho):** no culto de Weiyang, todo artesão deixa de propósito uma parte por fazer em cada obra — casas e pontes com um azulejo faltando, um degrau sem polir, a última página de um livro em branco. Nada deve ficar totalmente cheio ou terminado; sempre sobra espaço, em diálogo com *O Vaso a Meio*. Ironia: para o devoto, o vazio ensina a hora de parar; Weiyang lê o mesmo vazio como convite para continuar. No mundo, é um detalhe visual que se percebe antes de alguém explicar.
+- **Retrato-âncora oficial:** [`weiyang-padrao.png`](../../assets/images/deuses/weiyang-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** descobrir, forjar, aperfeiçoar ofícios e registrar saberes; questionar dogmas cegos.
 - **Restrições (*Anathema*):** destruir saber ou obra rara por ignorância; estagnar por medo de mudar; enterrar descoberta vital.
 
@@ -185,6 +185,6 @@ Por esse motivo, a Quiesis é extremamente antiga, anterior aos povos mortais at
 | Eixo Temático | O que Falta Definir | Implicações de Cenário |
 | :--- | :--- | :--- |
 | **Povos-fera (*beastkin*) e Mizuha** | Confirmar se os povos-fera (raposa, guaxinim, lobo etc.) são tidos como filhos de Mizuha, além de cultura e ancestralidade jogável. | Define a relação religiosa entre povos-fera e o culto de Mizuha; referência anatômica: *Unicorn Overlord* (não é referência de estilo de arte). |
-| **Cultos e Entidades Menores** | Detalhar cultos menores, ordens, santos, espíritos e entidades abaixo dos 7 deuses maiores, bem como expressões regionais ainda em aberto (ex.: Naledi no Azul como ceifador tradicional e no Vermelho como culto aos ancestrais; cultos regionais de Raizan e Taoren). | Dá profundidade local às crenças nos três Reinos e enriquece o politeísmo prático do cotidiano. |
+| **Cultos e Entidades Menores** | Detalhar cultos menores, ordens, santos, espíritos e entidades abaixo dos 7 deuses maiores, bem como expressões regionais ainda em aberto (ex.: Naledi no Azul como ceifador tradicional e no Vermelho como culto aos ancestrais; cultos regionais de Raizan e Weiyang). | Dá profundidade local às crenças nos três Reinos e enriquece o politeísmo prático do cotidiano. |
 | **Detalhes do Erro Original** | Motivações individuais de cada um dos 7 deuses na criação da vida perfeita, quem queria a imortalidade absoluta, e detalhes da criação posterior dos povos mortais. | Conecta a mitologia de criação diretamente às rivalidades divinas, aos segredos do Reino Azul e à identidade da colmeia quiescente. |
 | **Contrapartidas Mecânicas** | Tradução de deveres, restrições e bênçãos (incluindo os três estilos de cura divina/primal) quando o sistema de regras for definido. | Fecha a fundação imediata para fichas de personagem e equilíbrio de jogo. |

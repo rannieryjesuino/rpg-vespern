@@ -57,7 +57,7 @@ Todo retrato divino oficial deve cumprir **os 5 gatilhos** abaixo:
 2. **Gravidade quebrada + partículas em órbita:** elementos suspensos no ar sem direção de queda natural — gotas, chamas, elos, selos partidos, cinzas, folhas ou fitas em órbita serena.
 3. **Moldura / Halo natural atrás da cabeça + Símbolo Sagrado integrado:** um halo/moldura coerente com o domínio e o reino (ex.: rosácea de vitral, arco gótico com selos acorrentados) **e** o símbolo sagrado canônico integrado à veste ou ao adorno (peito, fecho, ombreiras e/ou topo do halo).
 4. **1–2 traços biológicos não-humanos:** olhos acesos sem pupila mortal, pele de porcelana/pedra/bronze, vazio luminoso sob o elmo fechado, ou forma não-humanoide quando aplicável à divindade.
-5. **Pose de monumento:** retrato **3:4** de busto amplo / três quartos visto **levemente de baixo**, nunca em pose de combate tático mortal. Uma única **cor-assinatura dominante** sustenta o ícone (além do preto, do cinza-carvão do fundo e dos metálicos velhos). **Exceção aprovada:** o retrato padrão de **#4 Raizan** ([`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)) é frontal.
+5. **Pose de monumento:** retrato **3:4** de busto amplo / três quartos visto **levemente de baixo**, nunca em pose de combate tático mortal. Uma única **cor-assinatura dominante** sustenta o ícone (além do preto, do cinza-carvão do fundo e dos metálicos velhos). **Exceção aprovada:** o retrato padrão de **#4 Raizan** ([`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)) é visto de baixo e de frente (frontal).
 
 ---
 
@@ -151,26 +151,26 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Daliya — Matriarca](../../assets/images/deuses/daliya-matriarca.png)
 
-### Lote 3 — Raizan, Taoren, Naledi e Solenne (Nomalanga, variante do Reino Amarelo)
+### Lote 3 — Raizan, Weiyang, Naledi e Solenne (Nomalanga, variante do Reino Amarelo)
 
 #### #4 Raizan *(padrão Reino Vermelho — O Duelista Eterno)*
 
 - **Retrato-âncora:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) — **somente a opção C (*A Cicatriz*: círculo cortado por um talho diagonal) é canônica** (as opções A e B não são cânone).
 - **Como cumpre os 5 gatilhos:**
-  1. Armadura laqueada preta e vermelha destruída e remendada com chapas de metal; máscara de guerra demoníaca (*menpo*) quebrada revelando fendas vazias; elmo de chifres com um partido.
-  2. Faixas vermelhas esvoaçantes contra a gravidade, brasas e lascas avermelhadas suspensas ao redor da silhueta.
-  3. Halo de armas gastas de rivais vencidos em leque atrás da cabeça; símbolo **C (*A Cicatriz*)** no medalhão frontal do elmo.
-  4. Escala colossal de duelista imortal e olhos dourados acesos sem pupila mortal sob o elmo e a *menpo* partida.
-  5. Enquadramento 3:4 em vermelho-laca e preto sobre fundo cinza-carvão fosco — **exceção aprovada:** o retrato é **frontal**, em vez de busto três quartos visto de baixo.
+  1. Armadura laqueada vermelha e preta com o peito aberto em chamas; fogo jorrando do peito aberto e das rachaduras da máscara; elmo com um chifre inteiro e outro quebrado.
+  2. Faixas vermelhas esvoaçantes contra a gravidade, chamas e brasas suspensas ao redor da silhueta e da katana erguida com as duas mãos.
+  3. Halo circular fechado de lâminas de rivais vencidos em brasa atrás da cabeça; símbolo **C (*A Cicatriz*)** no medalhão frontal do elmo.
+  4. Escala colossal de duelista imortal, fogo vazando do peito aberto e das rachaduras da máscara, e olhos dourados acesos sem pupila mortal sob o elmo.
+  5. Enquadramento 3:4 visto de baixo e de frente, em vermelho-laca, preto e fogo dourado sobre fundo cinza-carvão fosco — **exceção aprovada:** o retrato é **frontal**, em vez de busto três quartos.
 
 ![Raizan — retrato-âncora padrão](../../assets/images/deuses/raizan-padrao.png)
 
-#### #5 Taoren *(padrão Reino Vermelho — O Artesão Inacabado)*
+#### #5 Weiyang *(padrão Reino Vermelho — O Artesão Inacabado)*
 
-- **Retrato-âncora:** [`taoren-padrao.png`](../../assets/images/deuses/taoren-padrao.png)
-- **Símbolo sagrado oficial:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-taoren.svg`](../../assets/images/deuses/simbolos/simbolo-taoren.svg) / [`simbolo-taoren.png`](../../assets/images/deuses/simbolos/simbolo-taoren.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Taoren é quem não sabe parar.
-- **Pranchas de estudo (histórico):** [`simbolos-taoren-opcoes-2.png`](../../assets/images/deuses/simbolos-taoren-opcoes-2.png) — **somente a opção G (*O Vaso a Meio*) é canônica** (H e I descartadas); [`simbolos-taoren-opcoes.png`](../../assets/images/deuses/simbolos-taoren-opcoes.png) — **estudo descartado** (*A Peça que Falta*, opção A, foi descartada por ser parecida demais com *A Cicatriz* de Raizan; B e C também descartadas).
+- **Retrato-âncora:** [`weiyang-padrao.png`](../../assets/images/deuses/weiyang-padrao.png)
+- **Símbolo sagrado oficial:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-weiyang.svg`](../../assets/images/deuses/simbolos/simbolo-weiyang.svg) / [`simbolo-weiyang.png`](../../assets/images/deuses/simbolos/simbolo-weiyang.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Weiyang é quem não sabe parar.
+- **Pranchas de estudo (histórico):** [`simbolos-weiyang-opcoes-2.png`](../../assets/images/deuses/simbolos-weiyang-opcoes-2.png) — **somente a opção G (*O Vaso a Meio*) é canônica** (H e I descartadas); [`simbolos-weiyang-opcoes.png`](../../assets/images/deuses/simbolos-weiyang-opcoes.png) — **estudo descartado** (*A Peça que Falta*, opção A, foi descartada por ser parecida demais com *A Cicatriz* de Raizan; B e C também descartadas).
 - **Como cumpre os 5 gatilhos:**
   1. Corpo de porcelana com desenhos azuis e grampos de ouro mantendo as peças juntas; parte do rosto ainda em blocos por esculpir; quatro braços, cada um criando algo diferente (partitura, alquimia, pássaro mecânico e o próprio rosto com um cinzel).
   2. Lascas de porcelana flutuando junto ao rosto, engrenagens e faíscas douradas ao redor do pássaro mecânico, fumaça colorida subindo do frasco alquímico.
@@ -178,7 +178,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
   4. Anatomia andrógina/sem gênero com quatro braços, pele de porcelana fendida/grampeada em ouro e olhos dourados acesos sem pupila mortal.
   5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em vermelho imperial, marfim de porcelana e ouro velho sobre fundo cinza-carvão fosco.
 
-![Taoren — retrato-âncora padrão](../../assets/images/deuses/taoren-padrao.png)
+![Weiyang — retrato-âncora padrão](../../assets/images/deuses/weiyang-padrao.png)
 
 #### #7 Naledi *(padrão Reino Amarelo — A Guardiã dos Nomes)*
 
@@ -242,4 +242,4 @@ Antes de salvar um retrato divino ou símbolo como aprovado em `assets/images/de
 - [ ] **Zero roupagem grega:** sem togas, sandálias gregas ou coroa de louros? Vestimenta fiel ao Reino onde o culto é padrão?
 - [ ] **5 gatilhos presentes:** (1) domínio fundido ao corpo/veste, (2) gravidade quebrada + partículas em órbita, (3) halo/moldura + símbolo integrado, (4) 1–2 traços não-humanos, (5) pose de monumento 3:4 vista levemente de baixo com 1 cor-assinatura dominante?
 - [ ] **Símbolo sagrado (quando aplicável):** passa no teste do graveto na areia (2–3 traços fortes, legível em 24×24 px e em vitral) e não imita símbolo religioso real?
-- [ ] **Cânone:** reproduz corretamente o símbolo canônico da divindade (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Raizan, **G** — Taoren, **C** — Daliya, **B** — Naledi), partindo sempre do arquivo oficial em `assets/images/deuses/simbolos/`? Respeita a exceção de retrato frontal apenas para Raizan?
+- [ ] **Cânone:** reproduz corretamente o símbolo canônico da divindade (**A** — Solenne, **C** — Vaelor, **B** — Mizuha, **C** — Raizan, **G** — Weiyang, **C** — Daliya, **B** — Naledi), partindo sempre do arquivo oficial em `assets/images/deuses/simbolos/`? Respeita a exceção de retrato frontal apenas para Raizan?
