@@ -71,6 +71,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 #### #1 Solenne — Preservação e Amparo *(Cura: Sim — foco principal | Lote 1 fechado; variante Amarelo no Lote 3)*
 - **Nomes por Reino:** **Solenne** (Azul, padrão) · Mingxi (Vermelho) · Nomalanga (Amarelo).
 - **Culto e contexto:** Principal divindade do Reino Azul (padrão). Associada ao **Sol** (dia, calor e cura). Seu culto principal chama-se **Igreja da Cura**, com aparência e práticas remetendo ao cristianismo/catolicismo no Reino Azul, pregando pureza e rejeição à Quiesis. Na iconografia padrão, é a **Guardiã de Mãos Sangrando / estigmas solares**. É a devoção secundária de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul) (o que explica seu acesso a cura divina de paladino — referência: `Lay on Hands`).
+- **Falha:** não aceita perder ninguém; prefere prolongar o sofrimento a admitir que não dá para salvar. Faz par com a de **#7 Naledi**: uma não deixa morrer, a outra não deixa ir.
 - **Símbolo sagrado canônico:** **A Chama nas Mãos** — [`simbolo-solenne.svg`](../../assets/images/deuses/simbolos/simbolo-solenne.svg) / [`simbolo-solenne.png`](../../assets/images/deuses/simbolos/simbolo-solenne.png) *(prancha de estudo histórica, opção A: [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg))*.
 - **Retrato-âncora oficial (padrão Azul):** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Variante do Reino Amarelo — Nomalanga *(Lote 3 — uso futuro)*:** mulher negra, inspiração no sul da África — sol do meio-dia que também dá sombra, com véu dourado como toldo, chama nas mãos, gotas de água e sementes germinando — [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png). A aparência **padrão** continua sendo a do Reino Azul; arte guardada para uso futuro no jogo.
@@ -81,6 +82,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 #### #2 Vaelor — Ordem, Lei e Domínio *(Cura: Não | Lote 1 fechado)*
 - **Nomes por Reino:** **Vaelor** (Azul, padrão; Torvain, sub-seita sobretudo entre anões) · Jenyue (Vermelho) · Dadvar (Amarelo).
 - **Culto e contexto:** Padrão no Reino Azul, retratado na iconografia oficial como o **Marechal de Ferro** monumental. Também é relevante em contratos, guildas e disciplina. É o patrono principal de [Odran](../04-mundo-geografia-povos/personagens.md#odran-reino-azul), cultuado por ele na sub-seita/variante **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*).
+- **Falha:** cumpre a lei mesmo quando ela já virou injustiça; para ele, rever uma ordem é fraqueza.
 - **Símbolo sagrado canônico:** **O Elo Quadrado** — [`simbolo-vaelor.svg`](../../assets/images/deuses/simbolos/simbolo-vaelor.svg) / [`simbolo-vaelor.png`](../../assets/images/deuses/simbolos/simbolo-vaelor.png) *(prancha de estudo histórica, opção C: [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png) (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Deveres (*Edicts*):** cumprir juramentos e contratos à risca; proteger quem está sob sua guarda; punir traição; dizer a verdade ao dar testemunho; responder pelos erros de quem comanda.
@@ -90,6 +92,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 - **Nomes por Reino:** Ondraine (Azul) · **Mizuha** (Vermelho, padrão) · Mauja (Amarelo).
 - **Nome e aparência padrão:** **Reino Vermelho**, **feminina**, culto de estilo xintoísta sem clero central.
 - **Aparência padrão:** raposa branca sagrada de proporções humanoides, galhada viva com folhas e flores vermelhas, vestes xintoístas brancas e vermelhas com corda sagrada (*shimenawa*) e tiras de papel (*shide*), cauda que vira névoa.
+- **Falha:** protege o ciclo, não as pessoas; vê uma vila sumir na enchente e chama de equilíbrio.
 - **Símbolo sagrado canônico:** **Broto na Onda** (um broto que nasce de uma onda entrelaçada) — [`simbolo-mizuha.svg`](../../assets/images/deuses/simbolos/simbolo-mizuha.svg) / [`simbolo-mizuha.png`](../../assets/images/deuses/simbolos/simbolo-mizuha.png) *(prancha de estudo histórica, opção B: [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg))*.
 - **Retrato-âncora oficial:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png) — exceção aprovada à regra de busto três quartos (retrato frontal, agachada sobre a raiz; ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)).
 - **Culto por reino:**
@@ -124,6 +127,7 @@ Os arquivos oficiais em `assets/images/deuses/simbolos/` são a referência can�
 #### #6 Daliya — Desejo, Sorte, Liberdade e Fertilidade *(Cura: Sim — alívio/vitalidade | Lote 2 fechado)*
 - **Nomes por Reino:** Liesse (Azul) · Shiliu (Vermelho) · **Daliya** (Amarelo, padrão).
 - **Nome e aparência padrão:** **Reino Amarelo**, **feminina**, também cultuada pela **fertilidade e filhos**. Temas de sensualidade e prazer adulto consentido são vistos ali de forma mais liberal/"apimentada", enquanto nos outros dois reinos tendem a ser vistos como promíscuos (sem envolver temas condenáveis do mundo real).
+- **Falha:** ama o começo de tudo e some na hora da conta; incentiva o risco e não fica para ver quem se quebrou.
 - **Símbolo sagrado canônico:** **A Taça e a Flor** (tigela em meia-lua com flor de três pétalas) — [`simbolo-daliya.svg`](../../assets/images/deuses/simbolos/simbolo-daliya.svg) / [`simbolo-daliya.png`](../../assets/images/deuses/simbolos/simbolo-daliya.png) *(prancha de estudo histórica, opção C: [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg))*.
 - **Três representações canônicas** (ver [Direção de Arte das Divindades](direcao-arte-divindades.md#6-âncoras-visuais-aprovadas-lotes-1-2-e-3)):
   - **Senhora da Romã *(Padrão)*:** sedas de vinho, açafrão e turquesa, romã partida na mão, dados e moedas em órbita — [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png).
