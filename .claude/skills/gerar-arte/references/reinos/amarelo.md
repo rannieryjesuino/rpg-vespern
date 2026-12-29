@@ -48,7 +48,7 @@ Clothing is loose layered linen and wool in sand, brown and dull ochre, with hea
 
 É o único reino de paleta quente. Para continuar no cenário, ela precisa ser opaca e empoeirada, com sombras tão pesadas quanto as dos outros.
 
-O produto que contém a Geada ainda não tem forma definida. Mostre recipiente fechado, fumaça ou brasa, e avise que não é cânone.
+O produto que contém a Geada é o **âmbar solar** (resina secular dourada/em brasa), mostrado em recipiente fechado, fumaça ou brasa — sem inventar mecanismos ou tecnologia. Ver [O Custo da Cura e o Âmbar Solar](../../../../../docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md#o-custo-da-cura-e-o-âmbar-solar).
 
 ## Recortes para anexar
 
