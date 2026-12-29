@@ -120,5 +120,5 @@ A subsistência das populações do continente e a estabilidade das ordens polí
 ## 4. Próximos Passos e Definições Abertas
 
 - **Extração e Refino do Âmbar Solar:** Detalhar as técnicas de extração e refino nas jazidas do Pacto de Kilmara, os métodos e dosagens de queima ou dispersão em zonas de amortecimento e a curva exata de exaustão das reservas (a natureza física, a origem geográfica, os dois usos e a escassez crítica do âmbar solar já estão definidos em [O Custo da Cura e o Âmbar Solar](#o-custo-da-cura-e-o-âmbar-solar)).
-- **Toponímia e Costumes Locais:** Definir nomes de cidades, portos, capitais, regiões, casas nobres, academias e sindicatos específicos de cada reino (nomes oficiais, formas de governo, corações políticos e brasões já estão consolidados).
+- **Toponímia e Costumes Locais:** Definir nomes das demais cidades, portos, capitais, regiões, casas nobres, academias e sindicatos específicos de cada reino (nomes oficiais, formas de governo, corações políticos e brasões já estão consolidados; no Pacto de Kilmara, a cidade portuária de **Tambar** já está nomeada — ver [Personagens](../04-mundo-geografia-povos/personagens.md)).
 - **A Zona Cinzenta / Zona Neutra:** Mapear a região fronteiriça desmilitarizada onde caravanas de exploração contratam operadores autônomos, servindo de ponto de encontro para aventureiros de origens díspares.
