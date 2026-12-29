@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="lormar-inner">
+      <path d="M 256,46 C 210,76 156,90 94,92 L 94,214 C 94,332 162,418 256,466 C 350,418 418,332 418,214 L 418,92 C 356,90 302,76 256,46 Z"/>
+    </clipPath>
+    <mask id="sword-cutout">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <g transform="translate(260 266) rotate(-44)">
+        <rect x="-78" y="-20" width="166" height="40" rx="4" fill="#000000"/>
+        <rect x="-80" y="-25" width="24" height="50" rx="4" fill="#000000"/>
+        <rect x="68" y="-25" width="24" height="50" rx="4" fill="#000000"/>
+      </g>
+    </mask>
+    <mask id="trefoil-hole">
+      <rect x="-200" y="-200" width="450" height="400" fill="#FFFFFF"/>
+      <circle cx="130" cy="-19" r="14" fill="#000000"/>
+      <circle cx="130" cy="19" r="14" fill="#000000"/>
+      <circle cx="156" cy="0" r="13.5" fill="#000000"/>
+      <circle cx="136" cy="0" r="16" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Outer old-gold gothic shield border -->
+  <path fill="#D1B06B" d="M 256,24 C 208,56 148,72 76,74 L 76,214 C 76,344 150,436 256,488 C 362,436 436,344 436,214 L 436,74 C 364,72 304,56 256,24 Z"/>
+
+  <!-- Party per pale interior: left slate-blue, right iron-charcoal -->
+  <g clip-path="url(#lormar-inner)">
+    <rect x="0" y="0" width="256" height="512" fill="#1E3246"/>
+    <rect x="256" y="0" width="256" height="512" fill="#252A32"/>
+  </g>
+
+  <!-- Straight medieval sword pointing downward (masked cleanly behind key crossing) -->
+  <g mask="url(#sword-cutout)">
+    <!-- Pommel -->
+    <polygon fill="#D1B06B" points="256,84 271,99 264,113 248,113 241,99"/>
+    <!-- Grip -->
+    <polygon fill="#D1B06B" points="249,118 263,118 265,163 247,163"/>
+    <!-- Crossguard -->
+    <path fill="#D1B06B" d="M 212,163 C 228,166 242,167 256,167 C 270,167 284,166 300,163 L 296,178 C 282,177 269,179 256,184 C 243,179 230,177 216,178 Z"/>
+    <!-- Blade left half (ivory) -->
+    <polygon fill="#E8E2D5" points="240,189 256,189 256,440 242,398"/>
+    <!-- Blade right half (old gold) -->
+    <polygon fill="#D1B06B" points="256,189 272,189 270,398 256,440"/>
+  </g>
+
+  <!-- Diagonal cathedral key in old gold (simplified wide solid teeth + clean open trefoil bow) -->
+  <g transform="translate(260 266) rotate(-44)" fill="#D1B06B">
+    <!-- Main shaft -->
+    <rect x="-146" y="-9.5" width="234" height="19" rx="3"/>
+    <!-- Collar ring near bow -->
+    <rect x="76" y="-17" width="12" height="34" rx="3"/>
+    <!-- Collar ring near bit -->
+    <rect x="-74" y="-16" width="12" height="32" rx="3"/>
+    <!-- Simplified bold geometric key teeth (2 wide solid teeth, generous gap, legible at 16px) -->
+    <rect x="-144" y="7" width="25" height="45" rx="2"/>
+    <rect x="-104" y="7" width="22" height="36" rx="2"/>
+    <!-- Clean trefoil bow with crisp uniform rim and open clover void -->
+    <g mask="url(#trefoil-hole)">
+      <rect x="88" y="-13" width="38" height="26"/>
+      <circle cx="130" cy="-19" r="27"/>
+      <circle cx="130" cy="19" r="27"/>
+      <circle cx="156" cy="0" r="25.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="kilmara-chevron-clip">
+      <polygon points="256,72.91 405.52,256 256,439.09 106.48,256"/>
+    </clipPath>
+  </defs>
+
+  <!-- Vertical lozenge double border in bronze-gold and obsidian-stone -->
+  <polygon fill="#CCA04B" points="256,16 452,256 256,496 60,256"/>
+  <polygon fill="#231E18" points="256,33.39 437.8,256 256,478.61 74.2,256"/>
+  <polygon fill="#CCA04B" points="256,47.62 426.18,256 256,464.38 85.82,256"/>
+  <polygon fill="#231E18" points="256,60.27 415.85,256 256,451.73 96.15,256"/>
+
+  <!-- 8-pointed faceted navigation star (upper two-thirds) -->
+  <g>
+    <!-- Diagonal secondary points -->
+    <polygon fill="#EAE0C8" points="256,198 306.2,147.8 264.8,176.75"/>
+    <polygon fill="#CCA04B" points="256,198 306.2,147.8 277.25,189.2"/>
+    <polygon fill="#EAE0C8" points="256,198 306.2,248.2 277.25,206.8"/>
+    <polygon fill="#CCA04B" points="256,198 306.2,248.2 264.8,219.25"/>
+    <polygon fill="#EAE0C8" points="256,198 205.8,248.2 247.2,219.25"/>
+    <polygon fill="#CCA04B" points="256,198 205.8,248.2 234.75,206.8"/>
+    <polygon fill="#EAE0C8" points="256,198 205.8,147.8 234.75,189.2"/>
+    <polygon fill="#CCA04B" points="256,198 205.8,147.8 247.2,176.75"/>
+    <!-- Crisp obsidian separation behind cardinal points -->
+    <polygon fill="#231E18" stroke="#231E18" stroke-width="3.5" stroke-linejoin="miter" points="256,198 239.03,181.03 256,100 272.97,181.03"/>
+    <polygon fill="#231E18" stroke="#231E18" stroke-width="3.5" stroke-linejoin="miter" points="256,198 272.97,181.03 348,198 272.97,214.97"/>
+    <polygon fill="#231E18" stroke="#231E18" stroke-width="3.5" stroke-linejoin="miter" points="256,198 272.97,214.97 256,296 239.03,214.97"/>
+    <polygon fill="#231E18" stroke="#231E18" stroke-width="3.5" stroke-linejoin="miter" points="256,198 239.03,214.97 164,198 239.03,181.03"/>
+    <!-- Cardinal primary points -->
+    <polygon fill="#EAE0C8" points="256,198 256,100 239.03,181.03"/>
+    <polygon fill="#CCA04B" points="256,198 256,100 272.97,181.03"/>
+    <polygon fill="#EAE0C8" points="256,198 348,198 272.97,181.03"/>
+    <polygon fill="#CCA04B" points="256,198 348,198 272.97,214.97"/>
+    <polygon fill="#EAE0C8" points="256,198 256,296 272.97,214.97"/>
+    <polygon fill="#CCA04B" points="256,198 256,296 239.03,214.97"/>
+    <polygon fill="#EAE0C8" points="256,198 164,198 239.03,214.97"/>
+    <polygon fill="#CCA04B" points="256,198 164,198 239.03,181.03"/>
+  </g>
+
+  <!-- Two stone-chevron zigzag bands cleanly fitted inside lower lozenge -->
+  <g clip-path="url(#kilmara-chevron-clip)">
+    <polygon fill="#EAE0C8" points="80,322 124,294 168,322 212,294 256,322 300,294 344,322 388,294 432,322 432,344 388,316 344,344 300,316 256,344 212,316 168,344 124,316 80,344"/>
+    <polygon fill="#CCA04B" points="80,362 124,334 168,362 212,334 256,362 300,334 344,362 388,334 432,362 432,384 388,356 344,384 300,356 256,384 212,356 168,384 124,356 80,384"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Kamon seal body in dark oxblood wine -->
+  <circle cx="256" cy="256" r="240" fill="#5A262A"/>
+
+  <!-- Double outer rings: pale gold outer, ivory inner -->
+  <circle cx="256" cy="256" r="233" fill="none" stroke="#C9A96E" stroke-width="14"/>
+  <circle cx="256" cy="256" r="209" fill="none" stroke="#E6DEC8" stroke-width="11"/>
+
+  <!-- Armillary ring BACK arc (passes behind mountain peaks) -->
+  <g transform="translate(256 260) rotate(-17)">
+    <path d="M -172,0 A 172,46 0 0,1 172,0" fill="none" stroke="#C9A96E" stroke-width="18" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wine negative-space knockout behind outer peak slopes where back arc tucks behind -->
+  <g fill="#5A262A" stroke="#5A262A" stroke-width="18" stroke-linejoin="miter">
+    <polygon points="178,174 197.44,217.24 140.46,344 92,344"/>
+    <polygon points="256,126 354,344 158,344"/>
+    <polygon points="334,174 420,344 371.54,344 314.56,217.24"/>
+  </g>
+
+  <!-- Three symmetrical geometric mountain peaks in ivory -->
+  <g fill="#E6DEC8">
+    <polygon points="178,174 197.44,217.24 140.46,344 92,344"/>
+    <polygon points="256,126 354,344 158,344"/>
+    <polygon points="334,174 420,344 371.54,344 314.56,217.24"/>
+  </g>
+
+  <!-- Armillary ring FRONT arc + calibrated central pin -->
+  <g transform="translate(256 260) rotate(-17)">
+    <!-- Wine negative-space knockout -->
+    <path d="M -172,0 A 172,46 0 0,0 172,0" fill="none" stroke="#5A262A" stroke-width="34" stroke-linecap="round"/>
+    <rect x="-12" y="18" width="24" height="52" rx="12" fill="#5A262A"/>
+    <!-- Pale gold front arc -->
+    <path d="M -172,0 A 172,46 0 0,0 172,0" fill="none" stroke="#C9A96E" stroke-width="19" stroke-linecap="round"/>
+    <!-- Central calibrated pin -->
+    <rect x="-5.5" y="25" width="11" height="38" rx="5.5" fill="#C9A96E"/>
+    <circle cx="0" cy="27" r="8" fill="#C9A96E"/>
+  </g>
+</svg>
