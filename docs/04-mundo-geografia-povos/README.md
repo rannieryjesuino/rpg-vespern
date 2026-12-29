@@ -14,7 +14,7 @@ Em Vespern, anões vivem consideravelmente mais que humanos normais, porém muit
 
 ## Personagens
 
-- [Lian e Odran](personagens.md) — direção definida de personalidade, histórico e motivações.
+- [Lian, Odran e Samir](personagens.md) — direção definida de personalidade, histórico e motivações.
 
 ## Temas em desenvolvimento
 
