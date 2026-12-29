@@ -1,8 +1,10 @@
-# Reino Azul: Tradição, Fé e Ordem
+# Coroa de Lormar *(bandeiras azuis)*: Tradição, Fé e Ordem
 
 **Ideia visual:** pedra que pesa sobre as pessoas. Tudo é vertical, antigo e vigiado.
 
-Cânone: `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`.
+**Brasão oficial:** **Espada e Chave** — escudo gótico pontudo partido em azul-ardósia (`#1E3246`) e ferro-carvão (`#252A32`) com borda ouro velho (`#D1B06B`), espada reta apontada para baixo cruzada com chave de catedral simplificada em ouro velho e marfim (`#E8E2D5`). Referências oficiais: [`brasao-lormar.svg`](../../../../../assets/images/reinos/brasoes/brasao-lormar.svg) / [`brasao-lormar.png`](../../../../../assets/images/reinos/brasoes/brasao-lormar.png).
+
+Cânone: [`docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`](../../../../../docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md).
 
 ## Lugar
 

@@ -10,7 +10,7 @@ Escreva em português do Brasil, com acentuação correta.
 | :--- | :--- |
 | `docs/00-visao-geral.md` | Pilares, referências criativas e **tabela de maturação**. Comece por aqui |
 | `docs/01-quiesis/` | A Quiesis: conceito, visual, estágios, efeitos, ameaças |
-| `docs/02-reinos-e-faccoes/` | Os três reinos, a Guerra Fria, magia e cura |
+| `docs/02-reinos-e-faccoes/` | Os Três Reinos (Coroa de Lormar, Império de Shenkai e Pacto de Kilmara), governos, heráldica, Guerra Fria, magia e cura |
 | `docs/03-deuses-e-cosmologia/` | Panteão e a relação dos deuses com a Quiesis |
 | `docs/04-mundo-geografia-povos/` | Reservado: geografia, história, povos |
 | `assets/images/` | Referências visuais e artes aprovadas |
@@ -30,9 +30,9 @@ Cada tema tem um grau de maturação: **Consolidado**, **Direção Definida**, *
 
 - **A Quiesis é calma, não destruição.** Lugar tomado por ela é limpo e intacto, e o horror é a falta de vontade de continuar. Não a trate como praga de zumbis, demônio ou nevasca.
 - **Nenhum reino é o vilão.** Cada um tem um discurso público defensável e uma verdade escondida. Ao escrever pelo ponto de vista de um personagem, respeite o que ele teria como saber.
-- **Cura mágica é divina, e nem todo deus cura.** A exceção é a cura quiescente do Reino Vermelho, que cobra um preço.
+- **Cura mágica é divina, e nem todo deus cura.** A exceção é a cura quiescente do Império de Shenkai, que cobra um preço.
 - **O sistema de regras não foi escolhido.** Escreva sem depender de mecânica específica.
-- **Nomes provisórios:** o mundo (Vespern) e os reinos (Azul, Vermelho, Amarelo). Os docs também usam "Time Azul" para o mesmo bloco; em texto novo, prefira "Reino".
+- **Nomes e heráldica:** o nome do mundo (**Vespern**) ainda é provisório. Os nomes oficiais, governos e brasões dos Três Reinos estão consolidados — **Coroa de Lormar** *(Lormar, bandeiras azuis)*, **Império de Shenkai** *(Shenkai, bandeiras vinho)* e **Pacto de Kilmara** *(Kilmara, bandeiras amarelas/ocres)* —, com brasões oficiais em `assets/images/reinos/brasoes/`. No falar popular, o conjunto continua sendo chamado de "os Três Reinos"; em texto novo, use os nomes oficiais e evite "Time Azul/Vermelho/Amarelo".
 
 ## Arte
 

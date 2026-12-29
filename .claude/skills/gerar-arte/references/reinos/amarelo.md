@@ -1,10 +1,12 @@
-# Reino Amarelo: Comércio, Logística e Sobrevivência
+# Pacto de Kilmara *(bandeiras amarelas/ocres)*: Comércio, Logística e Sobrevivência
 
 **Ideia visual:** calor que está acabando. Riqueza gasta pelo uso, tudo embalado para viagem.
 
-> **Nota de cânone:** O Reino Amarelo reúne inspiração do **Oriente Médio medieval** e do **sul da África**. Os recortes e blocos de lugar abaixo descrevem as cidades portuárias de inspiração no Oriente Médio já registradas nas pranchas de referência; ao retratar aspectos culturais ou divindades do reino (como Naledi e a variante amarela de Solenne), considere também a inspiração do sul da África.
+> **Nota de cânone:** O Pacto de Kilmara reúne inspiração do **Oriente Médio medieval** e do **sul da África**. Os recortes e blocos de lugar abaixo descrevem as cidades portuárias de inspiração no Oriente Médio já registradas nas pranchas de referência; ao retratar cidades-cânion de pedra, aspectos culturais ou divindades do reino (como Naledi e Nomalanga, variante de Solenne em Kilmara), considere também a inspiração do sul da África.
 
-Cânone: `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`.
+**Brasão oficial:** **Estrela de Rota sobre Chevron de Pedra** — losango vertical duplo em bronze-ouro (`#CCA04B`) e pedra-obsidiana (`#231E18`), estrela de navegação facetada de 8 pontas em marfim-areia (`#EAE0C8`) e bronze-ouro nos dois terços superiores e duas faixas horizontais de chevron em zigue-zague na base. Referências oficiais: [`brasao-kilmara.svg`](../../../../../assets/images/reinos/brasoes/brasao-kilmara.svg) / [`brasao-kilmara.png`](../../../../../assets/images/reinos/brasoes/brasao-kilmara.png).
+
+Cânone: [`docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`](../../../../../docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md).
 
 ## Lugar
 

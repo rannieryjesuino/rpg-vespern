@@ -9,7 +9,7 @@ Retratos de divindades **não** usam o bloco fixo de estilo mortal (aquarela des
 - **Nanquim e sombra:** traço preto firme de espessura variável, blocos pesados de sombra em preto puro chapado e pintura semi-chapada estilizada (nunca 3D fotorrealista nem pincelada genérica suave).
 - **Luz e cor:** *rim light* saturado nas bordas das sombras (como vitral emitindo luz própria), paleta joia mais fria/solene com folha de ouro velho, prata e marfim; evitar visual pop vibrante demais.
 - **Fundo:** cinza-carvão fosco, liso e limpo.
-- **Sem roupagem grega:** sem togas, sandálias gregas ou coroas de louros. Vista o deus segundo a estética do Reino onde seu culto é padrão (catedral gótica/armadura monumental no Azul; Oriente Médio e sul da África — seda/bronze/estrada, contas e motivos geométricos — no Amarelo; China imperial e minimalismo/artesão/xintoísta no Vermelho). O **símbolo sagrado** vem sempre do domínio do deus, não da cultura do Reino onde ele é padrão.
+- **Sem roupagem grega:** sem togas, sandálias gregas ou coroas de louros. Vista o deus segundo a estética do Reino onde seu culto é padrão (catedral gótica/armadura monumental na Coroa de Lormar; Oriente Médio e sul da África — seda/bronze/estrada, contas e motivos geométricos — no Pacto de Kilmara; China imperial e minimalismo/artesão/xintoísta no Império de Shenkai). O **símbolo sagrado** vem sempre do domínio do deus, não da cultura do Reino onde ele é padrão.
 
 ## Os 5 gatilhos obrigatórios em todo retrato divino
 
@@ -23,19 +23,19 @@ Retratos de divindades **não** usam o bloco fixo de estilo mortal (aquarela des
 
 Anexe sempre as duas âncoras principais aprovadas como referência de estilo e consistência (não anexe `estilo-artistico-padrao.jpg` para retratos divinos):
 
-1. [`assets/images/deuses/solenne-padrao.png`](../../../../assets/images/deuses/solenne-padrao.png) — **#1 Solenne** (padrão Azul, Igreja da Cura).
-2. [`assets/images/deuses/vaelor-padrao.png`](../../../../assets/images/deuses/vaelor-padrao.png) — **#2 Vaelor** (padrão Azul, Marechal de Ferro).
+1. [`assets/images/deuses/solenne-padrao.png`](../../../../assets/images/deuses/solenne-padrao.png) — **#1 Solenne** (padrão Coroa de Lormar, Igreja da Cura).
+2. [`assets/images/deuses/vaelor-padrao.png`](../../../../assets/images/deuses/vaelor-padrao.png) — **#2 Vaelor** (padrão Coroa de Lormar, Marechal de Ferro).
 
 Também estão aprovados no **Lote 2** e no **Lote 3** (completando o panteão de sete deuses maiores, para consistência quando o pedido envolver diretamente essas divindades):
 
-- [`assets/images/deuses/mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png) — **#3 Mizuha** (padrão Vermelho, raposa branca sagrada de culto xintoísta; exceção aprovada de retrato frontal, agachada sobre a raiz).
-- [`assets/images/deuses/daliya-padrao.png`](../../../../assets/images/deuses/daliya-padrao.png) — **#6 Daliya — Senhora da Romã** (padrão Amarelo).
+- [`assets/images/deuses/mizuha-padrao.png`](../../../../assets/images/deuses/mizuha-padrao.png) — **#3 Mizuha** (padrão Império de Shenkai, raposa branca sagrada de culto xintoísta; exceção aprovada de retrato frontal, agachada sobre a raiz).
+- [`assets/images/deuses/daliya-padrao.png`](../../../../assets/images/deuses/daliya-padrao.png) — **#6 Daliya — Senhora da Romã** (padrão Pacto de Kilmara).
 - [`assets/images/deuses/daliya-dancarina.png`](../../../../assets/images/deuses/daliya-dancarina.png) — **#6 Daliya — Dançarina** (variante canônica).
 - [`assets/images/deuses/daliya-matriarca.png`](../../../../assets/images/deuses/daliya-matriarca.png) — **#6 Daliya — Matriarca** (variante canônica).
-- [`assets/images/deuses/raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png) — **#4 Raizan — O Duelista Eterno** (padrão Vermelho; exceção aprovada de retrato frontal).
-- [`assets/images/deuses/weiyang-padrao.png`](../../../../assets/images/deuses/weiyang-padrao.png) — **#5 Weiyang — O Artesão Inacabado** (padrão Vermelho, China imperial).
-- [`assets/images/deuses/naledi-padrao.png`](../../../../assets/images/deuses/naledi-padrao.png) — **#7 Naledi — A Guardiã dos Nomes** (padrão Amarelo, sul da África).
-- [`assets/images/deuses/solenne-amarelo.png`](../../../../assets/images/deuses/solenne-amarelo.png) — **#1 Solenne — variante do Reino Amarelo** (sul da África; guardada para uso futuro no jogo; a padrão continua sendo `solenne-padrao.png`).
+- [`assets/images/deuses/raizan-padrao.png`](../../../../assets/images/deuses/raizan-padrao.png) — **#4 Raizan — O Duelista Eterno** (padrão Império de Shenkai; exceção aprovada de retrato frontal).
+- [`assets/images/deuses/weiyang-padrao.png`](../../../../assets/images/deuses/weiyang-padrao.png) — **#5 Weiyang — O Artesão Inacabado** (padrão Império de Shenkai, China imperial).
+- [`assets/images/deuses/naledi-padrao.png`](../../../../assets/images/deuses/naledi-padrao.png) — **#7 Naledi — A Guardiã dos Nomes** (padrão Pacto de Kilmara, sul da África).
+- [`assets/images/deuses/solenne-amarelo.png`](../../../../assets/images/deuses/solenne-amarelo.png) — **#1 Solenne — Nomalanga** (variante do Pacto de Kilmara, sul da África; guardada para uso futuro no jogo; a padrão continua sendo `solenne-padrao.png`).
 
 | Deus | Nome | Símbolo sagrado oficial | Arquivo oficial em `assets/images/deuses/simbolos/` | Prancha histórica |
 | :--- | :--- | :--- | :--- | :--- |

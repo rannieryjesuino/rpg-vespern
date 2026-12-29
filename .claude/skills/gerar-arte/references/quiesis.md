@@ -77,7 +77,7 @@ Their expression is empty and peaceful. Patches of skin are milky, translucent a
 
 **Transformação final:** Consulte [Efeitos sobre Pessoas](../../../../docs/01-quiesis/conceito-estetica-ameacas.md#5-efeitos-sobre-pessoas-direção-definida). A anatomia final ainda está em discussão; não use uma estátua imóvel como desfecho nem apresente um estudo visual como referência oficial.
 
-## Quiesis refinada (Reino Vermelho)
+## Quiesis refinada (Império de Shenkai)
 
 Em frasco, cristal ou laboratório ela pode ter brilho lilás pálido e curto, que ilumina só mãos e rostos próximos. Fora de recipiente, não brilha. O trecho abaixo se encaixa dentro de uma frase da cena.
 

@@ -1,8 +1,10 @@
-# Reino Vermelho: Ciência, Arcanismo e Emancipação
+# Império de Shenkai *(bandeiras vinho)*: Ciência, Arcanismo e Emancipação
 
 **Ideia visual:** ordem de academia sobre algo que ninguém controla. Fumaça de oficina, papel, vidro e metal.
 
-Cânone: `docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`.
+**Brasão oficial:** **Os Três Picos e o Anel Armilar** — selo circular (*kamon*) em vinho escuro/sangue-de-boi (`#5A262A`) com aro duplo ouro pálido (`#C9A96E`) e marfim (`#E6DEC8`), três picos geométricos de montanha em marfim cortados por um anel inclinado de esfera armilar em ouro pálido. Referências oficiais: [`brasao-shenkai.svg`](../../../../../assets/images/reinos/brasoes/brasao-shenkai.svg) / [`brasao-shenkai.png`](../../../../../assets/images/reinos/brasoes/brasao-shenkai.png).
+
+Cânone: [`docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`](../../../../../docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md).
 
 ## Lugar
 

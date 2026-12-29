@@ -10,7 +10,7 @@ Abra a imagem e compare com `assets/images/estilo-artistico-padrao.jpg` antes de
 2. **Traço:** contorno fino e uniforme, sombra em degradê, aparência de 3D, foto ou anime.
 3. **Cor:** saturação alta, roxo neon, vermelho vivo, pôr do sol dourado.
 4. **Geada:** coral, gavinha enrolada, raiz, pétalas caindo, brilho elétrico, ou forma que não bate com o estágio.
-5. **Reino irreconhecível:** cubra mentalmente as cores. Se a arquitetura e a roupa servirem para qualquer fantasia europeia e o reino não for o Azul, reprova.
+5. **Reino irreconhecível:** cubra mentalmente as cores. Se a arquitetura e a roupa servirem para qualquer fantasia europeia e o reino não for a Coroa de Lormar, reprova.
 6. **Cânone:** elemento de outro reino, símbolo religioso real, criatura com garras ou em ataque.
 7. **Composição:** sem foco, gente demais, nenhum espaço vazio.
 8. **Defeitos:** mãos, armas fundidas, texto falso, moldura copiada da referência.

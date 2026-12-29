@@ -7,7 +7,7 @@ description: Gera imagens no estilo oficial de Vespern (nanquim, hachura, dark f
 
 Para Khasmas nativos, use [Gerar Khasma](../../../.agents/skills/gerar-khasma/SKILL.md). Não aplique as regras gerais de olhos visíveis ou granulação a eles.
 
-Para **divindades e símbolos sagrados**, siga obrigatoriamente [`references/divindades.md`](references/divindades.md) e [`docs/03-deuses-e-cosmologia/direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md). Não use o bloco fixo de estilo mortal (aquarela em papel gasto) em retratos divinos; anexe os retratos-âncora aprovados de **Solenne** e **Vaelor** em `assets/images/deuses/` (onde também ficam as âncoras aprovadas do Lote 2 — **Mizuha** e **Daliya** — e do Lote 3 — **Raizan**, **Weiyang**, **Naledi** e a variante **Solenne** do Reino Amarelo, completando os 7 deuses maiores).
+Para **divindades e símbolos sagrados**, siga obrigatoriamente [`references/divindades.md`](references/divindades.md) e [`docs/03-deuses-e-cosmologia/direcao-arte-divindades.md`](../../../docs/03-deuses-e-cosmologia/direcao-arte-divindades.md). Não use o bloco fixo de estilo mortal (aquarela em papel gasto) em retratos divinos; anexe os retratos-âncora aprovados de **Solenne** e **Vaelor** em `assets/images/deuses/` (onde também ficam as âncoras aprovadas do Lote 2 — **Mizuha** e **Daliya** — e do Lote 3 — **Raizan**, **Weiyang**, **Naledi** e **Nomalanga**, variante de **Solenne** no Pacto de Kilmara, completando os 7 deuses maiores).
 
 O resultado desta skill é a **imagem gerada**, acompanhada do prompt que a criou.
 
@@ -98,16 +98,16 @@ Cada reino tem um arquivo com lugar, pessoas, objetos, paleta e recortes. **Abra
 
 | Reino | Arquivo | Em uma linha |
 | :--- | :--- | :--- |
-| Azul | [`references/reinos/azul.md`](references/reinos/azul.md) | Gótico do norte europeu |
-| Vermelho | [`references/reinos/vermelho.md`](references/reinos/vermelho.md) | China imperial |
-| Amarelo | [`references/reinos/amarelo.md`](references/reinos/amarelo.md) | Oriente Médio medieval e sul da África |
+| **Coroa de Lormar** *(bandeiras azuis)* | [`references/reinos/azul.md`](references/reinos/azul.md) | Gótico do norte europeu |
+| **Império de Shenkai** *(bandeiras vinho)* | [`references/reinos/vermelho.md`](references/reinos/vermelho.md) | China imperial |
+| **Pacto de Kilmara** *(bandeiras amarelas/ocres)* | [`references/reinos/amarelo.md`](references/reinos/amarelo.md) | Oriente Médio medieval e sul da África |
 
-- **Não escreva o nome do reino no prompt.** "Red kingdom" vira estandarte vermelho.
+- **Não escreva o nome nem a cor do reino no prompt.** "Red kingdom" vira estandarte vermelho, e o gerador não conhece os nomes próprios do cenário.
 - **Mostre pelo menos dois elementos do reino,** um de arquitetura e um de roupa, já na abertura. Casa pobre tem menos coisa, não outra cultura.
 - **Pessoas variadas.** A influência define arquitetura e roupa. Os povos ainda não são cânone: descreva os traços da pessoa pedida, sem caricatura.
 - **Cores:** no prompt, use nomes. Os códigos servem para conferir o resultado.
 - **Sem reino definido** (Zona Neutra, estradas): pedra, madeira e lã em cinzas e marrons. Em grupo misto, cada pessoa carrega a cor do seu reino em **uma** peça.
-- **Símbolos:** a heráldica dos reinos continua em aberto (use estandartes lisos ou gastos demais para ler nesses casos). Os **7 deuses maiores** têm símbolos sagrados oficiais em `assets/images/deuses/simbolos/` (SVG e PNG) — **#1 Solenne** (opção **A** — *A Chama nas Mãos*), **#2 Vaelor** (opção **C** — *O Elo Quadrado*), **#3 Mizuha** (opção **B** — *Broto na Onda*), **#4 Raizan** (opção **C** — *A Cicatriz*), **#5 Weiyang** (opção **G** — *O Vaso a Meio*, prancha `simbolos-weiyang-opcoes-2.png`), **#6 Daliya** (opção **C** — *A Taça e a Flor*) e **#7 Naledi** (opção **B** — *O Portal da Lua Cheia*) — ver [`references/divindades.md`](references/divindades.md). Use sempre o arquivo oficial em `assets/images/deuses/simbolos/` como referência; **não redesenhe o símbolo a partir de prompt de imagem**. O símbolo sagrado vem do domínio do deus, não da cultura do Reino onde ele é padrão. Os símbolos presentes nas pranchas antigas dos reinos não são cânone.
+- **Símbolos e brasões:** os **brasões oficiais dos Três Reinos** estão consolidados em `assets/images/reinos/brasoes/` (SVG e PNG) — **Coroa de Lormar** (*Espada e Chave*, `brasao-lormar.svg`), **Império de Shenkai** (*Os Três Picos e o Anel Armilar*, `brasao-shenkai.svg`) e **Pacto de Kilmara** (*Estrela de Rota sobre Chevron de Pedra*, `brasao-kilmara.svg`) — ver [`assets/images/reinos/README.md`](../../../assets/images/reinos/README.md). Quando a cena mostrar estandarte, selo ou escudo com heráldica de um reino, parta sempre do arquivo oficial (ou deixe o estandarte liso/gasto demais para ler se não for foco); não invente brasões novos. Os **7 deuses maiores** têm símbolos sagrados oficiais em `assets/images/deuses/simbolos/` (SVG e PNG) — **#1 Solenne** (opção **A** — *A Chama nas Mãos*), **#2 Vaelor** (opção **C** — *O Elo Quadrado*), **#3 Mizuha** (opção **B** — *Broto na Onda*), **#4 Raizan** (opção **C** — *A Cicatriz*), **#5 Weiyang** (opção **G** — *O Vaso a Meio*, prancha `simbolos-weiyang-opcoes-2.png`), **#6 Daliya** (opção **C** — *A Taça e a Flor*) e **#7 Naledi** (opção **B** — *O Portal da Lua Cheia*) — ver [`references/divindades.md`](references/divindades.md). Use sempre o arquivo oficial em `assets/images/deuses/simbolos/` como referência; **não redesenhe o símbolo a partir de prompt de imagem**. O símbolo sagrado vem do domínio do deus, não da cultura do Reino onde ele é padrão. Os símbolos presentes nas pranchas antigas dos reinos não são cânone.
 
 ## Luz
 
@@ -115,15 +115,15 @@ Use uma fonte dominante. O contraste entre o frio do mundo e um único ponto que
 
 - **Padrão:** céu encoberto, luz fria e difusa, mais uma fonte quente pequena (lanterna, vela, brasa) perto do rosto ou das mãos.
 - **Sem calor:** Quiesis nos estágios 4 e 5. A falta da luz quente é o que conta a história.
-- **Amarelo:** luz de poeira, opaca, com sol encoberto. Nunca dourada de pôr do sol.
+- **Pacto de Kilmara (amarelo/ocre):** luz de poeira, opaca, com sol encoberto. Nunca dourada de pôr do sol.
 
 ## Referências para anexar
 
 De 1 a 3 imagens de `assets/images/`. Mais que isso dilui o estilo.
 
 - **Personagem:** `estilo-artistico-padrao.jpg`, mais um recorte do reino.
-- **Divindade ou símbolo sagrado:** `deuses/solenne-padrao.png` e `deuses/vaelor-padrao.png` (âncoras de estilo e consistência), mais o arquivo oficial do símbolo em `deuses/simbolos/` (`simbolo-<nome>.svg`/`.png`) como referência, sem redesenhar por prompt (as âncoras aprovadas de todos os 7 deuses maiores e a variante de Solenne no Reino Amarelo também ficam em `assets/images/deuses/`). **Não** anexe `estilo-artistico-padrao.jpg`.
-- **Cena:** um ou dois recortes do reino, em `assets/images/referencias/`. A tabela está no arquivo de cada reino.
+- **Divindade ou símbolo sagrado:** `deuses/solenne-padrao.png` e `deuses/vaelor-padrao.png` (âncoras de estilo e consistência), mais o arquivo oficial do símbolo em `deuses/simbolos/` (`simbolo-<nome>.svg`/`.png`) como referência, sem redesenhar por prompt (as âncoras aprovadas de todos os 7 deuses maiores e **Nomalanga**, variante de Solenne no Pacto de Kilmara, também ficam em `assets/images/deuses/`). **Não** anexe `estilo-artistico-padrao.jpg`.
+- **Cena:** um ou dois recortes do reino, em `assets/images/referencias/`. A tabela está no arquivo de cada reino. Se a cena destacar heráldica de um reino (estandarte, selo ou escudo), anexe também o brasão oficial em `assets/images/reinos/brasoes/` (`brasao-lormar.png`, `brasao-shenkai.png` ou `brasao-kilmara.png`).
 - **Criatura:** só `estilo-artistico-padrao.jpg`, pelo traço.
 
 Evite anexar as pranchas `reino-*-referencia.jpg`: o gerador tende a copiar os quatro quadros e a faixa de título. Evite também anexar artes de *Darkest Dungeon*, que puxam os olhos cobertos de preto. O nome do jogo só entra no bloco do GPT, que já traz a ressalva dos olhos; o Gemini acerta o estilo sem ele.
