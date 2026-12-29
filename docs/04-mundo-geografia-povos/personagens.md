@@ -26,18 +26,28 @@ Para o estado de corrupção avançada de Lian pela Quiesis e sua relação com 
 - **Ruptura com a filha:** Dos três, ela era a que mais idolatrava o pai e a devoção dele. Por isso, ficou segurando a casa com a mãe quando o batalhão caiu e ele afundou na bebida, vendo o herói apodrecer de perto e a mãe se desgastar até separar. Quando decidiu seguir a própria vida casando com um anão do Pacto de Kilmara, Odran — bêbado e ferido no orgulho da fé e da linhagem — rompeu com ela (algo imperdoável / boicote ao casamento).
 - **Motivação para a missão:** Não vê nem fala com essa filha há muito tempo; só sabe que ela se casou com um rapaz (anão) do Pacto de Kilmara e estava morando na cidade atacada pelos Khasmas/Quiesis.
 - **O que ele ainda não sabe:** Hoje a filha leva uma vida feliz com um bom esposo (anão do Pacto de Kilmara) e uma filhinha pequena (neta de Odran).
+- **Vínculo com Samir *(plano narrativo / spoiler)*:** A cidade atacada onde a filha mora é a mesma cidade portuária atingida pelo foco de contaminação ligado ao passado de [Samir](#samir-pacto-de-kilmara).
 
 ---
 
 ## Samir (Pacto de Kilmara)
 
+- **Idade e aparência:** Tem cerca de 30 anos, mas parece um pouco mais velho por ser muito castigado pelo sol.
+- **Personalidade e máscara:** Descolado, leve e malandro por fora — dos três, é quem menos deixa transparecer o que viveu. Usa a leveza e o humor como máscara para esconder a **culpa de sobrevivente**.
+- **Trauma e culpa central:** Na infância, Samir e seu melhor amigo (**Zafir**) foram escravizados por uma gangue numa região erma. Foi ideia do Samir derrubar a carga roubada de Quiesis refinada na base da gangue para fugir na confusão — e até hoje ele se culpa pela morte do amigo (que escondeu um corte na fuga e morreu no caminho). Na razão, Samir sabe que o amigo não iria querer vê-lo se remoendo e gostaria que aproveitasse a liberdade; na consciência, porém, pesa o tempo todo que sua liberdade hoje foi paga com a vida do melhor amigo.
 - **Relação com a fé:** Não é particularmente devoto, mas cumpre pequenos gestos e rituais por precaução e costume no dia a dia:
   - **Mauja** *(nome de **Mizuha**, #3 Natureza e Instinto, no Pacto de Kilmara; ver [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md#3-mizuha--natureza-e-instinto-cura-sim--primalorgânica--lote-2-fechado))* — pequenos gestos de estrada e viagem (para ter boa viagem no mar e nas rotas, e por respeito aos bichos e ao animal companheiro).
   - **Naledi** (**#7 Fim, Memória e Persistência**; ver [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md#7-naledi--fim-memória-e-persistência-cura-não--almamorte--lote-3-fechado)) — pequenos gestos para honrar a memória de seu amigo de infância falecido.
 - **Zafir e a bandana:** Seu amigo de infância falecido também se chamava **Zafir** e não tinha mais família nem mais ninguém no mundo para se lembrar dele. Samir guarda até hoje a bandana do amigo amarrada no pescoço do animal companheiro e deu ao bicho o mesmo nome (**Zafir**) para manter o amigo vivo na lembrança — um eco direto do rito e dos deveres de Naledi contra o esquecimento.
+- **Descoberta da contaminação *(plano narrativo / spoiler)*:** Sem saber, a Quiesis refinada derramada naquela fuga originou o [foco de contaminação](../01-quiesis/conceito-estetica-ameacas.md#6-comportamento-territorial-irreversibilidade-e-núcleos-direção-definida) que se alastrou por anos até chegar à cidade portuária. Em algum momento da história, Samir descobre que foi ele quem causou essa área — através do **Seu Rashid**, um *beastkin* **lontra-do-cabo** (ver nota sobre povos-fera no [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md#3-mizuha--natureza-e-instinto-cura-sim--primalorgânica--lote-2-fechado)), antigo vendedor de peixe do cais que Samir conhecia bem, reencontrado entre os refugiados comentando de onde o frio estranho veio descendo.
+- **Vínculo com Odran *(plano narrativo / spoiler da demo)*:** A cidade portuária atingida pelo foco originado na fuga do Samir é a mesma cidade atacada onde mora a filha de [Odran](#odran-coroa-de-lormar) — e onde o genro de Odran morre durante a demo —, tornando a descoberta ainda mais devastadora para Samir.
 
 ---
 
-## Contraste entre Lian e Odran
+## Contraste entre Lian, Odran e Samir
 
-Há um contraste intencional entre os dois: a personagem do Império de Shenkai luta contra sua Quiesis, enquanto o personagem da Coroa de Lormar luta contra si mesmo e contra a própria fé.
+Há um contraste intencional no trio: cada um carrega uma ferida oculta sob uma fachada oposta.
+
+- **Lian (Império de Shenkai):** esconde o medo da morte sob uma fachada tranquila, enquanto luta contra a própria Quiesis.
+- **Odran (Coroa de Lormar):** luta contra si mesmo e contra a própria fé sob uma postura rígida.
+- **Samir (Pacto de Kilmara):** esconde a culpa de sobrevivente sob leveza e malandragem.
