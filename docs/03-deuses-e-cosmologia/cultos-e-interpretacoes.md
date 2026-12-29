@@ -34,7 +34,7 @@ Referência no panteão: [Vaelor](panteao-influencia-divina.md#2-vaelor--ordem-l
 ### #3 Mizuha *(Natureza, Instinto, Ciclos, Marés)*
 Referência no panteão: [Mizuha](panteao-influencia-divina.md#3-mizuha--natureza-e-instinto-cura-sim--primalorgânica--lote-2-fechado) · Nomes por Reino: **Ondraine** *(Coroa de Lormar)*, **Mizuha** *(Império de Shenkai)*, **Mauja** *(Pacto de Kilmara)*.
 
-- **Benevolente *(Guardiões de Rota e Erveiros de Cais)*:** cuidam de bichos feridos, tratam viajantes com ervas e cura primal em tendas de bazar, e ensinam vilas ribeirinhas a respeitar época de desova e deixar oferenda de sal ou comida para os animais do caminho.
+- **Benevolente *(Guardiões de Trilha e Erveiros de Cais)*:** cuidam de bichos feridos, tratam viajantes com ervas e cura primal em tendas de bazar, e ensinam vilas ribeirinhas a respeitar época de desova e deixar oferenda de sal ou comida para os animais do caminho.
 - **Prático *(Caçadores e Navegantes do Ciclo)*:** pescadores do **Pacto de Kilmara** (**Mauja**) e caçadores rurais que oferecem antes de jogar a rede ou disparar a flecha e aproveitam carne, couro e osso sem desperdício; se uma matilha ataca o rebanho, abatem os bichos sem crueldade nem culpa.
 - **Sombrio *(Purgadores do Ciclo)*:** rompem diques para inundar uma cidade mineira que secou o rio, queimam lavouras inteiras ou soltam feras em estradas comerciais porque acreditam que o povoado cresceu além do limite da terra; depois de uma enchente, recusam ajuda aos sobreviventes chamando o desastre de *"equilíbrio"*.
 
