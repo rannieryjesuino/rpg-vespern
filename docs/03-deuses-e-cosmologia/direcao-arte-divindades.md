@@ -41,9 +41,9 @@ Cada divindade veste a estética do **Reino onde seu culto é padrão** (ver a r
 
 | Reino padrão do culto | Referência estética da vestimenta e do ornamento |
 | :--- | :--- |
-| **Reino Azul** | Catedral gótica, hábitos litúrgicos estruturados, mantos pesados com fechos em relevo, armadura monumental de placas com arcos ogivais e ouro velho |
-| **Reino Amarelo** | Inspiração do **Oriente Médio medieval** e do **sul da África**: seda pesada, camadas de viagem e estrada, bronze trabalhado, fitas, véus, contas de miçanga, tecidos geométricos, amuletos e geometria de porto/encruzilhada |
-| **Reino Vermelho** | China imperial, minimalismo ritual, estética artesã/erudita e santuário xintoísta (sem estética budista), camadas cruzadas, madeira escura, cerâmica/porcelana, laca e metal escovado |
+| **Coroa de Lormar** *(bandeiras azuis)* | Catedral gótica, hábitos litúrgicos estruturados, mantos pesados com fechos em relevo, armadura monumental de placas com arcos ogivais e ouro velho |
+| **Pacto de Kilmara** *(bandeiras amarelas/ocres)* | Inspiração do **Oriente Médio medieval** e do **sul da África**: seda pesada, camadas de viagem e estrada, bronze trabalhado, fitas, véus, contas de miçanga, tecidos geométricos, amuletos e geometria de porto/encruzilhada |
+| **Império de Shenkai** *(bandeiras vinho)* | China imperial, minimalismo ritual, estética artesã/erudita e santuário xintoísta (sem estética budista), camadas cruzadas, madeira escura, cerâmica/porcelana, laca e metal escovado |
 
 Representações regionais secundárias mantêm o núcleo simbólico da divindade, mas adaptam materiais, corte e adereços à cultura local.
 
@@ -68,7 +68,7 @@ Todo símbolo sagrado oficial precisa passar no **teste do graveto na areia**:
 - Construído com **2 a 3 traços fortes**, de silhueta simples e imediata.
 - **Nasce do domínio do deus, não da cultura do Reino onde ele é padrão.**
 - Legível tanto em **24×24 px** (ícone pequeno, carta, mapa) quanto em **vitral de catedral** ou selo de cera.
-- Quando o culto muda de Reino, o **símbolo permanece o mesmo** em sua geometria essencial — mudam apenas o **material, o acabamento e a estilização** (ex.: ouro velho e vitral no Azul, bronze martelado e fita no Amarelo, madeira escura e ferro fosco no Vermelho).
+- Quando o culto muda de Reino, o **símbolo permanece o mesmo** em sua geometria essencial — mudam apenas o **material, o acabamento e a estilização** (ex.: ouro velho e vitral em Lormar, bronze martelado e fita em Kilmara, madeira escura e ferro fosco em Shenkai).
 - Evitar símbolos religiosos reais (cruz latina, crescente islâmico, estrela de seis pontas etc.).
 
 ### Arquivos Oficiais dos Símbolos Sagrados
@@ -89,7 +89,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ### Lote 1 — Solenne e Vaelor
 
-### #1 Solenne *(padrão Reino Azul — Igreja da Cura)*
+### #1 Solenne *(padrão Coroa de Lormar — Igreja da Cura)*
 
 - **Retrato-âncora:** [`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-solenne-opcoes.jpg`](../../assets/images/deuses/simbolos-solenne-opcoes.jpg) — **somente a opção A (*A Chama nas Mãos*) é canônica** (as opções B e C não são cânone).
@@ -102,7 +102,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Solenne — retrato-âncora padrão](../../assets/images/deuses/solenne-padrao.png)
 
-### #2 Vaelor *(padrão Reino Azul — Marechal de Ferro)*
+### #2 Vaelor *(padrão Coroa de Lormar — Marechal de Ferro)*
 
 - **Retrato-âncora:** [`vaelor-padrao.png`](../../assets/images/deuses/vaelor-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-vaelor-opcoes.jpg`](../../assets/images/deuses/simbolos-vaelor-opcoes.jpg) — **somente a opção C (*O Elo Quadrado*) é canônica** (as opções A e B não são cânone).
@@ -117,7 +117,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ### Lote 2 — Mizuha e Daliya
 
-#### #3 Mizuha *(padrão Reino Vermelho — culto xintoísta sem clero central)*
+#### #3 Mizuha *(padrão Império de Shenkai — culto xintoísta sem clero central)*
 
 - **Retrato-âncora:** [`mizuha-padrao.png`](../../assets/images/deuses/mizuha-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-mizuha-opcoes.jpg`](../../assets/images/deuses/simbolos-mizuha-opcoes.jpg) — **somente a opção B (*Broto na Onda*) é canônica** (as opções A e C não são cânone).
@@ -131,7 +131,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Mizuha — retrato-âncora padrão](../../assets/images/deuses/mizuha-padrao.png)
 
-#### #6 Daliya *(padrão Reino Amarelo — três representações canônicas)*
+#### #6 Daliya *(padrão Pacto de Kilmara — três representações canônicas)*
 
 - **Prancha de estudo do símbolo:** [`simbolos-daliya-opcoes.jpg`](../../assets/images/deuses/simbolos-daliya-opcoes.jpg) — **somente a opção C (*A Taça e a Flor*) é canônica** (as opções A e B não são cânone).
 - **Senhora da Romã *(Padrão)*:** [`daliya-padrao.png`](../../assets/images/deuses/daliya-padrao.png)
@@ -151,9 +151,9 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Daliya — Matriarca](../../assets/images/deuses/daliya-matriarca.png)
 
-### Lote 3 — Raizan, Weiyang, Naledi e Solenne (Nomalanga, variante do Reino Amarelo)
+### Lote 3 — Raizan, Weiyang, Naledi e Solenne (Nomalanga, variante do Pacto de Kilmara)
 
-#### #4 Raizan *(padrão Reino Vermelho — O Duelista Eterno)*
+#### #4 Raizan *(padrão Império de Shenkai — O Duelista Eterno)*
 
 - **Retrato-âncora:** [`raizan-padrao.png`](../../assets/images/deuses/raizan-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-raizan-opcoes.png`](../../assets/images/deuses/simbolos-raizan-opcoes.png) — **somente a opção C (*A Cicatriz*: círculo cortado por um talho diagonal) é canônica** (as opções A e B não são cânone).
@@ -166,7 +166,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Raizan — retrato-âncora padrão](../../assets/images/deuses/raizan-padrao.png)
 
-#### #5 Weiyang *(padrão Reino Vermelho — O Artesão Inacabado)*
+#### #5 Weiyang *(padrão Império de Shenkai — O Artesão Inacabado)*
 
 - **Retrato-âncora:** [`weiyang-padrao.png`](../../assets/images/deuses/weiyang-padrao.png)
 - **Símbolo sagrado oficial:** **O Vaso a Meio** (vaso suspenso, cheio até a metade; nunca totalmente cheio) — [`simbolo-weiyang.svg`](../../assets/images/deuses/simbolos/simbolo-weiyang.svg) / [`simbolo-weiyang.png`](../../assets/images/deuses/simbolos/simbolo-weiyang.png). O vão em cima é o espaço que sempre sobra; a obra nunca está de todo cheia. Ironia: o símbolo pede para parar na metade, e Weiyang é quem não sabe parar.
@@ -180,7 +180,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Weiyang — retrato-âncora padrão](../../assets/images/deuses/weiyang-padrao.png)
 
-#### #7 Naledi *(padrão Reino Amarelo — A Guardiã dos Nomes)*
+#### #7 Naledi *(padrão Pacto de Kilmara — A Guardiã dos Nomes)*
 
 - **Retrato-âncora:** [`naledi-padrao.png`](../../assets/images/deuses/naledi-padrao.png)
 - **Prancha de estudo do símbolo:** [`simbolos-naledi-opcoes.png`](../../assets/images/deuses/simbolos-naledi-opcoes.png) — **somente a opção B (*O Portal da Lua Cheia*: portal em arco com disco de lua cheia no vão) é canônica** (as opções A e C não são cânone).
@@ -193,9 +193,9 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
 
 ![Naledi — retrato-âncora padrão](../../assets/images/deuses/naledi-padrao.png)
 
-#### #1 Solenne — Nomalanga *(variante do Reino Amarelo — uso futuro no jogo)*
+#### #1 Solenne — Nomalanga *(variante do Pacto de Kilmara — uso futuro no jogo)*
 
-- **Retrato variante:** [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png) — arte guardada para uso futuro no jogo; a aparência **padrão** continua sendo a do Reino Azul ([`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)).
+- **Retrato variante:** [`solenne-amarelo.png`](../../assets/images/deuses/solenne-amarelo.png) — arte guardada para uso futuro no jogo; a aparência **padrão** continua sendo a da Coroa de Lormar ([`solenne-padrao.png`](../../assets/images/deuses/solenne-padrao.png)).
 - **Como cumpre os 5 gatilhos:**
   1. Mulher negra de inspiração no sul da África, vestes em ocre, vinho e faixas geométricas; fissuras douradas nos braços e no rosto; sol do meio-dia que também dá sombra com um véu dourado translúcido arqueado como toldo.
   2. Chama dourada levitando entre as palmas erguidas; gotas de água e sementes germinando suspensas em órbita junto de faíscas solares.
@@ -203,7 +203,7 @@ As imagens abaixo estão salvas em [`assets/images/deuses/`](../../assets/images
   4. Olhos inteiramente acesos em dourado sem pupila mortal e fissuras luminosas na pele.
   5. Enquadramento 3:4 de busto amplo em três quartos visto levemente de baixo, em ocre solar, vermelho-terra e ouro velho sobre fundo cinza-carvão fosco.
 
-![Solenne — Nomalanga, variante do Reino Amarelo](../../assets/images/deuses/solenne-amarelo.png)
+![Solenne — Nomalanga, variante do Pacto de Kilmara](../../assets/images/deuses/solenne-amarelo.png)
 
 ---
 

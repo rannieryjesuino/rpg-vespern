@@ -10,7 +10,7 @@ Repositório oficial de documentação, *worldbuilding* e referências visuais d
 
 - [`docs/00-visao-geral.md`](docs/00-visao-geral.md) — Pilares do cenário, referências criativas, direção de arte e estado atual do projeto.
 - [`docs/01-quiesis/conceito-estetica-ameacas.md`](docs/01-quiesis/conceito-estetica-ameacas.md) — A Quiesis (*Geada Violeta* / *Quietude*): conceito, estética, progressão ambiental, efeitos e ameaças ativas.
-- [`docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`](docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md) — Dinâmica da Guerra Fria, os três blocos de poder (Azul, Vermelho e Amarelo), magia e sistema de cura.
+- [`docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md`](docs/02-reinos-e-faccoes/tres-faccoes-guerra-fria.md) — Dinâmica da Guerra Fria, os Três Reinos (**Coroa de Lormar**, **Império de Shenkai** e **Pacto de Kilmara**), governos, heráldica, magia e sistema de cura.
 - [`docs/03-deuses-e-cosmologia/panteao-influencia-divina.md`](docs/03-deuses-e-cosmologia/panteao-influencia-divina.md) — Panteão ativo, dependência mortal, temor à Quiesis e pontos em aberto.
 - [`docs/04-mundo-geografia-povos/README.md`](docs/04-mundo-geografia-povos/README.md) — Espaço reservado para geografia, Zona Neutra, história das eras e povos/ancestralidades.
 - [`assets/images/`](assets/images/README.md) — Referências visuais oficiais no estilo padrão do cenário.

@@ -4,7 +4,7 @@ Registro de direção definida para os personagens de Vespern. Detalhes ainda ab
 
 ---
 
-## Lian (Reino Vermelho)
+## Lian (Império de Shenkai)
 
 Para o estado de corrupção avançada de Lian pela Quiesis e sua relação com Odran, ver [Efeitos sobre Pessoas](../01-quiesis/conceito-estetica-ameacas.md#5-efeitos-sobre-pessoas-direção-definida).
 
@@ -15,19 +15,19 @@ Para o estado de corrupção avançada de Lian pela Quiesis e sua relação com 
 
 ---
 
-## Odran (Reino Azul)
+## Odran (Coroa de Lormar)
 
-- **Fé e linhagem:** Paladino profundamente devoto por toda a vida, assim como sua família sempre foi — algo de que sempre se orgulhou muito. Seu patrono principal é **Vaelor** (**#2 Ordem, Lei e Domínio**), cultuado por ele na variante/sub-seita **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*), e ele também mantém devoção secundária a **Solenne** (**#1 Preservação e Amparo — Igreja da Cura**), conforme registrado no [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md). Essa devoção secundária explica seu acesso a cura divina de paladino (referência: `Lay on Hands`).
+- **Fé e linhagem:** Paladino profundamente devoto por toda a vida, assim como sua família sempre foi — algo de que sempre se orgulhou muito. Seu patrono principal é **Vaelor** (**#2 Ordem, Lei e Domínio**), cultuado por ele na variante/sub-seita **Torvain** (aspecto *Pai Severo / Arquiteto da Muralha*), e ele também mantém devoção secundária a **Solenne** (**#1 Preservação e Amparo — Igreja da Cura**), conforme registrado no [panteão do cenário](../03-deuses-e-cosmologia/panteao-influencia-divina.md). Essa devoção secundária explica seu acesso a cura divina de paladino.
 - **Crise interna:** Depois do ocorrido com seu batalhão, algo quebrou dentro dele. Hoje luta contra si mesmo para permanecer na própria fé, mesmo achando cada vez menos sentido.
 - **Bebida e ruína familiar:** Sempre teve problema com bebida, que piorou muito após o trauma do batalhão e levou à ruína da família (os filhos já eram crescidos nessa época).
 - **Esposa:** Está separado da esposa. Não estão mais brigados e ela já o perdoou, embora não vá mais voltar a conviver ou morar com ele.
 - **Filhos:** Tem cerca de três filhos no total. Os outros dois seguiram vidas encaminhadas e estão bem com ele, mas uma filha não ficou de boa com ele.
-- **Ruptura com a filha:** Dos três, ela era a que mais idolatrava o pai e a devoção dele. Por isso, ficou segurando a casa com a mãe quando o batalhão caiu e ele afundou na bebida, vendo o herói apodrecer de perto e a mãe se desgastar até separar. Quando decidiu seguir a própria vida casando com um anão do Reino Amarelo, Odran — bêbado e ferido no orgulho da fé e da linhagem — rompeu com ela (algo imperdoável / boicote ao casamento).
-- **Motivação para a missão:** Não vê nem fala com essa filha há muito tempo; só sabe que ela se casou com um rapaz (anão) do Reino Amarelo e estava morando na cidade atacada pelos Khasmas/Quiesis.
-- **O que ele ainda não sabe:** Hoje a filha leva uma vida feliz com um bom esposo (anão do Reino Amarelo) e uma filhinha pequena (neta de Odran).
+- **Ruptura com a filha:** Dos três, ela era a que mais idolatrava o pai e a devoção dele. Por isso, ficou segurando a casa com a mãe quando o batalhão caiu e ele afundou na bebida, vendo o herói apodrecer de perto e a mãe se desgastar até separar. Quando decidiu seguir a própria vida casando com um anão do Pacto de Kilmara, Odran — bêbado e ferido no orgulho da fé e da linhagem — rompeu com ela (algo imperdoável / boicote ao casamento).
+- **Motivação para a missão:** Não vê nem fala com essa filha há muito tempo; só sabe que ela se casou com um rapaz (anão) do Pacto de Kilmara e estava morando na cidade atacada pelos Khasmas/Quiesis.
+- **O que ele ainda não sabe:** Hoje a filha leva uma vida feliz com um bom esposo (anão do Pacto de Kilmara) e uma filhinha pequena (neta de Odran).
 
 ---
 
 ## Contraste entre Lian e Odran
 
-Há um contraste intencional entre os dois: a personagem do Reino Vermelho luta contra sua Quiesis, enquanto o personagem do Reino Azul luta contra si mesmo e contra a própria fé.
+Há um contraste intencional entre os dois: a personagem do Império de Shenkai luta contra sua Quiesis, enquanto o personagem da Coroa de Lormar luta contra si mesmo e contra a própria fé.
