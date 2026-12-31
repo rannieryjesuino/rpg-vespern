@@ -32,7 +32,7 @@ Para o estado de corrupção avançada de Lian pela Quiesis e sua relação com 
 
 ## Samir (Pacto de Kilmara)
 
-- **Idade e aparência:** Tem cerca de 30 anos, mas parece um pouco mais velho por ser muito castigado pelo sol.
+- **Idade e aparência:** Tem cerca de 25 anos, mas parece um pouco mais velho por ser muito castigado pelo sol.
 - **Personalidade e máscara:** Descolado, leve e malandro por fora — dos três, é quem menos deixa transparecer o que viveu. Usa a leveza e o humor como máscara para esconder a **culpa de sobrevivente**.
 - **Trauma e culpa central:** Na infância, Samir e seu melhor amigo (**Zafir**) foram escravizados por uma gangue numa região erma. Foi ideia do Samir derrubar a carga roubada de Quiesis refinada na base da gangue para fugir na confusão — e até hoje ele se culpa pela morte do amigo (que escondeu um corte na fuga e morreu no caminho). Na razão, Samir sabe que o amigo não iria querer vê-lo se remoendo e gostaria que aproveitasse a liberdade; na consciência, porém, pesa o tempo todo que sua liberdade hoje foi paga com a vida do melhor amigo.
 - **Relação com a fé:** Não é particularmente devoto, mas cumpre pequenos gestos e rituais por precaução e costume no dia a dia:

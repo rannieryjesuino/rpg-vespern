@@ -56,7 +56,7 @@ Uma linha em branco entre os blocos. O assunto vem primeiro porque é o que o ge
 2. **Luz:** uma frase (ver "Luz").
 3. **Reino:** os blocos de lugar e roupa do arquivo do reino, **cortados** para o que aparece no quadro. Em retrato, fique só com a roupa da pessoa e um elemento de arquitetura; torre, navio ou soldado citado acaba desenhado.
 4. **Quiesis:** o bloco de um estágio, de `quiesis.md`, se houver, começando por onde a Geada está ("Inside the courtyard only, ..."). Se o bloco do reino falar de chuva, poeira ou vento, limite isso à área não tocada.
-5. **Estilo:** o bloco fixo, sem alterações.
+5. **Estilo:** escolha pelo gerador. Gemini e demais geradores fora do GPT usam o **Bloco fixo: estilo** (`grainy paper`). O gerador do GPT, no ChatGPT ou Codex, usa o **Bloco de estilo para GPT** (tons acinzentados, `no film grain`). Use apenas o bloco correspondente, sem alterações.
 6. **Referências:** o bloco fixo, se houver anexo.
 7. **Restrições:** o bloco fixo, mais a proporção.
 
@@ -131,6 +131,8 @@ Evite anexar as pranchas `reino-*-referencia.jpg`: o gerador tende a copiar os q
 ## Se você é o GPT (ChatGPT ou Codex)
 
 O GPT tende a entregar uma ilustração lisa: traço fino e igual, pouco contraste, filtro roxo ou sépia, rosto embelezado e objetos decorativos a mais. Por isso ele segue um caminho próprio.
+
+Para **prancha de conceito 2D de personagem** em GPT/Codex, use o **Bloco de estilo para GPT** e descreva na cena um fundo de papel cinza neutro, sem banho de cor quente.
 
 1. **Carregue as referências como imagem.** No Codex, abra cada arquivo local com `view_image` antes de gerar. No ChatGPT, use os anexos.
 2. **Comece o prompt pelo papel de cada uma:** `Image 1 is the style reference: copy its ink line weight, solid blacks, contrast and flat color. Image 2 shows the architecture and materials of the place. Do not copy people or composition from either.` Essa frase substitui o bloco fixo de referências. Se só houver uma imagem, cite só ela.

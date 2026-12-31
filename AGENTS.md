@@ -40,6 +40,8 @@ Para design, arte ou prompt de **Khasma nativo**, siga [Gerar Khasma](.agents/sk
 
 Para qualquer pedido de imagem, prompt ou avaliação de arte, siga `.claude/skills/gerar-arte/SKILL.md`. Se a sua ferramenta não carrega skills sozinha, abra o arquivo e siga o passo a passo.
 
+Na skill, siga o bloco de estilo do gerador usado. Para pranchas de conceito 2D de personagem em GPT/Codex, siga a seção “Se você é o GPT (ChatGPT ou Codex)”.
+
 Se você consegue gerar imagens, gere e mostre também o prompt. Se não consegue, entregue o prompt pronto para colar. Pergunte antes de usar API ou crédito pago.
 
 ## Arquivos e commits
