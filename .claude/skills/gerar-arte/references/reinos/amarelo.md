@@ -39,7 +39,7 @@ Clothing is loose layered linen and wool in sand, brown and dull ochre, with hea
 ## Objetos, clima e luz
 
 - **Objetos:** Baú, balança, contrato lacrado, saco de carga, braseiro, vela latina.
-- **Clima e luz:** Seco, com poeira e céu encoberto cor de areia. Luz opaca, nunca dourada de pôr do sol.
+- **Clima e luz:** Seco, com poeira e céu encoberto cor de areia. Luz opaca, nunca dourada de pôr do sol. Essa luz é a do dia. Cena à noite pode ter céu azul e luz de lampião.
 
 ## Paleta
 
